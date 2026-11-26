@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="NewsLive 微博、抖音和 Bilibili 国内实时榜单" />
+    <title>NewsLive 实时榜单</title>
+    <link rel="stylesheet" href="./news-theme.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="./index.html" aria-label="NewsLive 首页">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">NewsLive</span>
+          <span class="brand-note">新闻聚合</span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+          <a class="nav-link" href="./index.html">今日新闻</a>
+          <a class="nav-link active" href="./rankings.html">实时榜单</a>
+          <a class="nav-link" href="./archive.html">新闻归档</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main rankings-main">
+      <section class="page-heading rankings-heading">
+        <div>
+          <p class="eyebrow">Domestic trends</p>
+          <h1 class="page-title">实时榜单</h1>
+          <p class="page-lede">汇总微博、抖音与 Bilibili 公开热榜。页面随新闻任务更新，榜单每天仅定时推送两次。</p>
+        </div>
+        <div class="ranking-updated" id="rankingUpdated"></div>
+      </section>
+
+      <section class="panel ranking-toolbar" aria-label="榜单筛选">
+        <div class="ranking-tabs" id="rankingTabs">
+          <button class="active" type="button" data-platform="all">综合</button>
+          <button type="button" data-platform="weibo">微博</button><button type="button" data-platform="douyin">抖音</button><button type="button" data-platform="bilibili">Bilibili</button>
+        </div>
+        <div class="meta" id="rankingSummary"></div>
+      </section>
+
+      <div class="ranking-grid" id="rankingGrid"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>NewsLive · 国内公开热榜</span>
+        <span>轻量抓取 · 原始链接直达</span>
+      </div>
+    </footer>
+    <button id="topBtn" class="top-btn" type="button" aria-label="回到顶部">↑ 顶部</button>
+
+    <script>
+      const data = {"version":1,"generatedAt":"2026-11-26T05:25:40.361Z","checkedAt":"2026-11-26T05:25:40.361Z","platforms":{"weibo":{"id":"weibo","name":"微博","status":"success","upstreamStatus":"cache","stale":false,"errorMessage":"","checkedAt":"2026-11-26T05:25:40.361Z","updatedAt":"2026-11-26T05:07:45.127Z","items":[{"title":"普京打包深圳炒菜上飞机","url":"https://s.weibo.com/weibo?q=%23%E6%99%AE%E4%BA%AC%E6%89%93%E5%8C%85%E6%B7%B1%E5%9C%B3%E7%82%92%E8%8F%9C%E4%B8%8A%E9%A3%9E%E6%9C%BA%23&t=31&band_rank=1&Refer=top","rank":1,"previousRank":null,"rankChange":null,"isNew":true},{"title":"画地为牢终于来了","url":"https://s.weibo.com/weibo?q=%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2%E7%BB%88%E4%BA%8E%E6%9D%A5%E4%BA%86&t=31&band_rank=2&Refer=top","rank":2,"previousRank":null,"rankChange":null,"isNew":true},{"title":"新一代通信网建设实施方案来了","url":"https://s.weibo.com/weibo?q=%23%E6%96%B0%E4%B8%80%E4%BB%A3%E9%80%9A%E4%BF%A1%E7%BD%91%E5%BB%BA%E8%AE%BE%E5%AE%9E%E6%96%BD%E6%96%B9%E6%A1%88%E6%9D%A5%E4%BA%86%23&t=31&band_rank=3&Refer=top","rank":3,"previousRank":null,"rankChange":null,"isNew":true},{"title":"厉娜给许飞擦眼泪说我陪着你","url":"https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E7%BB%99%E8%AE%B8%E9%A3%9E%E6%93%A6%E7%9C%BC%E6%B3%AA%E8%AF%B4%E6%88%91%E9%99%AA%E7%9D%80%E4%BD%A0&t=31&band_rank=4&Refer=top","rank":4,"previousRank":null,"rankChange":null,"isNew":true},{"title":"蔡磊已进渐冻症终末期","url":"https://s.weibo.com/weibo?q=%23%E8%94%A1%E7%A3%8A%E5%B7%B2%E8%BF%9B%E6%B8%90%E5%86%BB%E7%97%87%E7%BB%88%E6%9C%AB%E6%9C%9F%23&t=31&band_rank=5&Refer=top","rank":5,"previousRank":2,"rankChange":-3,"isNew":false},{"title":"男子花700万买房搜到诅咒孩子WiFi名","url":"https://s.weibo.com/weibo?q=%23%E7%94%B7%E5%AD%90%E8%8A%B1700%E4%B8%87%E4%B9%B0%E6%88%BF%E6%90%9C%E5%88%B0%E8%AF%85%E5%92%92%E5%AD%A9%E5%AD%90WiFi%E5%90%8D%23&t=31&band_rank=6&Refer=top","rank":6,"previousRank":null,"rankChange":null,"isNew":true},{"title":"后会友期","url":"https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F&t=31&band_rank=7&Refer=top","rank":7,"previousRank":null,"rankChange":null,"isNew":true},{"title":"蔡磊融资失败妻子放弃事业全职直播","url":"https://s.weibo.com/weibo?q=%23%E8%94%A1%E7%A3%8A%E8%9E%8D%E8%B5%84%E5%A4%B1%E8%B4%A5%E5%A6%BB%E5%AD%90%E6%94%BE%E5%BC%83%E4%BA%8B%E4%B8%9A%E5%85%A8%E8%81%8C%E7%9B%B4%E6%92%AD%23&t=31&band_rank=8&Refer=top","rank":8,"previousRank":null,"rankChange":null,"isNew":true},{"title":"女孩景区同一位置晕倒3次后报警","url":"https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%A9%E6%99%AF%E5%8C%BA%E5%90%8C%E4%B8%80%E4%BD%8D%E7%BD%AE%E6%99%95%E5%80%923%E6%AC%A1%E5%90%8E%E6%8A%A5%E8%AD%A6%23&t=31&band_rank=9&Refer=top","rank":9,"previousRank":null,"rankChange":null,"isNew":true},{"title":"雷军现身新浪总部","url":"https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E7%8E%B0%E8%BA%AB%E6%96%B0%E6%B5%AA%E6%80%BB%E9%83%A8%23&t=31&band_rank=10&Refer=top","rank":10,"previousRank":null,"rankChange":null,"isNew":true},{"title":"安踏","url":"https://s.weibo.com/weibo?q=%E5%AE%89%E8%B8%8F&t=31&band_rank=11&Refer=top","rank":11,"previousRank":null,"rankChange":null,"isNew":true},{"title":"网友抵制王玉雯代言皮草","url":"https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E6%8A%B5%E5%88%B6%E7%8E%8B%E7%8E%89%E9%9B%AF%E4%BB%A3%E8%A8%80%E7%9A%AE%E8%8D%89%23&t=31&band_rank=12&Refer=top","rank":12,"previousRank":11,"rankChange":-1,"isNew":false},{"title":"让特朗普念念不忘的帽子菜破案了","url":"https://s.weibo.com/weibo?q=%23%E8%AE%A9%E7%89%B9%E6%9C%97%E6%99%AE%E5%BF%B5%E5%BF%B5%E4%B8%8D%E5%BF%98%E7%9A%84%E5%B8%BD%E5%AD%90%E8%8F%9C%E7%A0%B4%E6%A1%88%E4%BA%86%23&t=31&band_rank=13&Refer=top","rank":13,"previousRank":null,"rankChange":null,"isNew":true},{"title":"蔡磊用不上团队研发药","url":"https://s.weibo.com/weibo?q=%E8%94%A1%E7%A3%8A%E7%94%A8%E4%B8%8D%E4%B8%8A%E5%9B%A2%E9%98%9F%E7%A0%94%E5%8F%91%E8%8D%AF&t=31&band_rank=14&Refer=top","rank":14,"previousRank":null,"rankChange":null,"isNew":true},{"title":"徐若晗方声明","url":"https://s.weibo.com/weibo?q=%23%E5%BE%90%E8%8B%A5%E6%99%97%E6%96%B9%E5%A3%B0%E6%98%8E%23&t=31&band_rank=15&Refer=top","rank":15,"previousRank":null,"rankChange":null,"isNew":true},{"title":"青稚安慰天霸老板","url":"https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E5%AE%89%E6%85%B0%E5%A4%A9%E9%9C%B8%E8%80%81%E6%9D%BF%23&t=31&band_rank=16&Refer=top","rank":16,"previousRank":null,"rankChange":null,"isNew":true},{"title":"律师谈梓渝隐私泄露者视频道歉","url":"https://s.weibo.com/weibo?q=%23%E5%BE%8B%E5%B8%88%E8%B0%88%E6%A2%93%E6%B8%9D%E9%9A%90%E7%A7%81%E6%B3%84%E9%9C%B2%E8%80%85%E8%A7%86%E9%A2%91%E9%81%93%E6%AD%89%23&t=31&band_rank=17&Refer=top","rank":17,"previousRank":null,"rankChange":null,"isNew":true},{"title":"婚检发现同居多年男友是女的","url":"https://s.weibo.com/weibo?q=%23%E5%A9%9A%E6%A3%80%E5%8F%91%E7%8E%B0%E5%90%8C%E5%B1%85%E5%A4%9A%E5%B9%B4%E7%94%B7%E5%8F%8B%E6%98%AF%E5%A5%B3%E7%9A%84%23&t=31&band_rank=18&Refer=top","rank":18,"previousRank":null,"rankChange":null,"isNew":true},{"title":"王子璇文吉儿镜头","url":"https://s.weibo.com/weibo?q=%E7%8E%8B%E5%AD%90%E7%92%87%E6%96%87%E5%90%89%E5%84%BF%E9%95%9C%E5%A4%B4&t=31&band_rank=19&Refer=top","rank":19,"previousRank":null,"rankChange":null,"isNew":true},{"title":"梁文锋的人生简直是开挂了","url":"https://s.weibo.com/weibo?q=%E6%A2%81%E6%96%87%E9%94%8B%E7%9A%84%E4%BA%BA%E7%94%9F%E7%AE%80%E7%9B%B4%E6%98%AF%E5%BC%80%E6%8C%82%E4%BA%86&t=31&band_rank=20&Refer=top","rank":20,"previousRank":null,"rankChange":null,"isNew":true},{"title":"胡海泉到底亏了多少","url":"https://s.weibo.com/weibo?q=%23%E8%83%A1%E6%B5%B7%E6%B3%89%E5%88%B0%E5%BA%95%E4%BA%8F%E4%BA%86%E5%A4%9A%E5%B0%91%23&t=31&band_rank=21&Refer=top","rank":21,"previousRank":null,"rankChange":null,"isNew":true},{"title":"马天宇想分遗产的朋友是谁","url":"https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E6%83%B3%E5%88%86%E9%81%97%E4%BA%A7%E7%9A%84%E6%9C%8B%E5%8F%8B%E6%98%AF%E8%B0%81%23&t=31&band_rank=22&Refer=top","rank":22,"previousRank":null,"rankChange":null,"isNew":true},{"title":"蔡磊妻子算账揭露渐冻症经济困局","url":"https://s.weibo.com/weibo?q=%23%E8%94%A1%E7%A3%8A%E5%A6%BB%E5%AD%90%E7%AE%97%E8%B4%A6%E6%8F%AD%E9%9C%B2%E6%B8%90%E5%86%BB%E7%97%87%E7%BB%8F%E6%B5%8E%E5%9B%B0%E5%B1%80%23&t=31&band_rank=23&Refer=top","rank":23,"previousRank":null,"rankChange":null,"isNew":true},{"title":"两京十五日也要开研讨会了","url":"https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E4%B9%9F%E8%A6%81%E5%BC%80%E7%A0%94%E8%AE%A8%E4%BC%9A%E4%BA%86%23&t=31&band_rank=24&Refer=top","rank":24,"previousRank":null,"rankChange":null,"isNew":true},{"title":"2026电影贺岁档来了","url":"https://s.weibo.com/weibo?q=%232026%E7%94%B5%E5%BD%B1%E8%B4%BA%E5%B2%81%E6%A1%A3%E6%9D%A5%E4%BA%86%23&t=31&band_rank=25&Refer=top","rank":25,"previousRank":null,"rankChange":null,"isNew":true},{"title":"陈赫带女儿去买猫被张子萱训了","url":"https://s.weibo.com/weibo?q=%23%E9%99%88%E8%B5%AB%E5%B8%A6%E5%A5%B3%E5%84%BF%E5%8E%BB%E4%B9%B0%E7%8C%AB%E8%A2%AB%E5%BC%A0%E5%AD%90%E8%90%B1%E8%AE%AD%E4%BA%86%23&t=31&band_rank=26&Refer=top","rank":26,"previousRank":null,"rankChange":null,"isNew":true},{"title":"胡海泉辟谣炒股亏了近1个亿","url":"https://s.weibo.com/weibo?q=%E8%83%A1%E6%B5%B7%E6%B3%89%E8%BE%9F%E8%B0%A3%E7%82%92%E8%82%A1%E4%BA%8F%E4%BA%86%E8%BF%911%E4%B8%AA%E4%BA%BF&t=31&band_rank=27&Refer=top","rank":27,"previousRank":null,"rankChange":null,"isNew":true},{"title":"A股","url":"https://s.weibo.com/weibo?q=A%E8%82%A1&t=31&band_rank=28&Refer=top","rank":28,"previousRank":null,"rankChange":null,"isNew":true},{"title":"田曦薇参加嫁金钗研讨会","url":"https://s.weibo.com/weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E5%8F%82%E5%8A%A0%E5%AB%81%E9%87%91%E9%92%97%E7%A0%94%E8%AE%A8%E4%BC%9A%23&t=31&band_rank=29&Refer=top","rank":29,"previousRank":null,"rankChange":null,"isNew":true},{"title":"郭子睿 子承父业","url":"https://s.weibo.com/weibo?q=%E9%83%AD%E5%AD%90%E7%9D%BF%20%E5%AD%90%E6%89%BF%E7%88%B6%E4%B8%9A&t=31&band_rank=30&Refer=top","rank":30,"previousRank":null,"rankChange":null,"isNew":true}]},"douyin":{"id":"douyin","name":"抖音","status":"success","upstreamStatus":"success","stale":false,"errorMessage":"","checkedAt":"2026-11-26T05:25:40.361Z","updatedAt":"2026-11-26T05:25:41.921Z","items":[{"title":"今晚24时油价预计下调","url":"https://www.douyin.com/hot/2765035","rank":1,"previousRank":null,"rankChange":null,"isNew":true},{"title":"76人111:104热火","url":"https://www.douyin.com/hot/2764663","rank":2,"previousRank":null,"rankChange":null,"isNew":true},{"title":"我国已建成超10亿亩高标准农田","url":"https://www.douyin.com/hot/2764955","rank":3,"previousRank":null,"rankChange":null,"isNew":true},{"title":"冰封玫瑰是哈尔滨冬日独有的浪漫","url":"https://www.douyin.com/hot/2763652","rank":4,"previousRank":null,"rankChange":null,"isNew":true},{"title":"同频朋友是最好的生日礼物","url":"https://www.douyin.com/hot/2763716","rank":5,"previousRank":null,"rankChange":null,"isNew":true},{"title":"康康舞曲乐器对弹挑战","url":"https://www.douyin.com/hot/2763449","rank":6,"previousRank":12,"rankChange":6,"isNew":false},{"title":"清迈的天灯节也太美了吧","url":"https://www.douyin.com/hot/2764756","rank":7,"previousRank":null,"rankChange":null,"isNew":true},{"title":"尼克斯逆转击败骑士","url":"https://www.douyin.com/hot/2765221","rank":8,"previousRank":null,"rankChange":null,"isNew":true},{"title":"曼联客场2:2战平葡萄牙体育","url":"https://www.douyin.com/hot/2764650","rank":9,"previousRank":null,"rankChange":null,"isNew":true},{"title":"央视网评金价大跌下的购金热","url":"https://www.douyin.com/hot/2763916","rank":10,"previousRank":null,"rankChange":null,"isNew":true},{"title":"詹姆斯创NBA历史最老三双纪录","url":"https://www.douyin.com/hot/2764758","rank":11,"previousRank":null,"rankChange":null,"isNew":true},{"title":"拜仁欧冠不敌里尔遭遇首败","url":"https://www.douyin.com/hot/2764853","rank":12,"previousRank":null,"rankChange":null,"isNew":true},{"title":"还在留恋被窝的余温吗","url":"https://www.douyin.com/hot/2764558","rank":13,"previousRank":null,"rankChange":null,"isNew":true},{"title":"黄仁勋回归后仍遭股东集体诉讼","url":"https://www.douyin.com/hot/2764456","rank":14,"previousRank":null,"rankChange":null,"isNew":true},{"title":"蔡磊已进入渐冻症终末期","url":"https://www.douyin.com/hot/2764768","rank":15,"previousRank":null,"rankChange":null,"isNew":true},{"title":"不为人知的故事开播","url":"https://www.douyin.com/hot/2765017","rank":16,"previousRank":null,"rankChange":null,"isNew":true},{"title":"弦乐版传奇是我的年终进行曲","url":"https://www.douyin.com/hot/2764642","rank":17,"previousRank":null,"rankChange":null,"isNew":true},{"title":"太阳照在我手上好干净","url":"https://www.douyin.com/hot/2763360","rank":18,"previousRank":22,"rankChange":4,"isNew":false},{"title":"淡人一周穿搭合集","url":"https://www.douyin.com/hot/2763579","rank":19,"previousRank":null,"rankChange":null,"isNew":true},{"title":"蓝色星原旅谣公测","url":"https://www.douyin.com/hot/2765129","rank":20,"previousRank":null,"rankChange":null,"isNew":true},{"title":"T1官宣Zeus回归","url":"https://www.douyin.com/hot/2764326","rank":21,"previousRank":4,"rankChange":-17,"isNew":false},{"title":"解锁冬日cleanfit穿搭","url":"https://www.douyin.com/hot/2763610","rank":22,"previousRank":null,"rankChange":null,"isNew":true},{"title":"不小心惹了money","url":"https://www.douyin.com/hot/2763394","rank":23,"previousRank":null,"rankChange":null,"isNew":true},{"title":"提前预习圣诞穿搭","url":"https://www.douyin.com/hot/2765151","rank":24,"previousRank":null,"rankChange":null,"isNew":true},{"title":"蒋欣赛家最适合红色之人","url":"https://www.douyin.com/hot/2764459","rank":25,"previousRank":25,"rankChange":0,"isNew":false},{"title":"实测华为Mate X8折痕表现","url":"https://www.douyin.com/hot/2764386","rank":26,"previousRank":9,"rankChange":-17,"isNew":false},{"title":"朱亚文大明风华再次迎来宣发期","url":"https://www.douyin.com/hot/2764283","rank":27,"previousRank":null,"rankChange":null,"isNew":true},{"title":"coke神临时刻挑战","url":"https://www.douyin.com/hot/2763500","rank":28,"previousRank":26,"rankChange":-2,"isNew":false},{"title":"魔方动作新游狩实机首曝","url":"https://www.douyin.com/hot/2763704","rank":29,"previousRank":17,"rankChange":-12,"isNew":false},{"title":"这个家就交给你啦","url":"https://www.douyin.com/hot/2763397","rank":30,"previousRank":null,"rankChange":null,"isNew":true}]},"bilibili":{"id":"bilibili","name":"Bilibili","status":"success","upstreamStatus":"cache","stale":false,"errorMessage":"","checkedAt":"2026-11-26T05:25:40.361Z","updatedAt":"2026-11-26T05:11:08.303Z","items":[{"title":"神舟二十四号飞船发射全记录","url":"https://search.bilibili.com/all?keyword=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B7%E9%A3%9E%E8%88%B9%E5%8F%91%E5%B0%84%E5%85%A8%E8%AE%B0%E5%BD%95","rank":1,"previousRank":null,"rankChange":null,"isNew":true},{"title":"蓝色星原公测版本PV","url":"https://search.bilibili.com/all?keyword=%E8%93%9D%E8%89%B2%E6%98%9F%E5%8E%9F%E5%85%AC%E6%B5%8B%E7%89%88%E6%9C%ACPV","rank":2,"previousRank":null,"rankChange":null,"isNew":true},{"title":"AI证实黎曼猜想数学博士集体眩晕","url":"https://search.bilibili.com/all?keyword=AI%E8%AF%81%E5%AE%9E%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E6%95%B0%E5%AD%A6%E5%8D%9A%E5%A3%AB%E9%9B%86%E4%BD%93%E7%9C%A9%E6%99%95","rank":3,"previousRank":null,"rankChange":null,"isNew":true},{"title":"Zeus称BLG夺冠看得很过瘾","url":"https://search.bilibili.com/all?keyword=Zeus%E7%A7%B0BLG%E5%A4%BA%E5%86%A0%E7%9C%8B%E5%BE%97%E5%BE%88%E8%BF%87%E7%98%BE","rank":4,"previousRank":null,"rankChange":null,"isNew":true},{"title":"76人战胜热火 詹姆斯三双","url":"https://search.bilibili.com/all?keyword=76%E4%BA%BA%E6%88%98%E8%83%9C%E7%83%AD%E7%81%AB%20%E8%A9%B9%E5%A7%86%E6%96%AF%E4%B8%89%E5%8F%8C","rank":5,"previousRank":null,"rankChange":null,"isNew":true},{"title":"AI证明黎曼猜想代码大幅简化","url":"https://search.bilibili.com/all?keyword=AI%E8%AF%81%E6%98%8E%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E4%BB%A3%E7%A0%81%E5%A4%A7%E5%B9%85%E7%AE%80%E5%8C%96","rank":6,"previousRank":null,"rankChange":null,"isNew":true},{"title":"六人同住的中国空间站内部有何玄机","url":"https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99%E5%86%85%E9%83%A8%E6%9C%89%E4%BD%95%E7%8E%84%E6%9C%BA","rank":7,"previousRank":null,"rankChange":null,"isNew":true},{"title":"欧冠葡萄牙体育2-2曼联","url":"https://search.bilibili.com/all?keyword=%E6%AC%A7%E5%86%A0%E8%91%A1%E8%90%84%E7%89%99%E4%BD%93%E8%82%B22-2%E6%9B%BC%E8%81%94","rank":8,"previousRank":null,"rankChange":null,"isNew":true},{"title":"人生至少有一串烧烤属于云南","url":"https://search.bilibili.com/all?keyword=%E4%BA%BA%E7%94%9F%E8%87%B3%E5%B0%91%E6%9C%89%E4%B8%80%E4%B8%B2%E7%83%A7%E7%83%A4%E5%B1%9E%E4%BA%8E%E4%BA%91%E5%8D%97","rank":9,"previousRank":null,"rankChange":null,"isNew":true},{"title":"从零做出你的第一个AI项目","url":"https://search.bilibili.com/all?keyword=%E4%BB%8E%E9%9B%B6%E5%81%9A%E5%87%BA%E4%BD%A0%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AAAI%E9%A1%B9%E7%9B%AE","rank":10,"previousRank":null,"rankChange":null,"isNew":true},{"title":"中国空间站 从住标间到三室一厅","url":"https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99%20%E4%BB%8E%E4%BD%8F%E6%A0%87%E9%97%B4%E5%88%B0%E4%B8%89%E5%AE%A4%E4%B8%80%E5%8E%85","rank":11,"previousRank":4,"rankChange":-7,"isNew":false},{"title":"UP主制作广式禾虫焗巴斯克","url":"https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%88%B6%E4%BD%9C%E5%B9%BF%E5%BC%8F%E7%A6%BE%E8%99%AB%E7%84%97%E5%B7%B4%E6%96%AF%E5%85%8B","rank":12,"previousRank":null,"rankChange":null,"isNew":true},{"title":"我国将出现至少两轮大范围升温","url":"https://search.bilibili.com/all?keyword=%E6%88%91%E5%9B%BD%E5%B0%86%E5%87%BA%E7%8E%B0%E8%87%B3%E5%B0%91%E4%B8%A4%E8%BD%AE%E5%A4%A7%E8%8C%83%E5%9B%B4%E5%8D%87%E6%B8%A9","rank":13,"previousRank":2,"rankChange":-11,"isNew":false},{"title":"黄仁勋回归能否拯救美国AI泡沫","url":"https://search.bilibili.com/all?keyword=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%9B%9E%E5%BD%92%E8%83%BD%E5%90%A6%E6%8B%AF%E6%95%91%E7%BE%8E%E5%9B%BDAI%E6%B3%A1%E6%B2%AB","rank":14,"previousRank":22,"rankChange":8,"isNew":false},{"title":"乡村教师UP主初代学生限时回归","url":"https://search.bilibili.com/all?keyword=%E4%B9%A1%E6%9D%91%E6%95%99%E5%B8%88UP%E4%B8%BB%E5%88%9D%E4%BB%A3%E5%AD%A6%E7%94%9F%E9%99%90%E6%97%B6%E5%9B%9E%E5%BD%92","rank":15,"previousRank":28,"rankChange":13,"isNew":false},{"title":"詹姆斯创NBA最老三双记录","url":"https://search.bilibili.com/all?keyword=%E8%A9%B9%E5%A7%86%E6%96%AF%E5%88%9BNBA%E6%9C%80%E8%80%81%E4%B8%89%E5%8F%8C%E8%AE%B0%E5%BD%95","rank":16,"previousRank":null,"rankChange":null,"isNew":true},{"title":"美国两州起诉SpaceX","url":"https://search.bilibili.com/all?keyword=%E7%BE%8E%E5%9B%BD%E4%B8%A4%E5%B7%9E%E8%B5%B7%E8%AF%89SpaceX","rank":17,"previousRank":19,"rankChange":2,"isNew":false},{"title":"爱情公寓导演韦正来B站了","url":"https://search.bilibili.com/all?keyword=%E7%88%B1%E6%83%85%E5%85%AC%E5%AF%93%E5%AF%BC%E6%BC%94%E9%9F%A6%E6%AD%A3%E6%9D%A5B%E7%AB%99%E4%BA%86","rank":18,"previousRank":3,"rankChange":-15,"isNew":false},{"title":"疯狂动物城彩蛋暗藏魔法秘境","url":"https://search.bilibili.com/all?keyword=%E7%96%AF%E7%8B%82%E5%8A%A8%E7%89%A9%E5%9F%8E%E5%BD%A9%E8%9B%8B%E6%9A%97%E8%97%8F%E9%AD%94%E6%B3%95%E7%A7%98%E5%A2%83","rank":19,"previousRank":null,"rankChange":null,"isNew":true},{"title":"为什么捕鸟屡禁不止","url":"https://search.bilibili.com/all?keyword=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%8D%95%E9%B8%9F%E5%B1%A1%E7%A6%81%E4%B8%8D%E6%AD%A2","rank":20,"previousRank":17,"rankChange":-3,"isNew":false},{"title":"异环Exe角色PV","url":"https://search.bilibili.com/all?keyword=%E5%BC%82%E7%8E%AFExe%E8%A7%92%E8%89%B2PV","rank":21,"previousRank":null,"rankChange":null,"isNew":true},{"title":"大肥鱼挑战AI类魂BOSS","url":"https://search.bilibili.com/all?keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%E6%8C%91%E6%88%98AI%E7%B1%BB%E9%AD%82BOSS","rank":22,"previousRank":14,"rankChange":-8,"isNew":false},{"title":"复联5会照搬漫画团灭结局吗","url":"https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E4%BC%9A%E7%85%A7%E6%90%AC%E6%BC%AB%E7%94%BB%E5%9B%A2%E7%81%AD%E7%BB%93%E5%B1%80%E5%90%97","rank":23,"previousRank":null,"rankChange":null,"isNew":true},{"title":"T1官宣Zeus回归","url":"https://search.bilibili.com/all?keyword=T1%E5%AE%98%E5%AE%A3Zeus%E5%9B%9E%E5%BD%92","rank":24,"previousRank":11,"rankChange":-13,"isNew":false},{"title":"挑战在GTA6生存100小时","url":"https://search.bilibili.com/all?keyword=%E6%8C%91%E6%88%98%E5%9C%A8GTA6%E7%94%9F%E5%AD%98100%E5%B0%8F%E6%97%B6","rank":25,"previousRank":null,"rankChange":null,"isNew":true},{"title":"FIFA官网撰文介绍足球小将赵松源","url":"https://search.bilibili.com/all?keyword=FIFA%E5%AE%98%E7%BD%91%E6%92%B0%E6%96%87%E4%BB%8B%E7%BB%8D%E8%B5%B5%E6%9D%BE%E6%BA%90","rank":26,"previousRank":null,"rankChange":null,"isNew":true},{"title":"管泽元对话BLG深扒夺冠幕后","url":"https://search.bilibili.com/all?keyword=%E7%AE%A1%E6%B3%BD%E5%85%83%E5%AF%B9%E8%AF%9DBLG%E6%B7%B1%E6%89%92%E5%A4%BA%E5%86%A0%E5%B9%95%E5%90%8E","rank":27,"previousRank":16,"rankChange":-11,"isNew":false},{"title":"新加坡Major s1mple三连败出局","url":"https://search.bilibili.com/all?keyword=%E6%96%B0%E5%8A%A0%E5%9D%A1Major%20s1mple%E4%B8%89%E8%BF%9E%E8%B4%A5%E5%87%BA%E5%B1%80","rank":28,"previousRank":7,"rankChange":-21,"isNew":false},{"title":"因缘精灵CRPG玩法测评","url":"https://search.bilibili.com/all?keyword=%E5%9B%A0%E7%BC%98%E7%B2%BE%E7%81%B5CRPG%E7%8E%A9%E6%B3%95%E6%B5%8B%E8%AF%84","rank":29,"previousRank":15,"rankChange":-14,"isNew":false},{"title":"巴基斯坦航天员用中文致辞","url":"https://search.bilibili.com/all?keyword=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E7%94%A8%E4%B8%AD%E6%96%87%E8%87%B4%E8%BE%9E","rank":30,"previousRank":29,"rankChange":-1,"isNew":false}]}},"pushSlots":{"2026-09-20@12:00":{"slot":"12:00","dateKey":"2026-09-20","channels":{"dayApp":{"status":"delivered","deliveredAt":"2026-09-20T05:09:39.478Z","lastError":""},"ntfy":{"status":"delivered","deliveredAt":"2026-09-20T05:09:39.478Z","lastError":""}}},"2026-09-21@12:00":{"slot":"12:00","dateKey":"2026-09-21","channels":{"dayApp":{"status":"delivered","deliveredAt":"2026-09-21T05:14:43.323Z","lastError":""},"ntfy":{"status":"delivered","deliveredAt":"2026-09-21T05:14:43.323Z","lastError":""}}},"2026-09-23@20:00":{"slot":"20:00","dateKey":"2026-09-23","channels":{"dayApp":{"status":"delivered","deliveredAt":"2026-09-23T12:52:29.982Z","lastError":""},"ntfy":{"status":"delivered","deliveredAt":"2026-09-23T12:52:29.982Z","lastError":""}}},"2026-09-25@12:00":{"slot":"12:00","dateKey":"2026-09-25","channels":{"dayApp":{"status":"delivered","deliveredAt":"2026-09-25T05:10:57.085Z","lastError":""},"ntfy":{"status":"delivered","deliveredAt":"2026-09-25T05:10:57.085Z","lastError":""}}},"2026-10-04@20:00":{"slot":"20:00","dateKey":"2026-10-04","channels":{"dayApp":{"status":"delivered","deliveredAt":"2026-10-04T12:42:06.965Z","lastError":""},"ntfy":{"status":"delivered","deliveredAt":"2026-10-04T12:42:06.965Z","lastError":""}}},"2026-10-07@12:00":{"slot":"12:00","dateKey":"2026-10-07","channels":{"dayApp":{"status":"delivered","deliveredAt":"2026-10-07T04:05:33.620Z","lastError":""},"ntfy":{"status":"delivered","deliveredAt":"2026-10-07T04:05:33.620Z","lastError":""}}},"2026-11-06@20:00":{"slot":"20:00","dateKey":"2026-11-06","channels":{"dayApp":{"status":"delivered","deliveredAt":"2026-11-06T12:41:46.447Z","lastError":""},"ntfy":{"status":"delivered","deliveredAt":"2026-11-06T12:41:46.447Z","lastError":""}}},"2026-11-07@12:00":{"slot":"12:00","dateKey":"2026-11-07","channels":{"dayApp":{"status":"delivered","deliveredAt":"2026-11-07T04:36:33.952Z","lastError":""},"ntfy":{"status":"delivered","deliveredAt":"2026-11-07T04:36:33.952Z","lastError":""}}},"2026-11-21@20:00":{"slot":"20:00","dateKey":"2026-11-21","channels":{"dayApp":{"status":"delivered","deliveredAt":"2026-11-21T12:32:15.481Z","lastError":""},"ntfy":{"status":"delivered","deliveredAt":"2026-11-21T12:32:15.481Z","lastError":""}}},"2026-11-23@20:00":{"slot":"20:00","dateKey":"2026-11-23","channels":{"dayApp":{"status":"delivered","deliveredAt":"2026-11-23T12:19:21.795Z","lastError":""},"ntfy":{"status":"delivered","deliveredAt":"2026-11-23T12:19:21.795Z","lastError":""}}},"2026-11-25@12:00":{"slot":"12:00","dateKey":"2026-11-25","channels":{"dayApp":{"status":"delivered","deliveredAt":"2026-11-25T04:06:57.972Z","lastError":""},"ntfy":{"status":"delivered","deliveredAt":"2026-11-25T04:06:57.972Z","lastError":""}}},"2026-11-26@12:00":{"slot":"12:00","dateKey":"2026-11-26","channels":{"dayApp":{"status":"delivered","deliveredAt":"2026-11-26T05:25:40.361Z","lastError":""},"ntfy":{"status":"delivered","deliveredAt":"2026-11-26T05:25:40.361Z","lastError":""}}}}};
+      const platformOrder = [{"key":"weibo","name":"微博"},{"key":"douyin","name":"抖音"},{"key":"bilibili","name":"Bilibili"}];
+      const state = { platform: "all" };
+      const gridEl = document.getElementById("rankingGrid");
+      const tabsEl = document.getElementById("rankingTabs");
+      const summaryEl = document.getElementById("rankingSummary");
+      const updatedEl = document.getElementById("rankingUpdated");
+      const topBtn = document.getElementById("topBtn");
+
+      function escapeHtml(value) {
+        return String(value ?? "")
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;")
+          .replaceAll(">", "&gt;")
+          .replaceAll('"', "&quot;")
+          .replaceAll("'", "&#039;");
+      }
+
+      function safeUrl(value) {
+        try {
+          const url = new URL(String(value || ""));
+          return url.protocol === "https:" ? url.href : "#";
+        } catch {
+          return "#";
+        }
+      }
+
+      function formatTime(value) {
+        const date = new Date(value || "");
+        if (!Number.isFinite(date.getTime())) return "尚未更新";
+        return date.toLocaleString("zh-CN", { hour12: false });
+      }
+
+      function movement(item) {
+        if (item.isNew) return '<span class="rank-change new">新</span>';
+        if (item.rankChange > 0) return '<span class="rank-change up">↑' + item.rankChange + '</span>';
+        if (item.rankChange < 0) return '<span class="rank-change down">↓' + Math.abs(item.rankChange) + '</span>';
+        return '<span class="rank-change flat">—</span>';
+      }
+
+      function renderPlatform(definition) {
+        const platform = data.platforms?.[definition.key] || {};
+        const items = Array.isArray(platform.items) ? platform.items : [];
+        const statusClass = platform.status === "success" ? "success" : platform.stale ? "stale" : "failed";
+        const statusText = platform.status === "success" ? "已更新" : platform.stale ? "旧数据" : "获取失败";
+        const rows = items.length
+          ? items.map((item) => `
+              <a class="ranking-row" href="${escapeHtml(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">
+                <span class="rank-number ${item.rank <= 3 ? "top" : ""}">${item.rank}</span>
+                <span class="rank-title">${escapeHtml(item.title)}</span>
+                ${movement(item)}
+              </a>
+            `).join("")
+          : '<div class="empty-state ranking-empty">暂时没有可用榜单数据</div>';
+        return `
+          <section class="panel ranking-card" data-platform-card="${definition.key}">
+            <header class="ranking-card-header">
+              <div>
+                <h2>${escapeHtml(definition.name)}</h2>
+                <span class="meta">${items.length} 条 · ${escapeHtml(formatTime(platform.updatedAt))}</span>
+              </div>
+              <span class="ranking-status ${statusClass}">${statusText}</span>
+            </header>
+            ${platform.errorMessage ? '<div class="ranking-error">' + escapeHtml(platform.errorMessage) + '</div>' : ""}
+            <div class="ranking-list">${rows}</div>
+          </section>
+        `;
+      }
+
+      function render() {
+        const visible = state.platform === "all"
+          ? platformOrder
+          : platformOrder.filter((item) => item.key === state.platform);
+        gridEl.innerHTML = visible.map(renderPlatform).join("");
+        const total = visible.reduce((sum, item) => sum + (data.platforms?.[item.key]?.items?.length || 0), 0);
+        const healthy = visible.filter((item) => data.platforms?.[item.key]?.status === "success").length;
+        summaryEl.textContent = `${visible.length} 个平台 · ${healthy} 个已更新 · ${total} 条`;
+        tabsEl.querySelectorAll("button").forEach((button) => {
+          button.classList.toggle("active", button.dataset.platform === state.platform);
+        });
+      }
+
+      tabsEl.addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-platform]");
+        if (!button) return;
+        state.platform = button.dataset.platform;
+        render();
+      });
+      topBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+      window.addEventListener("scroll", () => topBtn.classList.toggle("show", window.scrollY > 260));
+
+      updatedEl.textContent = `最近检查：${formatTime(data.checkedAt || data.generatedAt)}`;
+      render();
+    </script>
+  </body>
+</html>
