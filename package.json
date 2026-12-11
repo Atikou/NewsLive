@@ -8,6 +8,7 @@
     "start": "node src/server.js",
     "build:pages": "node src/build-pages.js",
     "build:ui": "node src/build-ui.js",
+    "summary:generate": "node src/summarize-news.js",
     "test": "node --test test/*.test.js",
     "test:sources": "node src/test-sources.js",
     "archive:clear": "node src/clear-archive.js"

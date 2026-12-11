@@ -102,3 +102,27 @@ test("来源分类、地区和语言会进入新闻条目", async (t) => {
   assert.equal(result.items[0].language, "zh-CN");
   assert.equal(result.sourceResults[0].category, "财经");
 });
+
+test("公开 JSONP 列表按配置解析，并给北京时间加上时区", async (t) => {
+  const payload = { data: { list: [
+    { title: "带北京时间的报道", url: "https://example.test/one", focus_date: "2026-12-11 00:10:05" },
+    { title: "带时区的报道", url: "https://example.test/two", focus_date: "2026-12-10T12:40:00Z" }
+  ] } };
+  installFetchMock(t, async (url) => new Response(
+    `${url.endsWith("/unexpected") ? "other" : "news"}(${JSON.stringify(payload)});`
+  ));
+  const source = makeSource({
+    type: "json_items", jsonpCallback: "news", itemsPath: "data.list", datePath: "focus_date",
+    dateOffset: "+08:00", titlePaths: [], urlPaths: [], idPaths: [], datePaths: []
+  });
+  const { items, sourceResults } = await crawlAllSources({
+    sources: [source, { ...source, id: "unexpected", url: "https://example.test/unexpected" }],
+    requestTimeoutMs: 1_000
+  });
+
+  assert.equal(sourceResults[0].usableItemCount, 2);
+  assert.equal(new Date(items[0].pubDate).toISOString(), "2026-12-10T16:10:05.000Z");
+  assert.equal(items[1].pubDate, "2026-12-10T12:40:00Z");
+  assert.equal(sourceResults[1].itemCount, 0);
+  assert.match(sourceResults[1].errorMessage, /JSONP 回调格式不匹配/);
+});

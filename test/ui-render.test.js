@@ -9,7 +9,7 @@ import { renderRankingsPage } from "../src/rankings-page.js";
 test("本地与静态归档搜索支持中英文、清空和日期标签组合筛选", async () => {
   const items = [
     { title: "人工智能新闻", publishedAt: "2026-11-08T12:00:00+08:00", tags: ["科技"], relatedLinks: [{ title: "OpenAI launch", url: "https://example.com/ai" }] },
-    { title: "OpenAI 新模型", publishedAt: "2026-11-09T12:00:00+08:00", tags: ["科技"] },
+    { title: "OpenAI releases a new model", titleZh: "发布新模型", publishedAt: "2026-11-09T12:00:00+08:00", tags: ["科技"] },
     { title: "今日体育", publishedAt: "2026-11-09T12:00:00+08:00", tags: ["体育"] }
   ];
   const pages = [
@@ -44,6 +44,8 @@ test("本地与静态归档搜索支持中英文、清空和日期标签组合�
     };
     const count = (n) => assert.equal(elements.get("summary").textContent, `归档 3 条 · 当前显示 ${n} 条`);
     count(3);
+    assert.match(elements.get("list").innerHTML, /发布新模型/);
+    assert.doesNotMatch(elements.get("list").innerHTML, /OpenAI releases a new model/);
     change("searchInput", "  OPENai  ", "input");
     count(2);
     change("dateFilter", "2026-11-09");
@@ -126,28 +128,34 @@ test("回到顶部按钮拥有清晰的独立悬停状态", async () => {
   assert.match(hoverRule[1], /color:\s*#fff/);
 });
 
-test("主题与来源作为独立侧栏且不改变主内容宽度", async () => {
-  const [css, indexHtml] = await Promise.all([
+test("主题与来源固定在新闻内容两侧，打开面板不改变新闻列布局", async () => {
+  const [css, indexHtml, staticTemplate] = await Promise.all([
     readFile(new URL("../public/news-theme.css", import.meta.url), "utf-8"),
-    readFile(new URL("../public/index.html", import.meta.url), "utf-8")
+    readFile(new URL("../public/index.html", import.meta.url), "utf-8"),
+    readFile(new URL("../src/static-page.js", import.meta.url), "utf-8")
   ]);
 
-  assert.match(css, /\.layout\.health-expanded \.health-sidebar\s*\{[^}]*position:\s*absolute/);
-  assert.match(css, /left:\s*calc\(50% \+ 560px\)/);
-  assert.match(css, /\.layout\.filters-expanded \.filter-sidebar\s*\{[^}]*right:\s*calc\(50% \+ 560px\)/);
-  assert.doesNotMatch(css, /\.layout\.health-expanded \.news-column/);
-  assert.doesNotMatch(css, /\.layout\.filters-expanded \.news-column/);
-  assert.doesNotMatch(css, /\.page-main\.main-with-health/);
-  assert.doesNotMatch(indexHtml, /main-with-health/);
+  assert.match(css, /\.layout\.health-expanded \.health-sidebar\s*\{[^}]*position:\s*fixed/);
+  assert.match(css, /\.layout\.filters-expanded \.filter-sidebar\s*\{[^}]*left:[^;}]*var\(--sidebar-space\)/);
+  assert.match(css, /\.layout\.health-expanded \.health-sidebar\s*\{[^}]*right:[^;}]*var\(--sidebar-space\)/);
+  assert.doesNotMatch(css, /\.layout\.(filters-expanded|health-expanded)\s*\{/);
+  const drawerQuery = css.match(/@media \((width < \d+px)\) \{\s*html:has\(\.home-main\)/)?.[1];
+  assert.ok(drawerQuery);
+  for (const home of [indexHtml, staticTemplate]) {
+    assert.ok(home.includes(`window.matchMedia("(${drawerQuery})")`));
+    assert.match(home, /overlayDrawer\.matches && state\.filterExpanded/);
+    assert.match(home, /overlayDrawer\.matches && state\.sourceHealthExpanded/);
+  }
 });
 
-test("手机端侧栏从左侧滑入并通过反向动画退出", async () => {
+test("手机端主题从左、来源从右滑入，支持关闭", async () => {
   const [css, indexHtml] = await Promise.all([
     readFile(new URL("../public/news-theme.css", import.meta.url), "utf-8"),
     readFile(new URL("../public/index.html", import.meta.url), "utf-8")
   ]);
 
   assert.match(css, /transform:\s*translateX\(-105%\)/);
+  assert.match(css, /\.health-sidebar\s*\{\s*transform:\s*translateX\(105%\)/);
   assert.match(css, /transform:\s*translateX\(0\)/);
   assert.match(css, /transition:\s*transform 240ms/);
   assert.match(css, /body\.drawer-open \.drawer-backdrop/);

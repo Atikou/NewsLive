@@ -10,6 +10,7 @@ import {
 import {
   appendNewsArchive,
   cleanupNewsDays,
+  getArchiveItemKey,
   loadNewsArchive,
   loadNewsDays,
   pruneNewsArchiveItems,
@@ -342,11 +343,20 @@ export class NewsCrawler {
       const currentDayItems = Array.isArray(this.newsDays[dateKey]) ? this.newsDays[dateKey] : [];
       const fetchedEvents = clusterNewsItems(dateFilteredItems);
       const translationReadyItems = reuseKnownTranslations(fetchedEvents, currentDayItems);
-      const translated = await translateItemsWithAi(
-        translationReadyItems,
-        settings.aiTranslation
+      const archiveRetentionDays = settings.newsRetention.archiveRetentionDays;
+      const { items: retainedArchive } = pruneNewsArchiveItems(
+        (await loadNewsArchive()).items,
+        archiveRetentionDays,
+        nowLocal
       );
-      const finalItems = translated.items.map((item) =>
+      const archivePending = retainedArchive.filter((item) => !String(item.titleZh || "").trim());
+      // Saved titles stay eligible across crawls, even after their source feed drops them.
+      const translated = await translateItemsWithAi(
+        [...archivePending, ...Object.values(this.newsDays).flat(), ...translationReadyItems],
+        settings.aiTranslation,
+        new Map(sources.map(({ name, language }) => [name, language]))
+      );
+      const finalItems = reuseKnownTranslations(translationReadyItems, currentDayItems).map((item) =>
         tagItemWithTopics(item, topics)
       );
       const existingEventIds = new Set(currentDayItems.map((item) => item.eventId).filter(Boolean));
@@ -370,6 +380,7 @@ export class NewsCrawler {
           removedItems.map((item) => ({
             eventId: item.eventId || "",
             title: getDisplayTitle(item),
+            titleZh: item.titleZh,
             url: item.url || "",
             tags: Array.from(
               new Set(item.matchedTopicNames || [])
@@ -384,21 +395,30 @@ export class NewsCrawler {
             categories: item.categories || [],
             region: item.region || "",
             regions: item.regions || [],
+            ...(item.language ? { language: item.language } : {}),
             archivedAt
           }))
         );
       }
 
-      let archiveItems = (await loadNewsArchive()).items;
-      if (Number(settings.newsRetention.archiveRetentionDays) > 0) {
-        const pruned = pruneNewsArchiveItems(
-          archiveItems,
-          settings.newsRetention.archiveRetentionDays,
-          nowLocal
-        );
-        if (pruned.removed > 0) await saveNewsArchive(pruned.items);
-        archiveItems = pruned.items;
+      const archiveTranslations = new Map(
+        archivePending.filter((item) => item.titleZh?.trim()).map((item) =>
+          [getArchiveItemKey(item), item.titleZh]
+        )
+      );
+      const { items: archiveItems, removed } = pruneNewsArchiveItems(
+        (await loadNewsArchive()).items,
+        archiveRetentionDays,
+        nowLocal
+      );
+      let archiveChanged = removed > 0;
+      for (const item of archiveItems) {
+        const titleZh = archiveTranslations.get(getArchiveItemKey(item));
+        if (!titleZh || item.titleZh?.trim()) continue;
+        item.titleZh = titleZh;
+        archiveChanged = true;
       }
+      if (archiveChanged) await saveNewsArchive(archiveItems);
       this.newsArchiveCount = archiveItems.length;
       await saveNewsDays(this.newsDays, { lastFetchAt: now.toISOString() });
 

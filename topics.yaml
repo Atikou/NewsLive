@@ -21,10 +21,18 @@ topics:
       - 俄罗斯
       - 乌克兰
       - 俄乌
+      - 顿巴斯
       - 以色列
       - 巴勒斯坦
       - 加沙
+      - 约旦河西岸
       - 中东
+      - 胡塞武装
+      - 红海
+      - 苏丹内战
+      - 达尔富尔
+      - 南海争端
+      - 人道援助
       - 北约
       - 欧盟
       - 联合国
@@ -40,10 +48,21 @@ topics:
       - Iran
       - Russia
       - Ukraine
+      - Donbas
       - Israel
       - Palestine
       - Gaza
+      - West Bank
+      - Houthis
+      - Red Sea
+      - Sudan war
+      - Sudan conflict
+      - Darfur
+      - South China Sea
+      - humanitarian aid
       - NATO
+      - European Union
+      - UN Security Council
       - geopolitics
       - sanctions
       - ceasefire
@@ -68,12 +87,36 @@ topics:
       - 具身智能
       - 推理模型
       - AI芯片
+      - AI编程
+      - AI 编程
+      - 编程智能体
+      - 智能体协议
+      - 智能体互操作
+      - 智能体技能
+      - 工具调用
+      - 模型评测
+      - AI安全
+      - AI 安全
+      - 人工智能安全
+      - 提示注入
       - LLM
       - AGI
       - RAG
       - MCP
       - Agentic
       - Model Context Protocol
+      - Agent2Agent
+      - A2A protocol
+      - Agent Skills
+      - coding agent
+      - tool calling
+      - function calling
+      - model evaluation
+      - prompt injection
+      - AI safety
+      - OpenAI Codex
+      - Codex CLI
+      - Cursor AI
       - OpenAI
       - ChatGPT
       - DeepSeek
@@ -130,6 +173,10 @@ topics:
       - 中央政策
       - 政府工作报告
       - 中央一号文件
+      - 中央经济工作会议
+      - 十五五规划
+      - '“十五五”规划'
+      - 全国统一大市场
       - 中国政府网
       - State Council of China
       - National People's Congress
@@ -172,6 +219,7 @@ topics:
       - 工伤保险
       - 生育保险
       - 就业政策
+      - 就业优先
       - 最低工资
       - 劳动合同
       - 劳动权益
@@ -182,6 +230,8 @@ topics:
       - 住房公积金
       - 保障性住房
       - 房地产政策
+      - 住房需求支持
+      - 城市更新
       - 房贷利率
       - 生育政策
       - 育儿补贴
@@ -198,6 +248,11 @@ topics:
       - 食品安全
       - 个人信息保护
       - 公共服务
+      - 居民增收
+      - 劳动报酬
+      - 拖欠中小企业账款
+      - 地方政府债务
+      - 化债方案
       - government policy
       - legislation
       - social security
@@ -231,3 +286,219 @@ topics:
       - cctv.com
       - cnr.cn
       - chinanews.com.cn
+
+  - id: international-economy
+    name: 国际经济
+    description: 全球经济与央行政策、跨境贸易、金融市场、能源、有色金属、存储芯片供应链与加密资产
+    enabled: true
+    push: false
+    keywords:
+      - 国际经济
+      - 全球经济
+      - 世界经济
+      - 二十国集团
+      - G20
+      - 国际货币基金组织
+      - IMF
+      - 世界银行
+      - 世界贸易组织
+      - WTO
+      - 美联储
+      - 欧洲央行
+      - 日本央行
+      - 英国央行
+      - 印度央行
+      - 美国通胀
+      - 美国非农
+      - 美国加息
+      - 美元指数
+      - 美债收益率
+      - 美股
+      - 标普500
+      - 标普 500
+      - 全球股市
+      - 美国国债
+      - 国际油价
+      - 原油期货
+      - 布伦特原油
+      - 石油输出国组织
+      - OPEC
+      - 国际贸易
+      - 跨境贸易
+      - 关税
+      - 贸易协议
+      - 贸易谈判
+      - 贸易平衡
+      - 平衡的贸易
+      - 贸易战
+      - 贸易休战
+      - 贸易顺差
+      - 贸易逆差
+      - 芯片出口管制
+      - 半导体出口
+      - 出口合规
+      - 汽车出口
+      - 全球供应链
+      - 关键矿产
+      - 稀土出口
+      # 存储芯片厂商、品类与供需。
+      - 美光
+      - 海力士
+      - 三星存储
+      - 存储芯片
+      - 高带宽内存
+      - 服务器内存
+      - 内存芯片
+      - 内存价格
+      - 内存涨价
+      - 内存短缺
+      - 内存供需
+      - 内存供应
+      - 内存产能
+      - 内存市场
+      - 闪存价格
+      - Micron
+      - Hynix
+      - Samsung Memory
+      - HBM
+      - HBM3E
+      - HBM4
+      - HBM4E
+      - DRAM
+      - NAND flash
+      - DDR5
+      - high-bandwidth memory
+      - high bandwidth memory
+      - memory chip
+      - memory price
+      - memory supply
+      - memory shortage
+      # 有色金属行情、矿产供给与交易所。
+      - 有色金属
+      - 工业金属
+      - 基本金属
+      - 贵金属
+      - 金价
+      - 银价
+      - 铜价
+      - 铝价
+      - 镍价
+      - 锌价
+      - 锡价
+      - 铅价
+      - 锂价
+      - 钴价
+      - 铜期货
+      - 铝期货
+      - 沪铜
+      - 沪铝
+      - 伦铜
+      - 伦铝
+      - 铜精矿
+      - 电解铝
+      - 铝土矿
+      - 镍矿
+      - 碳酸锂
+      - 氢氧化锂
+      - 伦敦金属交易所
+      - LME
+      - COMEX
+      - non-ferrous metal
+      - nonferrous metal
+      - base metals
+      - precious metals
+      - gold price
+      - silver price
+      - copper price
+      - copper futures
+      - copper concentrate
+      - aluminium price
+      - aluminum price
+      - bauxite
+      - nickel price
+      - nickel ore
+      - zinc price
+      - tin price
+      - lead price
+      - lithium price
+      - lithium carbonate
+      - lithium hydroxide
+      - cobalt price
+      # 加密资产行情、交易平台与监管。
+      - 加密货币
+      - 加密资产
+      - 加密市场
+      - 虚拟资产交易
+      - 虚拟货币交易
+      - 比特币
+      - 以太坊
+      - 以太币
+      - 稳定币
+      - 泰达币
+      - 币安
+      - 去中心化金融
+      - 数字资产监管
+      - 数字资产交易
+      - Bitcoin
+      - Ethereum
+      - XRP
+      - USDT
+      - USDC
+      - cryptocurrency
+      - cryptocurrencies
+      - stablecoin
+      - stablecoins
+      - Binance
+      - Coinbase
+      - crypto asset
+      - crypto market
+      - crypto exchange
+      - crypto ETF
+      - crypto regulation
+      - BTC ETF
+      - ETH ETF
+      - Solana ETF
+      - Solana price
+      - decentralized finance
+      - decentralised finance
+      - global economy
+      - world economic outlook
+      - Federal Reserve
+      - FOMC
+      - Fed rate
+      - Fed hikes
+      - Fed cuts
+      - Fed raises
+      - Fed holds
+      - Fed chair
+      - European Central Bank
+      - Bank of Japan
+      - Bank of England
+      - Reserve Bank of India
+      - nonfarm payrolls
+      - US inflation
+      - US dollar index
+      - Treasury yield
+      - S&P 500
+      - global stock markets
+      - Brent crude
+      - oil prices
+      - oil falls
+      - global trade
+      - trade agreement
+      - trade talks
+      - trade negotiations
+      - balanced trade
+      - trade deal
+      - trade truce
+      - trade surplus
+      - trade deficit
+      - trade war
+      - tariff
+      - tariffs
+      - export controls
+      - chip export
+      - semiconductor exports
+      - global supply chain
+      - critical minerals
+      - rare earth exports

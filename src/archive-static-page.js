@@ -19,6 +19,7 @@ export function renderArchiveStaticPage(payload) {
         </a>
         <nav class="site-nav" aria-label="主导航">
           <a class="nav-link" href="./index.html">今日新闻</a>
+          <a class="nav-link" href="./summary.html">新闻总结</a>
           <a class="nav-link" href="./rankings.html">实时榜单</a>
           <a class="nav-link active" href="./archive.html">新闻归档</a>
         </nav>
@@ -155,7 +156,7 @@ export function renderArchiveStaticPage(payload) {
                     <span>发布 \${escapeHtml(formatDate(item.publishedAt))}</span>
                     <span>归档 \${escapeHtml(formatDate(item.archivedAt))}</span>
                   </div>
-                  <h2 class="news-item-title"><a href="\${escapeHtml(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">\${escapeHtml(item.title || item.url)}</a></h2>
+                  <h2 class="news-item-title"><a href="\${escapeHtml(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">\${escapeHtml(item.titleZh || item.title || item.url)}</a></h2>
                   \${relatedLinks.length ? '<details class="related-links"><summary>查看其他来源（' + relatedLinks.length + '）</summary><div>' + relatedLinks.map((link) => '<a href="' + escapeHtml(safeUrl(link.url)) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(link.source || link.title || "相关报道") + '</a>').join("") + '</div></details>' : ""}
                   <div class="tags">\${(item.tags || []).map((tag) => \`<span class="tag">\${escapeHtml(tag)}</span>\`).join("")}</div>
                 </article>

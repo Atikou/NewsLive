@@ -158,7 +158,14 @@ async function fetchJson(source, timeoutMs) {
   if (!response.ok) {
     throw new Error(`HTTP ${response.status} on ${finalUrl}`);
   }
-  return response.json();
+  if (!source.jsonpCallback) return response.json();
+
+  const text = (await response.text()).trim();
+  const opening = `${source.jsonpCallback}(`;
+  if (!text.startsWith(opening) || !/\)\s*;?$/.test(text)) {
+    throw new Error(`JSONP 回调格式不匹配: ${source.id}`);
+  }
+  return JSON.parse(text.slice(opening.length, text.lastIndexOf(")")));
 }
 
 function extractHtmlLinks(html, source) {
@@ -218,6 +225,14 @@ function extractRssItems(xml, source) {
 function hasUsablePublishedDate(item) {
   if (!item?.pubDate) return false;
   return Number.isFinite(new Date(item.pubDate).getTime());
+}
+
+function parseSourceDate(value, offset) {
+  const date = String(value ?? "").trim();
+  if (offset && /^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?$/.test(date)) {
+    return `${date.replace(" ", "T")}${offset}`;
+  }
+  return date || undefined;
 }
 
 async function crawlMarkdownLinkedPages(source, timeoutMs) {
@@ -290,7 +305,7 @@ async function crawlJsonItems(source, timeoutMs) {
         url: absoluteUrl,
         source: source.name,
         fetchedAt: now,
-        pubDate: dateValue ? String(dateValue) : undefined
+        pubDate: parseSourceDate(dateValue, source.dateOffset)
       };
     })
     .filter(Boolean);

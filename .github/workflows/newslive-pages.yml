@@ -50,7 +50,7 @@ jobs:
           NTFY_PUSH_URL: ${{ secrets.NTFY_PUSH_URL }}
           NTFY_BEARER_TOKEN: ${{ secrets.NTFY_BEARER_TOKEN }}
           NEWS_TIMEZONE: ${{ vars.NEWS_TIMEZONE }}
-          # 默认 Google；需要 DeepSeek 时将仓库变量设置为 deepseek。
+          # 默认 Google 和 MyMemory；需要 DeepSeek 时将仓库变量设置为 deepseek。
           TRANSLATION_PROVIDER: ${{ vars.TRANSLATION_PROVIDER }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_API_URL: ${{ secrets.DEEPSEEK_API_URL || vars.DEEPSEEK_API_URL }}
@@ -71,8 +71,9 @@ jobs:
 
       - name: Commit updated crawl data
         run: |
-          if [ -n "$(git status --porcelain docs data/news-days.json data/news-archive.json data/push-queue.json data/push-delivery.json data/rankings.json)" ]; then
+          if [ -n "$(git status --porcelain docs data/news-days.json data/news-archive.json data/push-queue.json data/push-delivery.json data/rankings.json data/news-summary.json)" ]; then
             git add docs data/news-days.json data/news-archive.json data/push-queue.json data/push-delivery.json data/rankings.json
+            if [ -f data/news-summary.json ]; then git add data/news-summary.json; fi
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
             git commit -m "chore: update pages crawl output"
