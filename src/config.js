@@ -307,7 +307,7 @@ export async function loadSettings() {
     newsSummary: {
       enabled: toBoolean(newsSummaryConfig.enabled, false),
       range: newsSummaryConfig.range === "today" ? "today" : "yesterday",
-      time: parseDailyTimes([newsSummaryConfig.time], ["08:07"])[0],
+      time: parseDailyTimes([newsSummaryConfig.time], ["09:00"])[0],
       model: String(newsSummaryConfig.model || "deepseek-flash").trim(),
       articleHosts: toStringArray(newsSummaryConfig.article_hosts).map((host) => host.toLowerCase()),
       requestTimeoutSeconds: toPositiveInt(newsSummaryConfig.request_timeout_seconds, 90)
