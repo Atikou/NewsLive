@@ -56,15 +56,17 @@ export function renderStaticPage(payload) {
                 <button id="filterCloseBtn" class="drawer-close" type="button" aria-label="关闭主题与 Tag"></button>
               </div>
             </div>
-            <p class="meta facet-help">勾选主题后显示所属 Tag，可同时选择多个主题。</p>
-            <section class="facet-section" aria-labelledby="topicFilterTitle">
-              <h3 id="topicFilterTitle" class="facet-section-title">主题</h3>
-              <div id="topicFilterList" class="topic-filter-list"></div>
-            </section>
-            <section class="facet-section" aria-labelledby="tagFilterTitle">
-              <h3 id="tagFilterTitle" class="facet-section-title">Tag</h3>
-              <div id="tagGroups" class="tag-groups"></div>
-            </section>
+            <div class="sidebar-content">
+              <p class="meta facet-help">勾选主题后显示所属 Tag，可同时选择多个主题。</p>
+              <section class="facet-section" aria-labelledby="topicFilterTitle">
+                <h3 id="topicFilterTitle" class="facet-section-title">主题</h3>
+                <div id="topicFilterList" class="topic-filter-list"></div>
+              </section>
+              <section class="facet-section" aria-labelledby="tagFilterTitle">
+                <h3 id="tagFilterTitle" class="facet-section-title">Tag</h3>
+                <div id="tagGroups" class="tag-groups"></div>
+              </section>
+            </div>
           </section>
         </aside>
         <aside id="healthSidebar" class="health-sidebar" aria-hidden="true" inert>
@@ -73,9 +75,11 @@ export function renderStaticPage(payload) {
               <h2 class="panel-title">来源状态</h2>
               <button id="healthCloseBtn" class="drawer-close" type="button" aria-label="关闭来源状态"></button>
             </div>
-            <div id="healthSummary" class="meta health-summary"></div>
-            <div id="healthFilters" class="health-filter"></div>
-            <div id="healthList" class="health-list"></div>
+            <div class="sidebar-content">
+              <div id="healthSummary" class="meta health-summary"></div>
+              <div id="healthFilters" class="health-filter"></div>
+              <div id="healthList" class="health-list"></div>
+            </div>
           </section>
         </aside>
         <div class="news-column">
