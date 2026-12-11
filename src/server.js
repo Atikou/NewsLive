@@ -3,7 +3,10 @@ import express from "express";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { NewsCrawler } from "./crawler.js";
-import { loadNewsArchive } from "./persistence.js";
+import { loadNewsArchive, loadNewsSummary } from "./persistence.js";
+import { loadSettings } from "./config.js";
+import { updateScheduledNewsSummary } from "./news-summary.js";
+import { renderNewsSummaryPage } from "./news-summary-page.js";
 import { loadRankings } from "./rankings.js";
 import { renderRankingsPage } from "./rankings-page.js";
 
@@ -99,6 +102,14 @@ app.get("/rankings.html", async (_, res, next) => {
   }
 });
 
+app.get("/summary.html", async (_, res, next) => {
+  try {
+    res.type("html").send(renderNewsSummaryPage(await loadNewsSummary()));
+  } catch (error) {
+    next(error);
+  }
+});
+
 app.post("/api/refresh", requireAdmin, async (_, res) => {
   const result = await crawler.run("manual");
   if (result.reason === "min_interval") {
@@ -127,11 +138,16 @@ async function boot() {
   }
   await crawler.hydrateCachedState();
 
+  const crawlAndSummarize = async (reason) => {
+    const result = await crawler.run(reason);
+    if (!result.error && !result.skipped) await updateScheduledNewsSummary(await loadSettings());
+  };
   const scheduleNext = () => {
     const waitMs = Math.max(crawler.getState().intervalMs || 30 * 60 * 1000, 5_000);
     setTimeout(async () => {
-      await crawler.run("scheduled");
-      scheduleNext();
+      await crawlAndSummarize("scheduled")
+        .catch((error) => console.error("Scheduled crawl failed", error))
+        .finally(scheduleNext);
     }, waitMs);
   };
 
@@ -140,8 +156,7 @@ async function boot() {
     console.log(`NewsLive running on http://${HOST}:${PORT}`);
   });
 
-  crawler
-    .run("startup")
+  crawlAndSummarize("startup")
     .catch((error) => console.error("Startup crawl failed", error))
     .finally(scheduleNext);
 }

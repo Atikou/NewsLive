@@ -1,3 +1,8 @@
+import { requestDeepSeekJson } from "./deepseek.js";
+
+const MYMEMORY_MAX_TITLE_BYTES = 500;
+const MYMEMORY_FREE_DAILY_CHARS = 5_000;
+
 function withTimeout(timeoutMs) {
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
@@ -20,127 +25,6 @@ function shouldTranslateTitle(title, onlyNonChinese) {
   return /[A-Za-z]/.test(text);
 }
 
-function extractJsonObject(text) {
-  const content = String(text || "").trim();
-  if (!content) {
-    return null;
-  }
-  try {
-    return JSON.parse(content);
-  } catch {
-    // Try to recover from model outputs with extra text.
-  }
-  const match = content.match(/\{[\s\S]*\}/);
-  if (!match) {
-    return null;
-  }
-  try {
-    return JSON.parse(match[0]);
-  } catch {
-    return null;
-  }
-}
-
-function resolveRequestUrl(apiUrl, apiFormat) {
-  const raw = String(apiUrl || "").trim();
-  if (!raw) {
-    return "";
-  }
-
-  let parsed;
-  try {
-    parsed = new URL(raw);
-  } catch {
-    return raw;
-  }
-
-  const path = parsed.pathname.replace(/\/+$/, "") || "/";
-  if (apiFormat === "anthropic") {
-    if (path === "/") {
-      parsed.pathname = "/v1/messages";
-    } else if (path === "/anthropic") {
-      parsed.pathname = "/anthropic/v1/messages";
-    }
-  } else if (path === "/") {
-    parsed.pathname = "/chat/completions";
-  } else if (path === "/v1") {
-    parsed.pathname = "/v1/chat/completions";
-  }
-  return parsed.toString();
-}
-
-function buildOpenAiRequest(prompt, config) {
-  const body = {
-    model: config.model,
-    max_tokens: 1200,
-    temperature: 0,
-    stream: false,
-    response_format: { type: "json_object" },
-    messages: [
-      {
-        role: "system",
-        content: "You translate news titles and always return valid JSON."
-      },
-      {
-        role: "user",
-        content: prompt
-      }
-    ]
-  };
-  if (config.thinkingMode) {
-    body.thinking = { type: config.thinkingMode };
-  }
-
-  return {
-    headers: {
-      "Content-Type": "application/json",
-      Authorization: `Bearer ${config.apiKey}`,
-      ...config.headers
-    },
-    body
-  };
-}
-
-function buildAnthropicRequest(prompt, config) {
-  const body = {
-    model: config.model,
-    max_tokens: 1200,
-    temperature: 0,
-    messages: [
-      {
-        role: "user",
-        content: prompt
-      }
-    ]
-  };
-  if (config.thinkingMode) {
-    body.thinking = { type: config.thinkingMode };
-  }
-
-  return {
-    headers: {
-      "Content-Type": "application/json",
-      "x-api-key": config.apiKey,
-      "anthropic-version": config.anthropicVersion,
-      ...config.headers
-    },
-    body
-  };
-}
-
-function extractModelText(payload) {
-  const openAiContent = payload?.choices?.[0]?.message?.content;
-  if (typeof openAiContent === "string") {
-    return openAiContent.trim();
-  }
-
-  return (payload?.content || [])
-    .filter((part) => part && part.type === "text")
-    .map((part) => part.text || "")
-    .join("\n")
-    .trim();
-}
-
 async function translateBatch(batch, config) {
   const prompt = [
     "Translate the following news titles into Simplified Chinese.",
@@ -152,37 +36,15 @@ async function translateBatch(batch, config) {
     ...batch.map((item, index) => `${index + 1}. ${item.title}`)
   ].join("\n");
 
-  const timeout = withTimeout(Math.max(config.requestTimeoutSeconds * 1000, 5_000));
-  try {
-    const apiFormat = config.apiFormat === "anthropic" ? "anthropic" : "openai";
-    const request =
-      apiFormat === "anthropic"
-        ? buildAnthropicRequest(prompt, config)
-        : buildOpenAiRequest(prompt, config);
-    const response = await fetch(resolveRequestUrl(config.apiUrl, apiFormat), {
-      method: "POST",
-      headers: request.headers,
-      body: JSON.stringify(request.body),
-      signal: timeout.signal
-    });
-
-    if (!response.ok) {
-      const body = await response.text();
-      throw new Error(`翻译接口请求失败 (${response.status}): ${body.slice(0, 200)}`);
-    }
-
-    const payload = await response.json();
-    const modelText = extractModelText(payload);
-
-    const parsed = extractJsonObject(modelText);
-    const translations = parsed && Array.isArray(parsed.translations) ? parsed.translations : null;
-    if (!translations || translations.length !== batch.length) {
-      throw new Error("翻译结果格式不正确");
-    }
-    return translations.map((value) => String(value || "").trim());
-  } finally {
-    timeout.done();
+  const { data } = await requestDeepSeekJson(prompt, config, {
+    system: "You translate news titles and always return valid JSON.",
+    label: "翻译"
+  });
+  const translations = data && Array.isArray(data.translations) ? data.translations : null;
+  if (!translations || translations.length !== batch.length) {
+    throw new Error("翻译结果格式不正确");
   }
+  return translations.map((value) => String(value || "").trim());
 }
 
 async function translateGoogleTitle(title, config) {
@@ -192,7 +54,9 @@ async function translateGoogleTitle(title, config) {
   try {
     const response = await fetch(url, { signal: timeout.signal });
     if (!response.ok) {
-      throw new Error(`Google 翻译接口请求失败 (${response.status})`);
+      throw Object.assign(new Error(`Google 翻译接口请求失败 (${response.status})`), {
+        status: response.status
+      });
     }
     const payload = await response.json();
     const segments = payload?.[0];
@@ -208,7 +72,67 @@ async function translateGoogleTitle(title, config) {
   }
 }
 
-export async function translateItemsWithAi(items, config) {
+async function translateMyMemoryTitle(title, config) {
+  const url = new URL("https://api.mymemory.translated.net/get");
+  url.search = new URLSearchParams({ q: title, langpair: "en|zh-CN" });
+  const timeout = withTimeout(Math.max(config.requestTimeoutSeconds * 1000, 5_000));
+  try {
+    const response = await fetch(url, { signal: timeout.signal });
+    const payload = response.ok ? await response.json() : null;
+    const status = payload?.quotaFinished === true ? 429 : Number(payload?.responseStatus ?? response.status);
+    if (status !== 200) {
+      throw Object.assign(new Error(`MyMemory 翻译接口请求失败 (${status})`), { status });
+    }
+    const translated = payload?.responseData?.translatedText?.trim();
+    if (!containsChinese(translated)) throw new Error("MyMemory 未返回中文译文");
+    return translated;
+  } finally {
+    timeout.done();
+  }
+}
+
+function translateFreeBatch(batch, config, availability, sourceLanguages) {
+  let batchUsesMyMemory = false;
+  return Promise.allSettled(batch.map(async ({ title, items }) => {
+    const myMemoryChars = availability.myMemoryChars > 0 &&
+      Buffer.byteLength(title, "utf8") <= MYMEMORY_MAX_TITLE_BYTES &&
+      items.some((item) => /^en(?:-|$)/i.test(item.language || sourceLanguages.get(item.source) || ""))
+      ? [...title].length : 0;
+    const canUseMyMemory = () => myMemoryChars > 0 && myMemoryChars <= availability.myMemoryChars;
+    const useMyMemory = canUseMyMemory() &&
+      (!availability.google || (batch.length > 1 && !batchUsesMyMemory));
+    if (!useMyMemory && !availability.google) return;
+    if (useMyMemory) batchUsesMyMemory = true;
+
+    async function request(viaMyMemory) {
+      try {
+        if (viaMyMemory) {
+          availability.myMemoryChars -= myMemoryChars;
+          return await translateMyMemoryTitle(title, config);
+        }
+        return await translateGoogleTitle(title, config);
+      } catch (error) {
+        if (error?.status === 429) {
+          if (viaMyMemory) availability.myMemoryChars = 0;
+          else availability.google = false;
+        }
+        throw error;
+      }
+    }
+
+    try {
+      return await request(useMyMemory);
+    } catch (error) {
+      // Retry only through the other provider when the first one is rate limited.
+      if (error?.status === 429 && (useMyMemory ? availability.google : canUseMyMemory())) {
+        return request(!useMyMemory);
+      }
+      throw error;
+    }
+  }));
+}
+
+export async function translateItemsWithAi(items, config, sourceLanguages = new Map()) {
   if (!config || !config.enabled) {
     return { items, translatedCount: 0, errorMessage: "" };
   }
@@ -227,14 +151,17 @@ export async function translateItemsWithAi(items, config) {
     };
   }
 
-  const candidates = items
-    .map((item, index) => ({ item, index }))
-    .filter(
-      ({ item }) =>
-        !String(item?.titleZh || "").trim() &&
-        shouldTranslateTitle(item.title, config.onlyNonChinese)
-    )
-    .slice(0, config.maxItemsPerRun);
+  const candidatesByTitle = new Map();
+  for (const item of items) {
+    if (String(item?.titleZh || "").trim() ||
+        !shouldTranslateTitle(item?.title, config.onlyNonChinese)) continue;
+    const title = item.title;
+    if (!candidatesByTitle.has(title)) {
+      candidatesByTitle.set(title, { title, items: [] });
+    }
+    candidatesByTitle.get(title).items.push(item);
+  }
+  const candidates = [...candidatesByTitle.values()].slice(0, config.maxItemsPerRun);
 
   if (!candidates.length) {
     return { items, translatedCount: 0, errorMessage: "" };
@@ -242,26 +169,27 @@ export async function translateItemsWithAi(items, config) {
 
   let translatedCount = 0;
   const batchErrors = [];
+  const availability = { google: true, myMemoryChars: config.mymemoryEnabled ? MYMEMORY_FREE_DAILY_CHARS : 0 };
   for (let start = 0; start < candidates.length; start += config.batchSize) {
-    const batch = candidates.slice(start, start + config.batchSize).map(({ item }) => item);
+    const batch = candidates.slice(start, start + config.batchSize);
     try {
       const translated = provider === "google"
-        ? await Promise.allSettled(batch.map((item) => translateGoogleTitle(item.title, config)))
+        ? await translateFreeBatch(batch, config, availability, sourceLanguages)
         : (await translateBatch(batch, config)).map((value) => ({ status: "fulfilled", value }));
       for (let i = 0; i < translated.length; i += 1) {
         if (translated[i].status === "rejected") {
           batchErrors.push(translated[i].reason?.message || "unknown");
           continue;
         }
-        const target = candidates[start + i].item;
         const titleZh = translated[i].value;
         if (!titleZh) continue;
-        target.titleZh = titleZh;
+        for (const item of batch[i].items) item.titleZh = titleZh;
         translatedCount += 1;
       }
     } catch (error) {
       batchErrors.push(error?.message || "unknown");
     }
+    if (provider === "google" && !availability.google && !availability.myMemoryChars) break;
   }
 
   const errorMessage = batchErrors.length

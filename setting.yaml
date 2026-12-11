@@ -22,12 +22,14 @@ news_retention:
   # 归档（news-archive.json）保留最近多少天；按 archivedAt 优先、否则 publishedAt 与当前时间比较；<=0 表示不按时间裁剪归档
   archive_retention_days: 7
 
-# 标题翻译（默认使用 Google 免费接口，无需 API Key）
+# 标题翻译（默认使用 Google 和 MyMemory 的免费接口，无需 API Key）
 ai_translation:
   # 是否启用标题翻译（翻译为中文）
   enabled: true
   # 可选 google / deepseek；TRANSLATION_PROVIDER 环境变量可覆盖
   provider: google
+  # 启用 MyMemory 分担英文标题（匿名免费额度每天 5000 字符）
+  mymemory_enabled: true
   # 以下接口格式和思考模式仅用于 DeepSeek 备选服务
   # 接口格式可选 openai / anthropic；不配置时会根据 api_url 自动识别
   # api_format: openai
@@ -35,7 +37,7 @@ ai_translation:
   # thinking_mode: disabled
   # 每次获取最多翻译多少条标题
   max_items_per_run: 200
-  # Google 每批并发请求数；DeepSeek 单次请求批量翻译条数
+  # 免费接口每批总并发请求数；DeepSeek 单次请求批量翻译条数
   batch_size: 8
   # 翻译请求超时（秒）
   request_timeout_seconds: 60
@@ -45,6 +47,31 @@ ai_translation:
   anthropic_version: "2023-06-01"
   # DeepSeek 额外请求头（对接自定义兼容网关时可用）
   headers: {}
+
+# 每天生成一份新闻总结，通过现有抓取任务在指定时间后执行。
+news_summary:
+  enabled: true
+  # yesterday 为昨天全天；today 为今天 00:00 到 time（以项目时区为准）。
+  range: yesterday
+  time: "08:07"
+  model: deepseek-flash
+  request_timeout_seconds: 90
+  # 允许抓取正文和跟随跳转的新闻出版商域名，含其子域名。
+  article_hosts:
+    - chinanews.com.cn
+    - theguardian.com
+    - propublica.org
+    - apnews.com
+    - reuters.com
+    - bbc.com
+    - bbc.co.uk
+    - news.cn
+    - cctv.com
+    - lemonde.fr
+    - aljazeera.com
+    - theregister.com
+    - techcrunch.com
+    - sec.gov
 
 push:
   # 是否启用重点内容推送

@@ -21,6 +21,7 @@ export function renderRankingsPage(payload) {
         </a>
         <nav class="site-nav" aria-label="主导航">
           <a class="nav-link" href="./index.html">今日新闻</a>
+          <a class="nav-link" href="./summary.html">新闻总结</a>
           <a class="nav-link active" href="./rankings.html">实时榜单</a>
           <a class="nav-link" href="./archive.html">新闻归档</a>
         </nav>
@@ -123,7 +124,7 @@ export function renderRankingsPage(payload) {
               <span class="ranking-status \${statusClass}">\${statusText}</span>
             </header>
             \${platform.errorMessage ? '<div class="ranking-error">' + escapeHtml(platform.errorMessage) + '</div>' : ""}
-            <div class="ranking-list">\${rows}</div>
+            <div class="ranking-list" role="region" aria-label="\${escapeHtml(definition.name)}榜单" tabindex="0">\${rows}</div>
           </section>
         \`;
       }

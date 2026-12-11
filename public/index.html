@@ -17,39 +17,37 @@
         </a>
         <nav class="site-nav" aria-label="主导航">
           <a class="nav-link active" href="/">今日新闻</a>
+          <a class="nav-link" href="/summary.html">新闻总结</a>
           <a class="nav-link" href="/rankings.html">实时榜单</a>
           <a class="nav-link" href="/archive.html">新闻归档</a>
         </nav>
       </div>
     </header>
 
-    <main id="pageMain" class="page-main">
-      <section class="page-heading">
-        <div>
-          <p class="eyebrow">Live briefing</p>
-          <h1 class="page-title">今日新闻</h1>
-          <p class="page-lede">聚合可信新闻来源，按关注主题筛选重点信息，并保留原始报道链接。</p>
-        </div>
-        <div class="heading-actions">
-          <a class="button" href="/archive.html">查看归档</a>
-          <button id="filterToggleBtn" type="button" aria-expanded="false">主题与 Tag</button>
-          <button id="healthToggleBtn" type="button">来源状态</button>
-        </div>
-      </section>
-
+    <main id="pageMain" class="page-main home-main">
       <div class="layout" id="layoutRoot">
-        <aside class="filter-sidebar">
+        <section class="page-heading">
+          <div>
+            <p class="eyebrow">Live briefing</p>
+            <h1 class="page-title">今日新闻</h1>
+            <p class="page-lede">聚合可信新闻来源，按关注主题筛选重点信息，并保留原始报道链接。</p>
+          </div>
+          <div class="heading-actions">
+            <a class="button" href="/archive.html">查看归档</a>
+            <button id="filterToggleBtn" type="button" aria-expanded="false" aria-controls="filterSidebar">主题与 Tag</button>
+            <button id="healthToggleBtn" type="button" aria-expanded="false" aria-controls="healthSidebar">来源状态</button>
+          </div>
+        </section>
+        <aside id="filterSidebar" class="filter-sidebar" aria-hidden="true" inert>
           <section class="panel facet-panel">
             <div class="facet-panel-heading">
-              <div>
-                <h2 class="panel-title">主题与 Tag</h2>
-                <p class="meta facet-help">勾选主题后显示所属 Tag，可同时选择多个主题。</p>
-              </div>
+              <h2 class="panel-title">主题与 Tag</h2>
               <div class="facet-heading-actions">
                 <button id="filterResetBtn" class="facet-reset" type="button">重置</button>
-                <button id="filterCloseBtn" class="drawer-close" type="button" aria-label="关闭主题与 Tag">×</button>
+                <button id="filterCloseBtn" class="drawer-close" type="button" aria-label="关闭主题与 Tag"></button>
               </div>
             </div>
+            <p class="meta facet-help">勾选主题后显示所属 Tag，可同时选择多个主题。</p>
             <section class="facet-section" aria-labelledby="topicFilterTitle">
               <h3 id="topicFilterTitle" class="facet-section-title">主题</h3>
               <div id="topicFilterList" class="topic-filter-list"></div>
@@ -60,11 +58,11 @@
             </section>
           </section>
         </aside>
-        <aside class="health-sidebar">
+        <aside id="healthSidebar" class="health-sidebar" aria-hidden="true" inert>
           <section class="panel health-panel">
             <div class="facet-panel-heading">
               <h2 class="panel-title">来源状态</h2>
-              <button id="healthCloseBtn" class="drawer-close" type="button" aria-label="关闭来源状态">×</button>
+              <button id="healthCloseBtn" class="drawer-close" type="button" aria-label="关闭来源状态"></button>
             </div>
             <div id="healthSummary" class="meta health-summary"></div>
             <div id="healthFilters" class="health-filter"></div>
@@ -137,6 +135,7 @@
       const healthSidebarEl = document.querySelector(".health-sidebar");
       const layoutRoot = document.getElementById("layoutRoot");
       const drawerBackdrop = document.getElementById("drawerBackdrop");
+      const overlayDrawer = window.matchMedia("(width < 1680px)");
       const topBtn = document.getElementById("topBtn");
 
       function escapeHtml(value) {
@@ -438,6 +437,8 @@
         healthToggleBtn.setAttribute("aria-expanded", String(state.sourceHealthExpanded));
         filterSidebarEl.setAttribute("aria-hidden", String(!state.filterExpanded));
         healthSidebarEl.setAttribute("aria-hidden", String(!state.sourceHealthExpanded));
+        filterSidebarEl.inert = !state.filterExpanded;
+        healthSidebarEl.inert = !state.sourceHealthExpanded;
         document.body.classList.toggle(
           "drawer-open",
           state.filterExpanded || state.sourceHealthExpanded
@@ -612,12 +613,12 @@
       });
       filterToggleBtn.addEventListener("click", () => {
         state.filterExpanded = !state.filterExpanded;
-        if (state.filterExpanded) state.sourceHealthExpanded = false;
+        if (overlayDrawer.matches && state.filterExpanded) state.sourceHealthExpanded = false;
         renderLayout();
       });
       healthToggleBtn.addEventListener("click", () => {
         state.sourceHealthExpanded = !state.sourceHealthExpanded;
-        if (state.sourceHealthExpanded) state.filterExpanded = false;
+        if (overlayDrawer.matches && state.sourceHealthExpanded) state.filterExpanded = false;
         renderLayout();
       });
       filterResetBtn.addEventListener("click", () => {
@@ -626,8 +627,22 @@
         renderFacetPanel();
         renderList();
       });
-      filterCloseBtn.addEventListener("click", closeSidebars);
-      healthCloseBtn.addEventListener("click", closeSidebars);
+      filterCloseBtn.addEventListener("click", () => {
+        state.filterExpanded = false;
+        renderLayout();
+        filterToggleBtn.focus({ preventScroll: true });
+      });
+      healthCloseBtn.addEventListener("click", () => {
+        state.sourceHealthExpanded = false;
+        renderLayout();
+        healthToggleBtn.focus({ preventScroll: true });
+      });
+      overlayDrawer.addEventListener("change", () => {
+        if (overlayDrawer.matches && state.filterExpanded && state.sourceHealthExpanded) {
+          state.sourceHealthExpanded = false;
+          renderLayout();
+        }
+      });
       drawerBackdrop.addEventListener("click", closeSidebars);
       window.addEventListener("keydown", (event) => {
         if (event.key === "Escape" && (state.filterExpanded || state.sourceHealthExpanded)) {
