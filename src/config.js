@@ -261,6 +261,7 @@ export async function loadSettings() {
     raw.news_retention && typeof raw.news_retention === "object" ? raw.news_retention : {};
   const aiTranslationConfig =
     raw.ai_translation && typeof raw.ai_translation === "object" ? raw.ai_translation : {};
+  const newsSummaryConfig = raw.news_summary && typeof raw.news_summary === "object" ? raw.news_summary : {};
   const rankingsConfig =
     raw.rankings && typeof raw.rankings === "object" ? raw.rankings : {};
   const rankingsPushConfig =
@@ -303,8 +304,17 @@ export async function loadSettings() {
       archiveOnCleanup: toBoolean(newsRetentionConfig.archive_on_cleanup, true),
       archiveRetentionDays: parseArchiveRetentionDays(newsRetentionConfig.archive_retention_days, 7)
     },
+    newsSummary: {
+      enabled: toBoolean(newsSummaryConfig.enabled, false),
+      range: newsSummaryConfig.range === "today" ? "today" : "yesterday",
+      time: parseDailyTimes([newsSummaryConfig.time], ["08:07"])[0],
+      model: String(newsSummaryConfig.model || "deepseek-flash").trim(),
+      articleHosts: toStringArray(newsSummaryConfig.article_hosts).map((host) => host.toLowerCase()),
+      requestTimeoutSeconds: toPositiveInt(newsSummaryConfig.request_timeout_seconds, 90)
+    },
     aiTranslation: {
       enabled: toBoolean(aiTranslationConfig.enabled, false),
+      mymemoryEnabled: toBoolean(aiTranslationConfig.mymemory_enabled, false),
       provider: (process.env.TRANSLATION_PROVIDER || aiTranslationConfig.provider || "google")
         .toString().trim().toLowerCase(),
       apiFormat: aiApiFormat,
@@ -393,6 +403,7 @@ function sanitizeSource(source, index) {
     maxLinks: toPositiveInt(source.max_links, 60),
     linkSelector: (source.link_selector || "a").toString().trim(),
     method: (source.method || "GET").toString().trim().toUpperCase(),
+    jsonpCallback: (source.jsonp_callback || "").toString().trim(),
     itemsPath: (source.items_path || "").toString().trim(),
     titlePath: (source.title_path || "").toString().trim(),
     titlePaths: Array.isArray(source.title_paths)
@@ -407,6 +418,7 @@ function sanitizeSource(source, index) {
       ? source.id_paths.map((v) => String(v).trim()).filter(Boolean)
       : [],
     datePath: (source.date_path || "").toString().trim(),
+    dateOffset: (source.date_offset || "").toString().trim(),
     datePaths: Array.isArray(source.date_paths)
       ? source.date_paths.map((v) => String(v).trim()).filter(Boolean)
       : [],
