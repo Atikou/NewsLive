@@ -45,7 +45,7 @@ cp .env.example .env
 填写 `.env`（示例）：
 
 ```bash
-# 默认 Google 翻译无需密钥
+# 默认 Google 和 MyMemory 免费标题翻译无需密钥
 DAY_APP_PUSH_URL=https://api.day.app/your_push_key/
 NTFY_PUSH_URL=https://ntfy.example.com/your_topic
 ```
@@ -96,7 +96,7 @@ topics:
 
 ### `sources.yaml`
 
-获取源由 `sources.yaml` 驱动。当前包含中国新闻网综合、财经、体育，以及 AP、Reuters、Guardian、Google News、ProPublica、Hacker News 与 Lobsters 等来源。
+获取源由 `sources.yaml` 驱动。国内来源包括新华网时政、央视网新闻和中国新闻网综合、财经、体育。国际来源包括 BBC News World、法国《世界报》英文国际版、半岛电视台英文版、AP、Reuters、Guardian 和 ProPublica。其他来源包括 Google News、Hacker News 与 Lobsters。
 
 支持类型与常用字段：
 
@@ -106,6 +106,7 @@ topics:
   - 自动抽取 `title` / `link` / `pubDate`（含部分兼容字段）
 - `json_items`
   - `items_path` `title_path(s)` `url_path(s)` `id_path(s)` `date_path(s)` `url_template` `method`
+  - `jsonp_callback` 指定公开 JSONP 列表的回调名称。`date_offset` 给未注明时区的日期时间附加偏移量，例如 `'+08:00'`。
 - `markdown_link_pages`
   - 从 markdown 提取链接后回抓页面标题
 
@@ -275,7 +276,17 @@ GitHub Actions 等 Linux 环境默认系统时区多为 **UTC**，若依赖「�
 - `DEEPSEEK_API_URL`（例如 `https://api.deepseek.com/chat/completions`）
 - `DEEPSEEK_MODEL`（推荐 `deepseek-v4-flash`）
 
-默认 Google 翻译无需设置翻译相关 Secrets。需要切换 DeepSeek 时，在仓库 Variables 中设置 `TRANSLATION_PROVIDER=deepseek` 并配置上述密钥。工作流也会读取旧的 `ANTHROPIC_*` Secrets，供 DeepSeek 备选使用。
+默认使用 Google 和 MyMemory 免费接口并行翻译不同标题，无需设置翻译相关 Secrets。MyMemory 处理英文标题，匿名额度为每天 5,000 字符。单个服务限流时，剩余可处理的标题继续交给另一个服务，未译标题留到后续抓取补译。可在 `setting.yaml` 中通过 `mymemory_enabled: false` 关闭 MyMemory。
+
+需要切换 DeepSeek 时，在仓库 Variables 中设置 `TRANSLATION_PROVIDER=deepseek` 并配置上述密钥。工作流也会读取旧的 `ANTHROPIC_*` Secrets，供 DeepSeek 备选使用。
+
+### 新闻总结
+
+`setting.yaml` 的 `news_summary.time` 控制开始生成的时间，默认北京时间 `08:07`。`range: yesterday` 统计昨天全天，`range: today` 统计今天 `00:00` 到配置时间之前发布的新闻。抓取任务在到点后的首次成功运行中生成对应时段的总结，并保存到 `data/news-summary.json`。总结使用 DeepSeek 密钥，标题翻译仍由自己的配置控制。
+
+DeepSeek 从全量标题中挑选国内外要闻，结合 `topics.yaml` 中启用的主题和命中关键词归纳关注角度。未命中标签的重要新闻也会参与选题。入选报道经过正文核对，再按议题简明归纳。页面显示实际采用报道的主题标签和原文链接，只有标题的线索独立展示。允许读取正文的域名在 `news_summary.article_hosts` 中配置。
+
+本地可用 `npm run summary:generate -- --date=2026-12-10` 生成指定新闻日期的总结，再用 `npm run build:ui` 生成静态页面。加上 `--force` 会重新生成已有的时段并再次调用模型。
 
 CI 会一并提交 `data/news-days.json`、`data/push-queue.json`、`data/push-delivery.json` 与 `data/rankings.json`，保持事件去重、静默补发、榜单定时推送和各渠道投递状态连续。
 

@@ -3,7 +3,8 @@ import path from "node:path";
 import { renderArchiveStaticPage } from "./archive-static-page.js";
 import { loadSettings, loadTopics } from "./config.js";
 import { clusterNewsItems, repairNewsClusters } from "./news-cluster.js";
-import { loadNewsArchive, loadNewsDays } from "./persistence.js";
+import { loadNewsArchive, loadNewsDays, loadNewsSummary } from "./persistence.js";
+import { renderNewsSummaryPage } from "./news-summary-page.js";
 import { renderStaticPage } from "./static-page.js";
 import { getLocalDateKey } from "./zoned-time.js";
 import { tagItemWithTopics } from "./topics.js";
@@ -25,14 +26,15 @@ async function readJson(fileName, fallback) {
 }
 
 async function main() {
-  const [previousState, previousArchive, newsDays, newsArchive, settings, topics, rankings] = await Promise.all([
+  const [previousState, previousArchive, newsDays, newsArchive, settings, topics, rankings, summary] = await Promise.all([
     readJson("state.json", { items: [], keywords: [] }),
     readJson("archive.json", { items: [] }),
     loadNewsDays(),
     loadNewsArchive(),
     loadSettings(),
     loadTopics(),
-    loadRankings()
+    loadRankings(),
+    loadNewsSummary()
   ]);
   const dateKey = getLocalDateKey(new Date(), settings.timezone);
   const cachedItems = newsDays.days?.[dateKey];
@@ -60,6 +62,7 @@ async function main() {
     writeFile(path.resolve(DOCS_DIR, "archive.json"), JSON.stringify(archive, null, 2), "utf-8"),
     writeFile(path.resolve(DOCS_DIR, "rankings.html"), renderRankingsPage(rankings), "utf-8"),
     writeFile(path.resolve(DOCS_DIR, "rankings.json"), JSON.stringify(rankings, null, 2), "utf-8"),
+    writeFile(path.resolve(DOCS_DIR, "summary.html"), renderNewsSummaryPage(summary), "utf-8"),
     copyFile(THEME_FILE, path.resolve(DOCS_DIR, "news-theme.css")),
     copyFile(SELECT_FILE, path.resolve(DOCS_DIR, "news-select.js")),
     writeFile(path.resolve(DOCS_DIR, ".nojekyll"), "", "utf-8")

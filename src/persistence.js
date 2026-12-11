@@ -6,6 +6,7 @@ import { getLocalDateKey, oldestKeptDateKey } from "./zoned-time.js";
 const DATA_DIR = path.resolve(process.cwd(), "data");
 const NEWS_DAYS_FILE = path.resolve(DATA_DIR, "news-days.json");
 const NEWS_ARCHIVE_FILE = path.resolve(DATA_DIR, "news-archive.json");
+const NEWS_SUMMARY_FILE = path.resolve(DATA_DIR, "news-summary.json");
 
 async function writeJsonAtomic(filePath, value) {
   await mkdir(DATA_DIR, { recursive: true });
@@ -18,6 +19,19 @@ async function writeJsonAtomic(filePath, value) {
       if (error.code !== "ENOENT") throw error;
     });
   }
+}
+
+export async function loadNewsSummary() {
+  try {
+    return JSON.parse(await readFile(NEWS_SUMMARY_FILE, "utf-8"));
+  } catch (error) {
+    if (error.code === "ENOENT") return null;
+    throw error;
+  }
+}
+
+export function saveNewsSummary(report) {
+  return writeJsonAtomic(NEWS_SUMMARY_FILE, report);
 }
 
 function normalizeIsoDate(value) {
@@ -100,17 +114,19 @@ export async function saveNewsArchive(items) {
   );
 }
 
+export function getArchiveItemKey(item) {
+  return JSON.stringify([item.title || "", item.url || "", item.publishedAt || ""]);
+}
+
 export async function appendNewsArchive(itemsToAppend) {
   if (!Array.isArray(itemsToAppend) || !itemsToAppend.length) {
     return { added: 0, total: (await loadNewsArchive()).items.length };
   }
   const loaded = await loadNewsArchive();
-  const existingKeys = new Set(
-    loaded.items.map((item) => `${item.title || ""}|${item.url || ""}|${item.publishedAt || ""}`)
-  );
+  const existingKeys = new Set(loaded.items.map(getArchiveItemKey));
   let added = 0;
   for (const item of itemsToAppend) {
-    const key = `${item.title || ""}|${item.url || ""}|${item.publishedAt || ""}`;
+    const key = getArchiveItemKey(item);
     if (existingKeys.has(key)) continue;
     existingKeys.add(key);
     loaded.items.push(item);

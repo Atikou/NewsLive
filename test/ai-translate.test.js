@@ -65,14 +65,17 @@ test("Google 默认无需密钥，按标题对应译文并合并分段，复用�
     { title: "Another title" },
     { title: "中文新闻" },
     { title: "Already translated", titleZh: "已有译文" },
-    { title: "Over limit" }
+    { title: "Over limit" },
+    { title: "Another title" }
   ];
   const result = await translateItemsWithAi(items, makeConfig({
     provider: undefined, apiKey: "", apiUrl: "", model: "", maxItemsPerRun: 2,
     headers: { Authorization: "must-not-leak" }
   }));
   assert.deepEqual(titles, items.slice(0, 2).map((item) => item.title));
-  assert.deepEqual(items.map((item) => item.titleZh), ["新模型。更多详情。", "第二条。更多详情。", undefined, "已有译文", undefined]);
+  assert.deepEqual(items.map((item) => item.titleZh), [
+    "新模型。更多详情。", "第二条。更多详情。", undefined, "已有译文", undefined, "第二条。更多详情。"
+  ]);
   assert.equal(result.translatedCount, 2);
   assert.equal(result.errorMessage, "");
   assert.equal(items[0].title, "OpenAI & AI? #1\nMore details.");
@@ -91,7 +94,7 @@ test("Google 单条失败不影响其他标题，不自动调用 DeepSeek，遵�
     await new Promise((resolve) => setImmediate(resolve));
     active -= 1;
     switch (url.searchParams.get("q")) {
-      case "HTTP failure": return new Response("rate limited", { status: 429 });
+      case "HTTP failure": return new Response("unavailable", { status: 503 });
       case "Malformed": return Response.json({ error: "bad payload" });
       case "Empty": return Response.json([[[" "]]]);
       case "Network failure": throw new TypeError("fetch failed");
@@ -104,8 +107,75 @@ test("Google 单条失败不影响其他标题，不自动调用 DeepSeek，遵�
   assert.equal(maxActive, 2);
   assert.equal(requests, 6);
   assert.equal(result.translatedCount, 2);
-  assert.match(result.errorMessage, /4 次.*429/);
+  assert.match(result.errorMessage, /4 次.*503/);
   assert.deepEqual(items.map((item) => item.titleZh), [undefined, "成功译文", undefined, undefined, undefined, "成功译文"]);
+});
+
+test("免费接口并行处理不同标题，Google 429 后由 MyMemory 补译英文", async (t) => {
+  const googleTitles = [];
+  const myMemoryTitles = [];
+  let active = 0;
+  let maxActive = 0;
+  installFetchMock(t, async (input) => {
+    const url = new URL(input);
+    const title = url.searchParams.get("q");
+    active += 1;
+    maxActive = Math.max(maxActive, active);
+    await new Promise((resolve) => setImmediate(resolve));
+    active -= 1;
+    if (url.hostname === "translate.googleapis.com") {
+      googleTitles.push(title);
+      return new Response(null, { status: 429 });
+    }
+    assert.equal(url.origin + url.pathname, "https://api.mymemory.translated.net/get");
+    assert.equal(url.searchParams.get("langpair"), "en|zh-CN");
+    assert.equal(url.searchParams.has("key"), false);
+    myMemoryTitles.push(title);
+    return Response.json({ responseStatus: 200, responseData: { translatedText: "中文译文" } });
+  });
+  const items = [
+    { title: "Archived English title", source: "English feed" },
+    { title: "English after rate limit", language: "en-US" },
+    { title: "Un autre titre", language: "fr" },
+    { title: "Too long " + "é".repeat(250), language: "en" },
+    { title: "Language unspecified" },
+    { title: "Another English title", language: "en" }
+  ];
+  const result = await translateItemsWithAi(
+    items,
+    makeConfig({ provider: "google", mymemoryEnabled: true, batchSize: 2 }),
+    new Map([["English feed", "en"]])
+  );
+  assert.equal(maxActive, 2);
+  assert.deepEqual(googleTitles, [items[1].title]);
+  assert.deepEqual(myMemoryTitles, [items[0].title, items[1].title, items[5].title]);
+  assert.equal(result.translatedCount, 3);
+  assert.deepEqual(items.map((item) => item.titleZh), ["中文译文", "中文译文", undefined, undefined, undefined, "中文译文"]);
+});
+
+test("MyMemory 的额度耗尽响应只暂停 MyMemory，下一轮仍可尝试", async (t) => {
+  const googleTitles = [];
+  const myMemoryTitles = [];
+  installFetchMock(t, async (input) => {
+    const url = new URL(input);
+    const title = url.searchParams.get("q");
+    if (url.hostname === "translate.googleapis.com") {
+      googleTitles.push(title);
+      return Response.json([[["谷歌译文"]]]);
+    }
+    assert.equal(url.hostname, "api.mymemory.translated.net");
+    myMemoryTitles.push(title);
+    return Response.json({ responseStatus: "429", quotaFinished: true });
+  });
+  const config = makeConfig({ provider: "google", mymemoryEnabled: true, batchSize: 2 });
+  const titles = ["First headline", "Second headline", "Third headline", "Fourth headline"];
+  for (let run = 0; run < 2; run += 1) {
+    const items = titles.map((title) => ({ title, language: "en" }));
+    const result = await translateItemsWithAi(items, config);
+    assert.equal(result.translatedCount, titles.length);
+  }
+  assert.deepEqual(googleTitles, [titles[1], titles[0], ...titles.slice(2), titles[1], titles[0], ...titles.slice(2)]);
+  assert.deepEqual(myMemoryTitles, [titles[0], titles[0]]);
 });
 
 test("关闭翻译、未知服务和 DeepSeek 缺少密钥时不发送请求", async (t) => {
@@ -124,7 +194,9 @@ test("默认 Google 不受已有 DeepSeek 密钥影响，可通过环境变量�
   preserveEnvironment(t, ["TRANSLATION_PROVIDER", "DEEPSEEK_API_KEY"]);
   delete process.env.TRANSLATION_PROVIDER;
   process.env.DEEPSEEK_API_KEY = "existing-key";
-  assert.equal((await loadSettings()).aiTranslation.provider, "google");
+  const defaults = (await loadSettings()).aiTranslation;
+  assert.equal(defaults.provider, "google");
+  assert.equal(defaults.mymemoryEnabled, true);
   process.env.TRANSLATION_PROVIDER = " DeepSeek ";
   assert.equal((await loadSettings()).aiTranslation.provider, "deepseek");
 });
