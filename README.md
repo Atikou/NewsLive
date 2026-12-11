@@ -282,7 +282,7 @@ GitHub Actions 等 Linux 环境默认系统时区多为 **UTC**，若依赖「�
 
 ### 新闻总结
 
-`setting.yaml` 的 `news_summary.time` 控制开始生成的时间，默认北京时间 `08:07`。`range: yesterday` 统计昨天全天，`range: today` 统计今天 `00:00` 到配置时间之前发布的新闻。抓取任务在到点后的首次成功运行中生成对应时段的总结，并保存到 `data/news-summary.json`。总结使用 DeepSeek 密钥，标题翻译仍由自己的配置控制。
+`setting.yaml` 的 `news_summary.time` 控制开始生成的时间，默认北京时间 `09:00`。`range: yesterday` 统计昨天 `00:00` 至今天 `00:00` 前发布的新闻，`range: today` 统计今天 `00:00` 到配置时间之前发布的新闻。GitHub Actions 每天北京时间 `09:00` 触发，抓取任务在到点后的首次成功运行中生成总结，并保存到 `data/news-summary.json`。总结使用 DeepSeek 密钥，标题翻译仍由自己的配置控制。
 
 DeepSeek 从全量标题中挑选国内外要闻，结合 `topics.yaml` 中启用的主题和命中关键词归纳关注角度。未命中标签的重要新闻也会参与选题。入选报道经过正文核对，再按议题简明归纳。页面显示实际采用报道的主题标签和原文链接，只有标题的线索独立展示。允许读取正文的域名在 `news_summary.article_hosts` 中配置。
 

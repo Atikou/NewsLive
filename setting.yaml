@@ -53,7 +53,7 @@ news_summary:
   enabled: true
   # yesterday 为昨天全天；today 为今天 00:00 到 time（以项目时区为准）。
   range: yesterday
-  time: "08:07"
+  time: "09:00"
   model: deepseek-flash
   request_timeout_seconds: 90
   # 允许抓取正文和跟随跳转的新闻出版商域名，含其子域名。
