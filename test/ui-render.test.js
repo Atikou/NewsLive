@@ -138,6 +138,8 @@ test("主题与来源固定在新闻内容两侧，打开面板不改变新闻�
   assert.match(css, /\.layout\.health-expanded \.health-sidebar\s*\{[^}]*position:\s*fixed/);
   assert.match(css, /\.layout\.filters-expanded \.filter-sidebar\s*\{[^}]*left:[^;}]*var\(--sidebar-space\)/);
   assert.match(css, /\.layout\.health-expanded \.health-sidebar\s*\{[^}]*right:[^;}]*var\(--sidebar-space\)/);
+  assert.match(css, /\.sidebar-content\s*\{[^}]*overflow:\s*auto/);
+  assert.match(css, /\.facet-panel-heading\s*\{\s*flex-shrink:\s*0/);
   assert.doesNotMatch(css, /\.layout\.(filters-expanded|health-expanded)\s*\{/);
   const drawerQuery = css.match(/@media \((width < \d+px)\) \{\s*html:has\(\.home-main\)/)?.[1];
   assert.ok(drawerQuery);
@@ -145,6 +147,8 @@ test("主题与来源固定在新闻内容两侧，打开面板不改变新闻�
     assert.ok(home.includes(`window.matchMedia("(${drawerQuery})")`));
     assert.match(home, /overlayDrawer\.matches && state\.filterExpanded/);
     assert.match(home, /overlayDrawer\.matches && state\.sourceHealthExpanded/);
+    assert.match(home, /id="filterCloseBtn"[^]*?class="sidebar-content"[^]*?id="tagGroups"/);
+    assert.match(home, /id="healthCloseBtn"[^]*?class="sidebar-content"[^]*?id="healthList"/);
   }
 });
 
