@@ -1,49 +1,155 @@
 {
   "formatVersion": 4,
-  "start": "2026-12-13 00:00",
-  "end": "2026-12-14 00:00",
+  "start": "2026-12-14 00:00",
+  "end": "2026-12-15 00:00",
   "timeZone": "Asia/Shanghai",
-  "generatedAt": "2026-12-14T08:46:12.382Z",
+  "generatedAt": "2026-12-15T06:32:49.280Z",
   "model": "deepseek-flash",
-  "total": 495,
-  "selected": 37,
-  "bodiesRead": 24,
+  "total": 647,
+  "selected": 35,
+  "bodiesRead": 17,
   "discarded": 0,
-  "duplicates": 5,
+  "duplicates": 0,
   "usage": {
-    "inputTokens": 39918,
-    "outputTokens": 9385,
+    "inputTokens": 40229,
+    "outputTokens": 7935,
     "calls": 3
   },
   "topics": [
     {
-      "title": "G20峰会在迈阿密举行，特朗普主导议程并安排多场双边会晤",
+      "title": "甘肃会宁5.8级地震造成重大伤亡，国家启动应急响应并投入救援",
       "paragraphs": [
-        "G20峰会定于周一在特朗普国家多拉尔迈阿密度假村开始，随后在海湖庄园举行晚宴，约35个国家的领导人或高级官员将出席。特朗普将峰会聚焦于放松监管促增长、保障能源供应、人工智能与技术创新三个议题，专家称之为“回归基本”方针。",
-        "克里姆林宫确认普京将以视频方式参会，俄外长拉夫罗夫将亲自出席；特朗普称普京因“正在发生的事情的复杂性”通过Zoom加入。特朗普表示泽连斯基未受邀，并称“俄罗斯是G20成员，泽连斯基不是”。",
-        "白宫官员称，特朗普预计与土耳其总统埃尔多安举行双边会晤，与习近平共进晚餐，并将与越南签署贸易协议。专家称与习近平的会晤将是今年第四次。",
-        "泽连斯基称与特朗普通话50分钟，并接受了特朗普提出的节日停火提议；他还表示，在美国主导的谈判后，正在准备近六年战争中最大规模的战俘交换。据《金融时报》报道，特朗普在通话中提高嗓门，敦促泽连斯基“去莫斯科”与普京达成协议。普京在与特朗普通话后同意在新年和东正教圣诞节期间临时停火，双方敲定涉及3404名被俘人员的交换。"
+        "12月14日5时13分，甘肃白银市会宁县发生5.8级地震，震源深度10公里。据新华社报道，地震已造成甘肃60人死亡、116人受伤，宁夏2人死亡、5人受伤，超过6300间房屋受损；美国地质调查局测定震级为5.4级。",
+        "国务院抗震救灾指挥部、应急管理部启动国家地震灾害三级应急响应并派工作组赴震区，国家防减救灾委、应急管理部启动国家自然灾害救助三级应急响应，调拨活动板房、棉帐篷、火炉、棉大衣等1.4万余件中央救灾物资支持甘肃、宁夏。国家综合性消防救援队伍已调派921人、202车、26犬赴震中救援。",
+        "国家发展改革委紧急安排1亿元中央预算内投资，支持灾区基础设施和公共服务设施灾后应急恢复建设；国家防减救灾委、应急管理部随后启动国家自然灾害救助二级应急响应。"
       ],
       "sources": [
         {
-          "title": "世界领导人抵达迈阿密参加由四面楚歌的特朗普主持的 G20 峰会",
+          "title": "国务院抗震救灾指挥部、应急管理部对甘肃会宁县地震启动国家地震灾害三级应急响应",
+          "source": "新华网时政",
+          "url": "https://www.news.cn/politics/20261214/4a6b51a8da554b37ae96e644cf9299b7/c.html"
+        },
+        {
+          "title": "中国地震已造成至少 61 人死亡，救援人员在零度以下的气温下竞相寻找幸存者",
           "source": "Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
         },
         {
-          "title": "特朗普为 G20 峰会设定了“回归基本”的方针",
+          "title": "国家发展改革委安排1亿元支持甘肃会宁5.8级地震灾害灾后应急恢复",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748375.shtml"
+        }
+      ],
+      "tags": [
+        "国家政策与民生"
+      ]
+    },
+    {
+      "title": "中东部雨雪冰冻进入最强时段，河南湖北局地或现大暴雪",
+      "paragraphs": [
+        "12月14日至15日，中东部大范围雨雪冰冻天气持续并进入降雪最强时段。中央气象台预计，湖北、湖南北部、重庆东部、甘肃东部和南部、宁夏东南部、陕西南部、四川西部和北部、西藏东部、云南西北部等地部分地区有大到暴雪，湖北西南部等地部分地区有大暴雪。",
+        "今明两天，华北中南部、西北地区东部到江南等地将降温4℃至6℃，部分地区降温幅度可达8℃以上。17日至20日，中东部大部地区还将有一次大范围低温雨雪冰冻过程。"
+      ],
+      "sources": [
+        {
+          "title": "中东部雨雪冰冻天气进入降雪最强时段 河南湖北局地或现大暴雪",
+          "source": "新华网时政",
+          "url": "https://www.news.cn/politics/20261214/c71ea6c5909b44479c87692a5488dbee/c.html"
+        }
+      ],
+      "tags": [
+        "国际局势"
+      ]
+    },
+    {
+      "title": "以色列新政府就加沙、约旦河西岸和调查安全失误表态",
+      "paragraphs": [
+        "以色列新外长拉皮德称加沙民众的苦难是“人类悲剧”，并表示140万加沙人住在没有电、供暖和排污的帐篷中无助于以色列安全；他同时称以色列将继续与哈马斯作战。拉皮德还表示，新政府中若部长主张饿死平民或向加沙投原子弹将被解职。",
+        "拉皮德称，袭击巴勒斯坦人、烧毁房屋和亵渎宗教场所的约旦河西岸定居者是罪犯和恐怖分子，以色列将结束内塔尼亚胡政府时期升级的袭击，并已恢复行政拘留。他同时表示未来几年不会建立巴勒斯坦国，以色列将执行特朗普的加沙和平计划。",
+        "以色列总理艾森科特称将于周一启动其承诺的、针对2023年10月7日袭击安全失误的国家调查。拉皮德还宣布以色列将通知西班牙其大使返回马德里，并希望重开驻都柏林使馆。"
+      ],
+      "sources": [
+        {
+          "title": "以色列外长拉皮德称约旦河西岸暴力定居者是“恐怖分子” - 半岛电视台",
           "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss"
         },
         {
-          "title": "特朗普称普京将通过视频加入G20；泽连斯基抨击乌克兰被排除在外",
+          "title": "以色列新外长称加沙人的苦难是“人类悲剧”",
+          "source": "BBC News World",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "tags": [
+        "国际局势"
+      ]
+    },
+    {
+      "title": "加沙持续发生致命袭击，医疗消息人士称停火以来逾1700人死亡",
+      "paragraphs": [
+        "以色列军队在加沙中部代尔巴拉赫以东射杀一名巴勒斯坦女孩，女孩被送往阿克萨烈士医院后死亡；以色列对代尔巴拉赫南部一顶帐篷的袭击造成三名巴勒斯坦人死亡、五人受伤。",
+        "加沙医疗消息人士称，过去48小时医院共接收10名死者和29名伤者。据瓦法社援引医疗消息人士，自2025年10月11日所谓停火生效以来，已有1773名巴勒斯坦人死亡、6412人受伤。"
+      ],
+      "sources": [
+        {
+          "title": "加沙地带持续发生致命袭击，以色列军队杀害巴勒斯坦女孩",
           "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
-        },
+          "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss"
+        }
+      ],
+      "tags": [
+        "国际局势"
+      ]
+    },
+    {
+      "title": "哥伦比亚边境附近无人机袭击致六名士兵死亡，武装组织袭击增加",
+      "paragraphs": [
+        "哥伦比亚军方称，六名士兵在靠近委内瑞拉边境的无人机爆炸袭击中死亡，另有四人受伤。哥伦比亚总统德拉克鲁斯·埃斯普里利亚谴责袭击并承诺追捕袭击者。",
+        "德拉克鲁斯·埃斯普里利亚称其直升机在帕斯托遭无人机袭击，造成两名平民死亡，已有四人被捕。据政府数据，武装组织袭击次数翻倍至每天近两次，无人机袭击增加140%。"
+      ],
+      "sources": [
         {
-          "title": "据英国《金融时报》报道，特朗普在紧张的电话中向泽连斯基提高声音并敦促前往莫斯科",
+          "title": "六名哥伦比亚士兵在委内瑞拉边境附近的袭击中丧生",
+          "source": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "title": "伊朗称袭击科威特空军基地，科威特谴责“反复的、犯罪的伊朗袭击”",
+      "paragraphs": [
+        "伊朗国家通讯社称，伊斯兰革命卫队袭击了科威特阿里·萨利姆空军基地一处用于引导美军无人机的通信中心。科威特外交部周一谴责“反复的、犯罪的伊朗袭击”，称其威胁地区安全并侵犯科威特主权；科威特军队称其防空系统正在应对“敌对无人机袭击”，爆炸声来自拦截行动。",
+        "伊斯兰革命卫队还称，美国周日晚对伊朗亨加姆岛一座通信塔发动了“不成功”的空袭，侵犯伊朗领空。"
+      ],
+      "sources": [
+        {
+          "title": "伊朗声称无人机袭击了科威特空军基地",
+          "source": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss"
+        }
+      ],
+      "tags": [
+        "国际局势"
+      ]
+    },
+    {
+      "title": "G20迈阿密峰会开幕，聚焦贸易、能源安全和人工智能",
+      "paragraphs": [
+        "由特朗普主办的G20峰会周一在迈阿密特朗普国家多拉尔度假村开始，预计约35个国家的领导人或高级官员参加，为期两天。峰会议程聚焦贸易紧张、能源安全和人工智能，气候危机与全球发展因特朗普政策而未列入议程。",
+        "乌克兰总统泽连斯基、南非总统拉马福萨及联合国等主要国际组织代表未获邀请，引发争议。美国于2025年12月从南非接任G20主席国，并将于2027年移交给英国。",
+        "英国首相伯纳姆表示，若普京在G20峰会视频连线，他将留在会场直接谴责俄罗斯入侵乌克兰并呼吁立即停火，并称希望指出俄罗斯在战争中伤亡达数十万。克里姆林宫发言人佩斯科夫称普京将接受远程参加G20的邀请，技术细节仍在商定。伯纳姆还希望推动AI安全协议。"
+      ],
+      "sources": [
+        {
+          "title": "伯纳姆希望在 G20 峰会上就乌克兰问题与普京对峙",
           "source": "Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
+        },
+        {
+          "title": "G20 迈阿密峰会：谁参加、谁不参加以及议程是什么？",
+          "source": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss"
         }
       ],
       "tags": [
@@ -52,243 +158,155 @@
       ]
     },
     {
-      "title": "美国参议院通过拨款法案，避免政府关门",
+      "title": "塞尔维亚炸药厂爆炸致14人死亡，全国哀悼三天",
       "paragraphs": [
-        "美国参议院以82票对14票通过众议院已批准的支出法案，在午夜截止前避免政府停摆。该方案将为大多数联邦机构提供资金至3月19日，为退伍军人事务、军事建设和立法部门提供资金至9月30日。",
-        "参议院民主党人试图禁止五角大楼资金用于对伊朗的军事打击，但未成功。参议院多数党领袖图恩在“大法案”程序性投票失败后转向众议院方案。"
+        "塞尔维亚在贝尔格莱德附近一家炸药厂发生爆炸后开始三天全国哀悼。救援人员周日又找到三具遗体，使死亡人数升至14人，爆炸还造成1700多人受伤。",
+        "巴里奇镇约6000名居民全部被疏散，约240人仍在医院，其中包括43名儿童。塞尔维亚代理总统丘皮奇称已加强军事和国防工业设施安保，并警告不要猜测爆炸原因。"
       ],
       "sources": [
-        {
-          "title": "参议院通过拨款法案以避免美国政府关门",
-          "source": "BBC News World",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "tags": [
-        "国际局势"
-      ]
-    },
-    {
-      "title": "加沙婴儿在父母死于以军空袭后经剖腹产获救",
-      "paragraphs": [
-        "加沙医生在37岁母亲拉维娅·阿布·穆萨及其丈夫塔菲克·阿布·穆萨遭以色列空袭身亡后，从母亲子宫中紧急剖腹产救出婴儿。医护人员在母亲遗体送到医院时检测到婴儿生命体征。",
-        "新生儿科医生阿布·加拉拉称婴儿被救活但伤势危重，背部被弹片击中并穿透母亲腹部，已转入新生儿重症监护室。以色列军方发言人称空袭目标是“军事特工”，并在过去24小时内在加沙打死8名哈马斯武装分子。"
-      ],
-      "sources": [
-        {
-          "title": "加沙婴儿在以色列空袭导致母亲死亡后通过剖腹产获救",
-          "source": "Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
-        }
-      ],
-      "tags": [
-        "国际局势"
-      ]
-    },
-    {
-      "title": "也门塔伊兹战斗加剧，胡塞武装无人机在利雅得附近被击落",
-      "paragraphs": [
-        "沙特领导的联军称拦截并摧毁了一架胡塞武装向利雅得地区发射的无人机。也门武装部队称对塔伊兹的胡塞阵地发动空袭，打击武器库和指挥中心。",
-        "胡塞武装在塔伊兹省南部新设检查站，扣留数百辆载有食品和商业货物的卡车并要求额外费用。胡塞附属电视台报道，沙特领导的空袭在萨达省击中一所房屋，造成7人死亡，包括4名儿童、2名妇女和1名老人。"
-      ],
-      "sources": [
-        {
-          "title": "随着也门塔伊兹战斗加剧，胡塞武装无人机在利雅得附近被击落",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss"
-        }
-      ],
-      "tags": [
-        "国际局势"
-      ]
-    },
-    {
-      "title": "加拿大与印度结束贸易谈判，同意削减或取消大部分双边关税",
-      "paragraphs": [
-        "加拿大总理卡尼与印度总理莫迪宣布结束谈判，同意削减或取消两国间95%商品和服务的关税。莫迪称该协议将帮助两国实现到2030年双边贸易额达700亿加元的目标。",
-        "协议名为全面经济伙伴关系协定（CEPA），谈判已结束但尚未最终敲定和签署。莫迪访问期间锁定27项商业协议价值70亿美元，以及国防、能源、农业、技术和教育等领域的12份谅解备忘录。",
-        "根据CEPA，加拿大将取消从印度进口97.77%产品类别的关税，覆盖其从印度进口价值的99.64%；印度对加拿大84%税目提供优惠准入，覆盖现有加拿大进口贸易值的96.6%，包括钾肥和木材等部分商品零关税。两国还宣布成立联合安全工作组、交换机密信息协议以及能源、气候变化和外交等多项伙伴关系。"
-      ],
-      "sources": [
-        {
-          "title": "卡尼表示，加拿大和印度将削减或取消大部分双边关税",
-          "source": "BBC News World",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "印度和加拿大宣布贸易协议：他们各自如何获益？",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss"
-        }
-      ],
-      "tags": [
-        "国际局势",
-        "国际经济"
-      ]
-    },
-    {
-      "title": "英国原子能管理局因网络安全漏洞暂停部分运营",
-      "paragraphs": [
-        "英国原子能管理局本周发现网络安全漏洞，被迫暂停一系列运营，并于周五在网站确认事件。该局表示所有运营场所和活动仍安全可靠，事件已得到控制，正在分阶段恢复运营。",
-        "据《星期日泰晤士报》调查，事件始于周三，员工仍无法访问微软电子邮件和Teams等服务，国家网络安全中心正协助应对。该局未披露原因或潜在肇事者。"
-      ],
-      "sources": [
-        {
-          "title": "英国核机构因网络安全漏洞被迫暂停运营",
-          "source": "Guardian World",
-          "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "title": "比利时首相因预算谈判失败辞职",
-      "paragraphs": [
-        "比利时首相巴特·德韦弗因五党联盟未能就削减成本预算达成一致，向国王菲利普递交辞呈，国王已接受。德韦弗将以看守首相身份工作，直至任命继任者。",
-        "执政党就紧缩预算进行了数月谈判，目标到2029年节省100亿欧元，以降低超过GDP 5%的赤字。德韦弗此前在11月初提出辞职但被国王拒绝，他给自己设定了年底前达成协议的最后期限。几周前，反对紧缩措施的罢工导致数百架航班取消和公共交通严重中断。"
-      ],
-      "sources": [
-        {
-          "title": "比利时首相因未能就削减成本预算达成一致而辞职",
-          "source": "Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
-        },
-        {
-          "title": "预算谈判失败 比利时总理辞职",
-          "source": "BBC News World",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "title": "德国数万人集会反对极右翼选择党首次执政州",
-      "paragraphs": [
-        "德国极右翼选择党政治家乌尔里希·西格蒙德当选萨克森-安哈尔特州州长后，数万人在全国40多个城市抗议。组织者Campact称13万人参加周六抗议，警方称汉堡超过2万人、柏林8000人。",
-        "西格蒙德在州议会第二轮投票中获胜，使选择党在该州执政。他承诺发动“驱逐攻势”、启动“公民巡逻”支持警察、修改学校历史课程淡化纳粹时代并终止公共媒体资助。"
-      ],
-      "sources": [
-        {
-          "title": "德国各地数万人集会反对极右翼选择党",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "title": "塞尔维亚炸药厂爆炸死亡人数升至14人，全国哀悼",
-      "paragraphs": [
-        "塞尔维亚贝尔格莱德附近巴里奇镇的Prva Iskra炸药厂当地时间周六凌晨3点14分发生大规模爆炸，救援人员周日又发现多具遗体，死亡人数升至14人，受伤人数约1727人，数千人疏散。塞尔维亚已开始为期三天的全国哀悼。",
-        "科学家在短时间内记录到10多次爆炸，地面震动相当于2.8级地震。消防员阻止火势蔓延至存放数百吨炸药的B区。工厂厂长称首次爆炸发生在使用自动化流程干燥炸药的建筑中，该流程“本应绝对安全”。",
-        "爆炸原因仍在调查中，代理国防部长加希奇表示不排除蓄意破坏的可能性。代理总统丘皮奇称塞尔维亚已加强军事和国防工业设施安保，并警告不要猜测爆炸原因，但表示“不排除任何原因”。内政部长达契奇称有理由相信一名遇难者为印尼公民。"
-      ],
-      "sources": [
-        {
-          "title": "塞尔维亚炸药厂发生巨大爆炸，造成 11 人死亡、1,770 人受伤",
-          "source": "Guardian World",
-          "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
-        },
-        {
-          "title": "塞尔维亚炸药厂爆炸造成11人死亡、1700多人受伤 - 路透中文网",
-          "source": "BBC News World",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "塞尔维亚炸药厂发生巨大爆炸，造成至少11人死亡",
-          "source": "Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
-        },
         {
           "title": "爆炸物工厂致命爆炸后，塞尔维亚开始三天哀悼",
           "source": "Guardian World",
           "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
-        },
-        {
-          "title": "塞尔维亚寻找爆炸工厂致命爆炸原因，死亡人数上升至 13 人——最新消息",
-          "source": "Guardian World",
-          "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
-        },
-        {
-          "title": "塞尔维亚哀悼工厂爆炸死亡人数上升至13人",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss"
-        },
-        {
-          "title": "我们对塞尔维亚工厂致命爆炸的了解",
-          "source": "BBC News World",
-          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "塞尔维亚爆炸现场冒出浓烟，原因尚不清楚",
-          "source": "BBC News World",
-          "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "“我们还活着真是太幸运了”：塞尔维亚爆炸幸存者回忆起震惊和恐惧",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss"
-        },
-        {
-          "title": "塞尔维亚爆炸幸存者描述，他们在尖叫声和爆炸声中醒来，房屋摇摇欲坠",
-          "source": "BBC News World",
-          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "tags": []
+    },
+    {
+      "title": "外交部反对北约在北极翻炒“中国威胁”",
+      "paragraphs": [
+        "外交部发言人郭嘉昆表示，中国在北极的活动旨在促进北极和平稳定和可持续发展，符合国际法；中方一贯反对北约翻炒所谓“中国威胁”，在北极渲染紧张、制造对抗。"
+      ],
+      "sources": [
+        {
+          "title": "外交部：中方一贯反对北约翻炒所谓“中国威胁”",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748324.shtml"
+        }
+      ],
+      "tags": [
+        "国际局势"
+      ]
+    },
+    {
+      "title": "中央经济工作会议将培育和激发内需潜力列为首要重大问题",
+      "paragraphs": [
+        "中央经济工作会议将“培育和激发内需潜力”列为明年经济工作需把握的重大问题之首，并部署制定实施以高质量发展促进居民增收的政策措施，从源头增强消费底气。",
+        "经济日报评论员文章指出，今年前10个月社会消费品零售总额同比增长1.0%，10月当月仅增长0.4%；固定资产投资同比下降8.1%，民间投资下降11.4%。"
+      ],
+      "sources": [
+        {
+          "title": "经济日报评论员：把内需潜力变为发展势能——论学习贯彻中央经济工作会议精神",
+          "source": "中国新闻网财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748210.shtml"
+        }
+      ],
+      "tags": [
+        "国家政策与民生"
+      ]
+    },
+    {
+      "title": "消费税征收环节调整：五类品目后移，部分税目税率变化",
+      "paragraphs": [
+        "财政部、海关总署、税务总局公告，自2027年1月1日起，对小汽车、摩托车、游艇、烟花爆竹、其他贵重首饰和珠宝玉石5个品目后移征收环节并调整部分税目税率。小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石由生产或进口环节后移至零售环节征收，烟花爆竹由生产环节调整为生产和批发双环节。",
+        "取消对木制一次性筷子、实木复合地板和实木指接地板征收消费税，仅保留对独板（块）实木地板征税。游艇征税范围调整为艇身长度超过5米的各类游艇，5至24米税率10%，24米及以上税率15%。"
+      ],
+      "sources": [
+        {
+          "title": "财政部、海关总署、税务总局有关司负责人就调整消费税征收环节等有关事项答记者问",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748360.shtml"
+        }
+      ],
+      "tags": [
+        "国家政策与民生"
+      ]
+    },
+    {
+      "title": "2027年医保工作重点：完善参保、扩大个人账户使用、推进按病种付费",
+      "paragraphs": [
+        "2026年全国医疗保障工作会议提出，国家医保局将继续完善灵活就业等人员参保制度并推进省级统筹，持续开展灵活就业人员、农民工、新就业形态人员参加基本医保提质专项行动。",
+        "职工医保个人账户资金使用范围将拓展，支持购买符合条件的商业健康保险，并逐步扩大医保商保同步结算范围。按病种付费3.0版将于2027年3月底落地执行，DIP地区特例单议比例由不超过出院总病例的5‰上调为不超过1%。",
+        "2027年国家医保局将对自费率畸高的定点医药机构开展国家飞检，并探索运用AI开展医保影像、病理、基因检测和检查检验的真实性抽查。"
+      ],
+      "sources": [
+        {
+          "title": "2027年医保工作“划重点”",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748376.shtml"
+        }
+      ],
+      "tags": [
+        "国家政策与民生"
+      ]
+    },
+    {
+      "title": "重点人群流感疫苗免费和支持性政策落地，多地提供周末接种",
+      "paragraphs": [
+        "国家卫生健康委称，今年对重点人群接种流感疫苗出台一系列免费和支持性政策，通过多渠道筹资支持农村义务教育阶段中小学生和65岁及以上老年人免费接种1剂次三价流感病毒裂解疫苗。",
+        "允许使用职工医保个人账户支付参保人及已参保近亲属在定点医疗机构接种流感疫苗费用和注射服务费。目前绝大多数社区卫生服务中心、乡镇卫生院已能提供周末预防接种服务。"
+      ],
+      "sources": [
+        {
+          "title": "国家卫生健康委：今年国家对重点人群接种流感疫苗出台一系列免费和支持性政策",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748325.shtml"
+        }
+      ],
+      "tags": [
+        "国家政策与民生"
+      ]
     }
   ],
   "entries": [
     {
-      "title": "特朗普敦促泽连斯基达成协议结束乌克兰战争",
+      "title": "《耶路撒冷日报》：以色列人抗议新政府",
       "category": "国际",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
-      "publishedAt": "Sat, 12 Dec 2026 21:35:21 +0000",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
+      "publishedAt": "Sun, 13 Dec 2026 16:32:36 +0000",
       "tags": [
         "国际局势"
       ],
       "status": "headline"
     },
     {
-      "title": "特朗普签署短期拨款法案 避免美国政府停摆",
-      "category": "综合",
-      "source": "央视网新闻",
-      "url": "https://news.cctv.com/2026/12/13/ARTIcYBrpMh1HlJ6efU8ceiC261213.shtml",
-      "publishedAt": "2026-12-13T06:33:08+08:00",
-      "tags": [
-        "国际局势"
-      ],
-      "status": "headline"
-    },
-    {
-      "title": "伊朗称一架美军MQ-9无人机在布什尔以南被击落",
-      "category": "综合",
-      "source": "央视网新闻",
-      "url": "https://news.cctv.com/2026/12/13/ARTI5Nh6HBvrOGS0nG58qBct261213.shtml",
-      "publishedAt": "2026-12-13T06:34:56+08:00",
-      "tags": [
-        "国际局势"
-      ],
-      "status": "headline"
-    },
-    {
-      "title": "也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡",
-      "category": "综合",
-      "source": "央视网新闻",
-      "url": "https://news.cctv.com/2026/12/13/ARTICr9I5O1Ss584AjUVJRXf261213.shtml",
-      "publishedAt": "2026-12-13T06:38:24+08:00",
-      "tags": [
-        "国际局势"
-      ],
-      "status": "headline"
-    },
-    {
-      "title": "伊朗战争直播：德黑兰称防空系统已重建；也门战事愈演愈烈",
+      "title": "伊朗外长对利比亚进行历史性访问，推动非洲关系",
       "category": "国际",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
-      "publishedAt": "Sun, 13 Dec 2026 00:00:00 +0000",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+      "publishedAt": "Sun, 13 Dec 2026 16:41:14 +0000",
+      "tags": [
+        "国际局势"
+      ],
+      "status": "headline"
+    },
+    {
+      "title": "印度和加拿大在多年紧张局势后达成具有里程碑意义的贸易协议",
+      "category": "国际",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+      "publishedAt": "Sun, 13 Dec 2026 16:55:58 +0000",
+      "tags": [
+        "国际经济"
+      ],
+      "status": "headline"
+    },
+    {
+      "title": "新华图讯｜习近平抵达迈阿密",
+      "category": "综合",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748030.shtml",
+      "publishedAt": "Mon, 14 Dec 2026 01:16:09 +0800",
+      "tags": [],
+      "status": "headline"
+    },
+    {
+      "title": "乌克兰的防空力量难以跟上俄罗斯快速的创新步伐",
+      "category": "国际",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/13/ukraine-s-air-defense-struggles-to-keep-up-with-russia-s-rapid-cycle-of-innovation_6802600_4.html",
+      "publishedAt": "Sun, 13 Dec 2026 18:24:05 +0100",
       "tags": [
         "国际局势"
       ],
