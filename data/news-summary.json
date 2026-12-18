@@ -1,280 +1,334 @@
 {
   "formatVersion": 4,
-  "start": "2026-12-16 00:00",
-  "end": "2026-12-17 00:00",
+  "start": "2026-12-17 00:00",
+  "end": "2026-12-18 00:00",
   "timeZone": "Asia/Shanghai",
-  "generatedAt": "2026-12-17T02:47:28.551Z",
+  "generatedAt": "2026-12-18T05:53:17.020Z",
   "model": "deepseek-flash",
-  "total": 797,
-  "selected": 37,
-  "bodiesRead": 14,
+  "total": 727,
+  "selected": 31,
+  "bodiesRead": 15,
   "discarded": 0,
-  "duplicates": 3,
+  "duplicates": 2,
   "usage": {
-    "inputTokens": 43300,
-    "outputTokens": 7659,
+    "inputTokens": 44036,
+    "outputTokens": 8437,
     "calls": 3
   },
   "topics": [
     {
-      "title": "俄乌完成大规模战俘交换第一阶段，并宣布节日停火",
+      "title": "习近平出席G20峰会并会晤特朗普",
       "paragraphs": [
-        "俄罗斯和乌克兰12月15日在白俄罗斯交换战俘，双方各500人，美国和阿联酋担任调解方。乌克兰总统泽连斯基确认第一阶段完成，获释乌方人员包括重病和重伤者，另一些人自2022年俄方全面入侵以来一直被关押。",
-        "特朗普称与普京通话敲定了允许3404名战俘返回的安排，俄乌各占一半；BBC报道预计周三再交换数百人，总数预计超过3000人。此次交换是乌克兰方面统计的第78次，协议在上月俄、乌、美阿布扎比三方会谈中达成。",
-        "俄罗斯宣布将在天主教圣诞节、新年和东正教圣诞节期间实施三次各48小时的停火，泽连斯基表示基辅支持拟议的停火。特朗普在G20峰会后的记者会上称，他认为普京愿意达成结束战争的协议，而泽连斯基现在不愿意。"
+        "2026年12月13日至16日，习近平应邀赴美国迈阿密出席二十国集团领导人第二十一次峰会，并同特朗普举行年内第4次会晤。",
+        "习近平在峰会上提出筑牢全球增长基础、营造开放包容环境、拓展合作共赢路径等主张，并宣布中国同联合国贸发会议发布两份贸易投资政策报告。他还提出提高能源可及性、维护能源安全、推进能源转型、开展矿产合作4点主张，强调优先解决发展中国家能源需求。",
+        "习近平宣布中国将牵头建立开放科学国际合作行动计划秘书处，启动“新兴技术科创交流计划”，建设“新兴技术治理联合研究中心”。"
       ],
       "sources": [
         {
-          "title": "俄罗斯和乌克兰进行最大规模的战俘交换",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss"
-        },
-        {
-          "title": "俄罗斯和乌克兰开始战争中最大规模的战俘交换",
-          "source": "BBC News World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "特朗普告诉世界领导人美国拒绝人工智能“过度监管”，因为 G20 第二天的重点是能源和人工智能 – 直播",
-          "source": "Guardian World",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
-        }
-      ],
-      "tags": [
-        "国际局势",
-        "AI 与 Agent",
-        "国际经济"
-      ]
-    },
-    {
-      "title": "联合国谴责海地反帮派行动造成近300人死亡",
-      "paragraphs": [
-        "联合国人权事务高级专员图尔克谴责海地12月初在太子港郊区卡勒富尔开展的反帮派行动造成至少297人死亡，联合国办公室另记录到150人受伤，并指出实际伤亡人数可能更高。截至12月13日，已有超过1.6万人从该地区流离失所。",
-        "图尔克称，卡勒富尔帮派通过杀戮、性暴力、严重侵犯人权和系统性勒索对居民实施“可怕的犯罪治理体系”。他要求迅速调查海地警察、私人承包商和萨尔瓦多士兵开展的地面及空中行动，包括使用直升机和武装无人机的情况；联合国人权办公室称这些行动可能违反国际法。",
-        "萨尔瓦多总统布克尔已向海地部署约2500名士兵，作为解救10月遭帮派伏击被俘的四名萨尔瓦多航空技术人员的任务的一部分。"
-      ],
-      "sources": [
-        {
-          "title": "联合国人权事务高级专员谴责海地反帮派行动造成近300人死亡",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss"
-        },
-        {
-          "title": "联合国谴责海地袭击造成近300人死亡",
-          "source": "BBC News World",
-          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "tags": [
-        "国际局势"
-      ]
-    },
-    {
-      "title": "欧盟与以色列寻求重置关系，以色列新外长承诺打击极端分子",
-      "paragraphs": [
-        "欧盟外交政策负责人卡拉斯表示，以色列新政府希望改变前政府的极端政策，欧盟与以色列关系有机会置于新基础。以色列新外长拉皮德承认极端定居者对巴勒斯坦人的暴力问题，称前政府做得不够，新政府将改变。卡拉斯表示欧盟希望与以色列合作向加沙提供更多援助，并当天在拉姆安拉会见了巴勒斯坦总理穆斯塔法和副总统谢赫。",
-        "以色列新政府正敦促布鲁塞尔取消欧盟制裁威胁，包括部分暂停以色列参与“地平线欧洲”研究计划和冻结优惠贸易条件。以色列规划部门预计周三批准约旦河西岸数千套非法新住房单元，并给予三个“前哨”定居点官方地位。"
-      ],
-      "sources": [
-        {
-          "title": "卡拉斯表示新政府“希望改变”，欧盟和以色列将重置关系",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss"
-        },
-        {
-          "title": "以色列新外长承诺打击以色列激进分子",
-          "source": "Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame"
-        }
-      ],
-      "tags": [
-        "国际局势"
-      ]
-    },
-    {
-      "title": "美国众议院否决国防授权法案程序性规则",
-      "paragraphs": [
-        "美国众议院以212票对216票否决了一项程序性规则，使1.14万亿美元国防授权法案的通过面临风险，这是65年来国会可能首次未能通过必须通过的国防法案。四名共和党众议员拒绝支持推进该规则。",
-        "民主党拒绝支持国防授权法案，除非其中包含对伊朗战争的限制；特朗普表示若法案包含此类限制他可能否决。众议院军事委员会民主党首席议员史密斯表示，若没有关于伊朗的实质性条款，他不会投票支持该法案。五角大楼监察长称，截至9月底，伊朗战争已耗资近470亿美元。"
-      ],
-      "sources": [
-        {
-          "title": "民主党敦促限制伊朗战争，共和党寻求重启 1.14 万亿美元的国防法案",
-          "source": "Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran"
-        }
-      ],
-      "tags": [
-        "国际局势"
-      ]
-    },
-    {
-      "title": "苏丹指控埃塞俄比亚支持快速支援部队边境集结",
-      "paragraphs": [
-        "苏丹政府指控埃塞俄比亚支持准军事组织快速支援部队在两国边境集结，称其直接威胁苏丹安全与主权，埃塞俄比亚否认指控。苏丹还称埃塞俄比亚允许阿联酋提供的装备通过贡德尔、巴赫达尔和阿索萨机场，苏丹驻联合国代表称阿联酋支持在埃塞俄比亚境内的集结；阿联酋否认在战争中选边站。",
-        "包括埃及、沙特阿拉伯、索马里和土耳其在内的八国警告，进一步军事升级可能威胁地区和平与安全，但未明确点名埃塞俄比亚。埃塞俄比亚总理顾问格塔丘·雷达否认快速支援部队准备从埃塞俄比亚领土发动攻势，并指责埃及加剧两国紧张关系。"
-      ],
-      "sources": [
-        {
-          "title": "苏丹战争是否会蔓延至非洲之角更广泛的冲突？",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss"
-        }
-      ],
-      "tags": [
-        "国际局势"
-      ]
-    },
-    {
-      "title": "特朗普称土耳其采购F-35“一切准备就绪”",
-      "paragraphs": [
-        "特朗普在G20峰会期间对土耳其总统埃尔多安表示，土耳其购买F-35和F-16战机的交易“一切准备就绪”，战机将迅速交付。特朗普周一称土耳其已摆脱S-400系统，为美国向安卡拉出售F-35铺路；安卡拉未公开说明S-400去向。",
-        "美国国务院仍需向国会提交报告，证明土耳其不再拥有俄罗斯S-400系统，F-35销售才能依法推进。美国2019年因土耳其购买俄罗斯S-400系统将其移出F-35项目，随后对土耳其实施制裁。"
-      ],
-      "sources": [
-        {
-          "title": "特朗普称土耳其采购F-35“一切准备就绪” - 半岛电视台",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss"
-        }
-      ],
-      "tags": [
-        "国际局势"
-      ]
-    },
-    {
-      "title": "加拿大与巴西启动双边自由贸易协定谈判",
-      "paragraphs": [
-        "加拿大和巴西在G20峰会期间宣布启动双边自由贸易协定谈判，以寻求贸易多元化、减少对美国的依赖。两国联合声明称，协议将寻求扩大市场准入、促进贸易投资流动，并为两国企业、工人和消费者创造新机会。",
-        "声明称谈判将包括建立框架，允许其他南方共同市场成员国未来在双方同意的条件下加入协议。加拿大总理卡尼称加拿大已达成50多项贸易协议，拥有覆盖35亿消费者、占全球GDP四分之三的自由贸易准入。"
-      ],
-      "sources": [
-        {
-          "title": "加拿大与巴西宣布启动双边自由贸易协定谈判",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss"
-        }
-      ],
-      "tags": [
-        "国际经济"
-      ]
-    },
-    {
-      "title": "特朗普称美国拒绝人工智能“过度监管”",
-      "paragraphs": [
-        "特朗普在G20峰会后的记者会上称，未来人工智能护栏“取决于中国怎么做”，并表示已与中国领导人习近平讨论过英伟达问题。",
-        "特朗普称G20领导人在峰会前及期间宣布对美投资和采购总额达6250亿美元，其中最后一天半为580亿美元。他还将上月美国选举结果归咎为市场表现糟糕的原因，道琼斯工业平均指数和纳斯达克综合指数年内转跌。"
-      ],
-      "sources": [
-        {
-          "title": "特朗普告诉世界领导人美国拒绝人工智能“过度监管”，因为 G20 第二天的重点是能源和人工智能 – 直播",
-          "source": "Guardian World",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
-        }
-      ],
-      "tags": [
-        "国际局势",
-        "AI 与 Agent",
-        "国际经济"
-      ]
-    },
-    {
-      "title": "法国提议禁止15岁以下儿童使用社交媒体",
-      "paragraphs": [
-        "法国政府决定提前向议会提交禁止15岁以下儿童使用社交媒体的法案，法案定于1月18日提交国民议会。法国总统马克龙表示，欧盟委员会已确认法国可以推进相关措施，他希望尽快实施。",
-        "这是法国第二次尝试，此前宪法委员会推翻了议会通过的一项相关法律。法国健康监管机构ANSES发现，一半青少年每天花2至5小时使用智能手机，约90%的12至17岁青少年上网，58%使用社交网络。"
-      ],
-      "sources": [
-        {
-          "title": "法国提议禁止儿童使用社交媒体",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children?traffic_source=rss"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "title": "上海市政府代表团抵达台北参加城市论坛",
-      "paragraphs": [
-        "上海市副市长卢山率上海市政府代表团于12月15日抵达台北，将出席16日举办的2026上海台北城市论坛。代表团15日晚参加台北市政府欢迎晚宴，两市互赠礼品。",
-        "论坛以“城市的未来：前瞻创新、永续发展”为主题，将推动两市在职能培训、水治理、卫生健康等方面交流。论坛期间，两市将签署交流合作备忘录，进一步深化各领域交流合作。"
-      ],
-      "sources": [
-        {
-          "title": "上海市政府代表团抵达台北参加“2026上海台北城市论坛”",
+          "title": "运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
           "source": "中国新闻网",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750061.shtml"
+        }
+      ],
+      "tags": [
+        "国际局势",
+        "国家政策与民生",
+        "国际经济"
+      ]
+    },
+    {
+      "title": "俄乌两天交换2004名被俘军人",
+      "paragraphs": [
+        "俄乌在白俄罗斯戈梅利州边境检查站持续两天大规模交换被俘人员，双方各自交换1002名军人。俄总统助理梅金斯基称，这是双方迄今规模最大的换俘行动。",
+        "俄国防部称，阿联酋和美国为此次交换进行了人道主义斡旋。俄罗斯驻白俄罗斯大使格雷兹洛夫表示，计划在今年年底前再组织俄乌各交换700名被俘人员。"
+      ],
+      "sources": [
+        {
+          "title": "俄乌两天交换2004名被俘军人",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750071.shtml"
+        }
+      ],
+      "tags": [
+        "国际局势"
+      ]
+    },
+    {
+      "title": "以色列炮火致四名联合国维和人员死亡",
+      "paragraphs": [
+        "联合国官员称，四名尼泊尔籍联合国维和人员在叙利亚南部戈兰高地的阵地遭以色列炮火击中身亡。",
+        "以色列政府就军方所称对联合国设施的“无意”打击向尼泊尔表示“深切遗憾”，并称将立即彻查。尼泊尔总理沙阿谴责袭击“不可接受”，尼泊尔外交部称其严重违反国际法原则及对联合国维和人员的保护。联合国秘书长古特雷斯表示，以色列已承认其炮火击中该阵地且并非有意，并宣布展开调查。"
+      ],
+      "sources": [
+        {
+          "title": "机构称，四名联合国维和人员在叙利亚南部被以色列炮火炸死",
+          "source": "BBC News World",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "tags": [
+        "国际局势"
+      ]
+    },
+    {
+      "title": "特朗普否决爱泼斯坦记录法案",
+      "paragraphs": [
+        "美国总统特朗普否决了一项要求司法部公布更多爱泼斯坦相关记录的法案，称其“明显违宪”。该法案若通过，将允许爱泼斯坦案幸存者、州总检察长和国会议员在司法部不当隐瞒或涂黑记录时起诉司法部，并限制其可援引的法律特权。",
+        "众议院将于周四上午立即辩论推翻否决的动议，并随后投票。共和党众议员马西和民主党众议员卡纳推动该法案，称司法部未充分落实2025年11月颁布的先前爱泼斯坦文件法律。"
+      ],
+      "sources": [
+        {
+          "title": "特朗普在午夜截止日期前几分钟否决了爱泼斯坦法案",
+          "source": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss"
+        }
+      ],
+      "tags": [
+        "国际局势"
+      ]
+    },
+    {
+      "title": "印度与欧盟签署贸易协定",
+      "paragraphs": [
+        "印度与欧盟在布鲁塞尔签署历时近二十年谈判的贸易协定，欧盟委员会主席冯德莱恩称其为“所有协议之母”。协定覆盖近20亿人口市场，将自由化覆盖欧盟对印度出口的96%以上和印度对欧盟出口的99%。",
+        "印度同意向欧洲制造商开放汽车市场，欧洲整车及本地组装套件的优惠配额将从第一年17.5万辆增至第14年每年30万辆。欧洲优质葡萄酒关税将从150%降至20%，橄榄油关税降至零，加工食品关税从50%降至零。"
+      ],
+      "sources": [
+        {
+          "title": "特朗普重塑全球贸易，印度和欧盟签署“所有协议之母”",
+          "source": "BBC News World",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "tags": [
+        "国际局势",
+        "国际经济"
+      ]
+    },
+    {
+      "title": "英伟达黄仁勋在国会听证中承认更多外国性关系",
+      "paragraphs": [
+        "英伟达老板黄仁勋在众议院情报委员会闭门听证会上承认与更多外国公民发生性关系。其发言人表示，他此前在众议院外交事务委员会称2023年1月后未与其他外国公民有婚外情的证词是准确的。",
+        "黄仁勋称，他相信公司芯片流入了中国，但泄露并非来自英伟达或其直接客户。他在参议院银行委员会听证会上确认，Alice Huang在今年两人性关系结束后曾找他寻求在英伟达工作。"
+      ],
+      "sources": [
+        {
+          "title": "英伟达老板黄向美国国会议员承认与外国人发生更多性接触",
+          "source": "BBC News World",
+          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "tags": [
+        "国际局势",
+        "AI 与 Agent"
+      ]
+    },
+    {
+      "title": "医保钱包2.0跨省就医购药上线18天惠及17.71万人次",
+      "paragraphs": [
+        "截至12月15日，医保钱包2.0上线跨省异地就医购药功能18天，跨省就医购药达17.71万人次，使用金额4761万元。",
+        "参保人员被共济医保钱包2.0额度并完成跨省异地就医备案后，在外省备案地就医购药时可用该额度支付个人负担部分。共济人需通过“国家医保服务平台”App办理职工医保个人账户共济，绑定关系并转共济额度后，被共济人方可使用。被共济人可在支持跨省异地就医直接结算的定点医药机构扫医保码或刷医保卡支付。"
+      ],
+      "sources": [
+        {
+          "title": "医保钱包2.0跨省就医购药功能上线18天 惠及17.71万人次",
+          "source": "中国新闻网财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750104.shtml"
+        }
+      ],
+      "tags": [
+        "国家政策与民生"
+      ]
+    },
+    {
+      "title": "多地出台生育养育支持政策",
+      "paragraphs": [
+        "国家卫生健康委有关负责人通报，两年来全国已累计审核发放育儿补贴超6000万人次。",
+        "江西连续两年实施托育服务消费券项目，按每名入托婴幼儿每月200元向送托家庭发放，累计抵扣托育服务费用约6750万元。北京将产前检查医保报销标准从3000元封顶调整为超出3000元部分再报销30%，总额封顶1万元。山东将女职工产假延长至158天、婚假延长至18天，长沙和湘西州实行10天亲子假。"
+      ],
+      "sources": [
+        {
+          "title": "为生育养育减负 多地打出政策“组合拳”",
+          "source": "新华网时政",
+          "url": "https://www.news.cn/politics/20261216/553cfbfacd364782aaaebd1e9689c1ce/c.html"
         }
       ],
       "tags": []
     },
     {
-      "title": "美国众议院民主党计划明年重启爱泼斯坦调查",
+      "title": "甘肃会宁5.8级地震灾后安置与救治推进",
       "paragraphs": [
-        "美国众议院监督委员会民主党人公布重启爱泼斯坦调查的路线图，计划利用即将到来的多数党地位获取司法部据称不当扣留的数百万份文件。该25页报告计划索取约250万页据称仍未公开的爱泼斯坦相关记录，并称这违反2025年《爱泼斯坦文件透明法》。",
-        "民主党人还计划调查将爱泼斯坦前女友兼同谋麦克斯韦转移至得克萨斯州最低安全级别监狱营地的决定，并怀疑这可能是特朗普政府与麦克斯韦之间的交换条件。《爱泼斯坦文件透明法II》已于12月1日以419票对4票通过众议院，次日获参议院一致同意，正等待特朗普签署或否决。"
+        "12月14日5时13分，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡和财产损失。",
+        "会宁县计划设置77个活动板房安置点，已有2000余套板房转运到位，每间18平方米，正加紧搭建并同步推进供水供电保障。截至15日18时，会宁县已接收棉帐篷、取暖炉、棉被、防寒服、折叠床等各类调拨物资19613件（套）。",
+        "截至16日15时，各级医院共收治入院170名伤员，已出院7人，12名危重伤员中11名转入省级医院。"
       ],
       "sources": [
         {
-          "title": "美国众议院民主党制定明年重启爱泼斯坦调查的计划",
-          "source": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss"
+          "title": "雪塬上的接力守护——会宁5.8级地震灾后60小时直击",
+          "source": "新华网时政",
+          "url": "https://www.news.cn/politics/20261216/ef40f7dad3a940e3a553d2cef50bdcf9/c.html"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "title": "最高检发布未成年人保护公益诉讼典型案例",
+      "paragraphs": [
+        "12月17日，最高人民检察院公开发布7件未成年人保护公益诉讼典型案例，涉及校园饮水安全、未成年人医美、成瘾性药物滥用、游乐设施安全、个人信息保护、未成年人人格权保护、新兴业态治理等问题。案例覆盖民事公益诉讼、行政公益诉讼及两类诉讼综合适用等不同监督类型，并运用磋商、检察建议、提起诉讼等多种监督方式。",
+        "温州多家私营医美机构未经身份核实和监护人书面同意，为未成年人开展重睑、隆鼻、隆乳术、脂肪抽吸术等服务，部分未成年人术后出现严重后果。最高检相关负责人表示，下一步全国检察机关将持续深化未成年人保护公益诉讼工作，紧扣重点领域、用好数字赋能、强化综合履职。"
+      ],
+      "sources": [
+        {
+          "title": "聚焦未成年人医美、人格权保护等 最高检发布典型案例",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750143.shtml"
         }
       ],
       "tags": [
-        "国际局势"
+        "国家政策与民生"
+      ]
+    },
+    {
+      "title": "最高法发布洗钱犯罪典型案例",
+      "paragraphs": [
+        "最高人民法院发布7件依法惩处洗钱犯罪典型案例，强调依法从严惩处洗钱犯罪。最高法坚持依法对“自洗钱”与上游犯罪数罪并罚，并加大罚金、没收财产等适用力度。",
+        "最高法突出惩治黑恶组织洗钱、职务犯罪洗钱、金融领域洗钱等重点领域犯罪，并聚焦利用网络直播平台、虚拟货币、虚假贸易跨境、地下钱庄等新类型洗钱犯罪，明确政策把握和法律适用规则。"
+      ],
+      "sources": [
+        {
+          "title": "最高法发布7件依法惩处洗钱犯罪典型案例",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750141.shtml"
+        }
+      ],
+      "tags": [
+        "国家政策与民生"
+      ]
+    },
+    {
+      "title": "货拉拉称AI Agent已覆盖下单、找单与订单撮合",
+      "paragraphs": [
+        "货拉拉技术总监亓隆基称，AI Agent已覆盖平台用户下单、司机找单与订单撮合等核心环节，平台配对率相对提升14%，投入产出较人工方式提升6倍。",
+        "在用户下单场景，用户自述运输需求后，AI可识别需求、追问缺失信息并整理为结构化订单草稿，交易事实由相关系统校验，经用户确认后才提交订单。在司机找单场景，司机可委托目标，专属AI助手围绕其设定目标持续筛选、匹配优质货源并动态调整策略。亓隆基介绍“Agent生产化四层模型”，称模型决定起点、Harness决定下限、Dual Loop决定方向、业务知识决定上限。"
+      ],
+      "sources": [
+        {
+          "title": "货拉拉技术总监亓隆基：Agent已覆盖用户下单、司机找单与订单撮合等核心环节",
+          "source": "中国新闻网财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750188.shtml"
+        }
+      ],
+      "tags": [
+        "AI 与 Agent"
+      ]
+    },
+    {
+      "title": "韩国推出免费政府支持AI服务“AI for All”",
+      "paragraphs": [
+        "韩国推出面向全体国民的免费政府支持AI服务“AI for All”，用户可选择SK Telecom、KT和Kakao运营的三项服务。",
+        "SK Telecom的A.ll通过电话和短信工作，无需应用，可拨打电话、预订并定期提供简报。Kakao的Dr.TalkTalk在KakaoTalk内运行，可在用户批准和身份核验后获取公共证书并预订火车票。韩国政府计划明年为该计划投入2500亿韩元，公开试用持续至12月30日，以收集用户对偏见、安全和准确性的意见。"
+      ],
+      "sources": [
+        {
+          "title": "韩国的 ChatGPT 免费替代品“AI for All”是什么？",
+          "source": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss"
+        }
+      ],
+      "tags": [
+        "AI 与 Agent"
+      ]
+    },
+    {
+      "title": "海南已启动761个城市更新项目",
+      "paragraphs": [
+        "海南省住建厅披露，已谋划城市更新项目761个、总投资5200亿元，预计“十五五”期间完成投资约1400亿元。截至11月底，城市更新累计完成投资约231亿元。",
+        "海南推动《海南自由贸易港城市更新条例》于2026年10月公布，并同步印发行动方案和配套措施，基本构建“1+1+N”框架。海口博雅片区一期城市更新项目获2026年中国土木工程詹天佑奖优秀住宅小区金奖，该项目采用装配式IRF体系，建造效率提升30%以上、减少建筑垃圾近50%。"
+      ],
+      "sources": [
+        {
+          "title": "海南已启动761个城市更新项目 总投资5200亿元",
+          "source": "中国新闻网财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750246.shtml"
+        }
+      ],
+      "tags": [
+        "国家政策与民生"
+      ]
+    },
+    {
+      "title": "江西发布人社“十五五”规划",
+      "paragraphs": [
+        "江西发布人社事业高质量发展实施意见，提出18项事业发展主要指标、7个方面重点任务和7个专栏26个子项。",
+        "江西提出到2030年累计实现城镇新增就业200万人以上，城镇调查失业率控制在5.5%左右；基本养老保险参保率达到95.7%以上，失业、工伤保险参保人数分别达到450万人、630万人。江西将稳妥推进渐进式延迟法定退休年龄改革，推动个人养老金发展，扩大企业年金覆盖范围，并开展新就业形态人员职业伤害保障试点。"
+      ],
+      "sources": [
+        {
+          "title": "江西人社“十五五”规划：兜牢民生底线 促进高质量充分就业",
+          "source": "中国新闻网财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750398.shtml"
+        }
+      ],
+      "tags": [
+        "国家政策与民生"
       ]
     }
   ],
   "entries": [
     {
-      "title": "《耶路撒冷日报》：以色列逮捕了包括两名记者在内的 100 名巴勒斯坦人",
+      "title": "独家视频丨习近平圆满结束出席二十国集团领导人第二十一次峰会",
+      "category": "综合",
+      "source": "央视网新闻",
+      "url": "https://news.cctv.com/2026/12/17/ARTIkfo11RK2XZFsQjGosakR261217.shtml",
+      "publishedAt": "2026-12-17T00:28:51+08:00",
+      "tags": [
+        "国际经济"
+      ],
+      "status": "headline"
+    },
+    {
+      "title": "欧盟与印度签署具有里程碑意义的贸易协定",
       "category": "国际",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
-      "publishedAt": "Tue, 15 Dec 2026 16:01:34 +0000",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/en/economy/article/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people_6805571_19.html",
+      "publishedAt": "Wed, 16 Dec 2026 18:03:52 +0100",
+      "tags": [
+        "国际局势",
+        "国际经济"
+      ],
+      "status": "headline"
+    },
+    {
+      "title": "130多种罕见病用药纳入国家医保目录",
+      "category": "综合",
+      "source": "央视网新闻",
+      "url": "https://news.cctv.com/2026/12/17/ARTIfIe0ZPCpry6KM6OnG7UQ261217.shtml",
+      "publishedAt": "2026-12-17T01:05:27+08:00",
+      "tags": [
+        "国家政策与民生"
+      ],
+      "status": "headline"
+    },
+    {
+      "title": "即将卸任 古特雷斯肯定中国对多边主义和联合国的支持",
+      "category": "综合",
+      "source": "央视网新闻",
+      "url": "https://news.cctv.com/2026/12/17/ARTI5chsIeykdvGBBUopu651261217.shtml",
+      "publishedAt": "2026-12-17T06:26:37+08:00",
       "tags": [
         "国际局势"
       ],
       "status": "headline"
     },
     {
-      "title": "雨雪冰冻天气持续 如何科学防范",
+      "title": "以军误击致在叙维和人员伤亡 联合国发声、叙利亚谴责",
       "category": "综合",
       "source": "央视网新闻",
-      "url": "https://news.cctv.com/2026/12/16/ARTIv0Kf6f1MjmrRDj3ckStF261215.shtml",
-      "publishedAt": "2026-12-16T00:15:38+08:00",
-      "tags": [],
-      "status": "headline"
-    },
-    {
-      "title": "国家统计局：发展新质生产力成为投资重点",
-      "category": "综合",
-      "source": "央视网新闻",
-      "url": "https://news.cctv.com/2026/12/16/ARTIvAwCaO6j6Lzl4K48S5Vj261215.shtml",
-      "publishedAt": "2026-12-16T00:18:11+08:00",
-      "tags": [],
-      "status": "headline"
-    },
-    {
-      "title": "欧盟提议禁止人工智能解雇工人",
-      "category": "国际",
-      "source": "Le Monde International",
-      "url": "https://www.lemonde.fr/en/pixels/article/2026/12/15/eu-proposes-banning-ai-from-firing-workers_6804580_13.html",
-      "publishedAt": "Tue, 15 Dec 2026 17:19:21 +0100",
+      "url": "https://news.cctv.com/2026/12/17/ARTIIDgGdk9TpAhmAdBSJSbJ261217.shtml",
+      "publishedAt": "2026-12-17T06:33:40+08:00",
       "tags": [
-        "国际局势",
-        "AI 与 Agent"
+        "国际局势"
       ],
-      "status": "headline"
-    },
-    {
-      "title": "印度煤矿50名被困矿工因有毒气体无法救援",
-      "category": "国际",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
-      "publishedAt": "Tue, 15 Dec 2026 17:10:22 +0000",
-      "tags": [],
       "status": "headline"
     }
   ]
