@@ -821,21 +821,21 @@
         "clusterSize": 2,
         "sourceCount": 2,
         "relatedSources": [
-          "Al Jazeera English",
-          "Google News"
+          "Google News",
+          "Al Jazeera English"
         ],
         "relatedLinks": [
-          {
-            "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-            "source": "Al Jazeera English",
-            "title": "Russian attacks kill at least 12 across Ukraine",
-            "titleZh": "俄罗斯袭击乌克兰各地至少12人死亡"
-          },
           {
             "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekF1NlFTeGNuaGJnWi1wU0VoOWRMMWRUZEhQakJXVThZa2VMU1lHTEpTRFBQczczNDdxUHNYMjR5cVdIWHRTWWc3bmNRRUpjLThzbGtsWUM4TnRGZDBabVVvblhZYWloZkN5RXA1dVVIbWxTZldwZ2ZJcmdPLTBUSHotYkhEZ2JoTXhlOVpqRUtKMTTSAZgBQVVfeXFMUFlRdGFhd2xlbGgzemZVMzZqVkM3TWNGMDBvenFDd1d0Zk9XbVJpZm5nb1drbHN5ZFg2UmFVeGoxNjdfVV9nS3FqMjJ6NDVBakxEeXRUemZjX1BWQjNjWXdwUjFGUlhEbFB5Y1ZNMnc1OW1DU1BXaW02YzdkYWNTTDBWYWhfeDlZeWVJVmpxeExUTFBmVUhzZmw?oc=5",
             "source": "Google News",
             "title": "Russian attacks kill at least 13 across Ukraine - Al Jazeera",
             "titleZh": "俄罗斯袭击乌克兰各地至少13人死亡 - 半岛电视台"
+          },
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+            "source": "Al Jazeera English",
+            "title": "Russian attacks kill at least 12 across Ukraine",
+            "titleZh": "俄罗斯袭击乌克兰各地至少12人死亡"
           }
         ],
         "category": "国际",
@@ -4410,6 +4410,12 @@
         ],
         "relatedLinks": [
           {
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vZVlFX243QnZ0b2F6bXZWXy1NWlFtV0F3eERid3FLc2dvSVE2UGVxNUFSZGpjZFRMb2tCSU11MmVmLU4yR2VUbFk2b3dpTHJHcFI5b0V6OWY1RGFEWDZ4SURWNnU3ZnFFXzRUSjBoLU9SMmx6VzdLRGNn?oc=5",
+            "source": "Google News",
+            "title": "‘Making the Band’ star Denosh Bennett dies at 50 - Entertainment Weekly",
+            "titleZh": "《组建乐队》明星迪诺什·贝内特去世，享年 50 岁 - 娱乐周刊"
+          },
+          {
             "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByd0Z2QmRoR1ZpWS1qVC1nRTdKUkdkLUphbmxSTnhoRGNSZG5nZ2pxUGgzanBQLWczZVRQMU4ya3VabUxsWmpXcEZEV3Q4S2FUQU1UdGwxRGx2ZHpEY1FzNw?oc=5",
             "source": "Google News",
             "title": "'Making the Band' Star Denosh Bennett Dead at 50 - TMZ",
@@ -4420,12 +4426,6 @@
             "source": "Google News",
             "title": "‘Making the Band’ star Denosh Bennett dead at 50 - Page Six",
             "titleZh": "《组建乐队》明星迪诺什·贝内特去世，享年 50 岁 - TMZ"
-          },
-          {
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vZVlFX243QnZ0b2F6bXZWXy1NWlFtV0F3eERid3FLc2dvSVE2UGVxNUFSZGpjZFRMb2tCSU11MmVmLU4yR2VUbFk2b3dpTHJHcFI5b0V6OWY1RGFEWDZ4SURWNnU3ZnFFXzRUSjBoLU9SMmx6VzdLRGNn?oc=5",
-            "source": "Google News",
-            "title": "‘Making the Band’ star Denosh Bennett dies at 50 - Entertainment Weekly",
-            "titleZh": "《组建乐队》明星迪诺什·贝内特去世，享年 50 岁 - 娱乐周刊"
           }
         ],
         "category": "",
@@ -5889,10 +5889,11 @@
         "isPriority": true,
         "eventId": "b9922e920c8a6ccf465eca2a0f1965ac007cbc3d",
         "canonicalUrl": "https://innerkore.com/blog/ai-boom-fault-lines",
-        "clusterSize": 1,
-        "sourceCount": 1,
+        "clusterSize": 2,
+        "sourceCount": 2,
         "relatedSources": [
-          "Hacker News Algolia AI Search"
+          "Hacker News Algolia AI Search",
+          "Hacker News Newest"
         ],
         "relatedLinks": [
           {
@@ -7086,10 +7087,11 @@
         "isPriority": false,
         "eventId": "aee048fb4bc25d9a754534956e435958632b7c16",
         "canonicalUrl": "https://jingji.cctv.com/2026/12/28/ARTIpSxF32PYANdJNyQALyEl261228.shtml",
-        "clusterSize": 1,
-        "sourceCount": 1,
+        "clusterSize": 2,
+        "sourceCount": 2,
         "relatedSources": [
-          "央视网新闻"
+          "央视网新闻",
+          "中国新闻网财经"
         ],
         "relatedLinks": [
           {
@@ -7097,10 +7099,17 @@
             "source": "央视网新闻",
             "title": "一片雪花撬动万亿产业 中国“冰雪经济”正热",
             "titleZh": ""
+          },
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756085.shtml",
+            "source": "中国新闻网财经",
+            "title": "一片雪花撬动万亿产业 中国“冰雪经济”正热",
+            "titleZh": ""
           }
         ],
         "categories": [
-          "综合"
+          "综合",
+          "财经"
         ],
         "regions": [
           "中国"
@@ -7276,15 +7285,22 @@
         "isPriority": false,
         "eventId": "f6b71eb51517007d83243f62977a4f2c570b70ce",
         "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTIJckx0eX17eK2XuqaEabx261227.shtml",
-        "clusterSize": 1,
-        "sourceCount": 1,
+        "clusterSize": 2,
+        "sourceCount": 2,
         "relatedSources": [
-          "央视网新闻"
+          "央视网新闻",
+          "中国新闻网"
         ],
         "relatedLinks": [
           {
             "url": "https://news.cctv.com/2026/12/28/ARTIJckx0eX17eK2XuqaEabx261227.shtml",
             "source": "央视网新闻",
+            "title": "元旦假期临近 从灯会到非遗巡游 多地提前“热场”",
+            "titleZh": ""
+          },
+          {
+            "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756100.shtml",
+            "source": "中国新闻网",
             "title": "元旦假期临近 从灯会到非遗巡游 多地提前“热场”",
             "titleZh": ""
           }
@@ -8764,7 +8780,7 @@
           {
             "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
             "source": "Reuters World via Google News",
-            "title": "Trump won't sign China AI chip bill but will let it become law - Reuters",
+            "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
             "titleZh": "特朗普不会签署中国人工智能芯片法案，但将让它成为法律 - 路透中文网"
           },
           {
@@ -12660,19 +12676,28 @@
         ],
         "matchedKeywords": [
           "特朗普",
+          "美国",
           "Trump"
         ],
         "isPriority": true,
         "eventId": "2ac3953943bff35ee2e6c90a3e663f421634c3f4",
         "canonicalUrl": "https://reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28",
-        "clusterSize": 3,
-        "sourceCount": 3,
+        "clusterSize": 6,
+        "sourceCount": 5,
         "relatedSources": [
+          "Hacker News Newest",
           "央视网新闻",
           "中国新闻网",
-          "Hacker News Newest"
+          "Guardian World",
+          "Le Monde International"
         ],
         "relatedLinks": [
+          {
+            "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+            "source": "Hacker News Newest",
+            "title": "Trump says US Military launched precision strike against Cuba",
+            "titleZh": "特朗普称美军对古巴发动精确打击"
+          },
           {
             "url": "https://news.cctv.com/2026/12/28/ARTIqFIDdK27K75n1BOjOE31261228.shtml",
             "source": "央视网新闻",
@@ -12686,23 +12711,36 @@
             "titleZh": ""
           },
           {
-            "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+            "url": "https://www.bbc.co.uk/news/live/c3y0xv8jlpgwt",
             "source": "Hacker News Newest",
-            "title": "Trump says US Military launched precision strike against Cuba",
-            "titleZh": "特朗普称美军对古巴发动精确打击"
+            "title": "Trump says US has launched 'precision strike' against Cuba",
+            "titleZh": "特朗普称美国对古巴发动“精确打击”"
+          },
+          {
+            "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+            "source": "Guardian World",
+            "title": "US launches ‘precision strike’ against Cuba, Trump says",
+            "titleZh": "特朗普称美国对古巴发动“精确打击”"
+          },
+          {
+            "url": "https://www.lemonde.fr/en/international/article/2026/12/28/trump-says-us-launched-precision-strike-against-cuba_6814480_4.html",
+            "source": "Le Monde International",
+            "title": "Trump says US launched 'precision' strike against Cuba",
+            "titleZh": ""
           }
         ],
         "category": "综合",
         "categories": [
-          "综合"
+          "综合",
+          "国际"
         ],
         "region": "中国",
         "regions": [
           "中国"
         ],
         "languages": [
-          "zh-CN",
-          "en"
+          "en",
+          "zh-CN"
         ],
         "titleZh": "特朗普称美军对古巴发动精确打击"
       },
@@ -14292,10 +14330,11 @@
         "isPriority": true,
         "eventId": "2e1f6a324bb820a333c2b7f163c4c6daa087dbac",
         "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10755977.shtml",
-        "clusterSize": 1,
-        "sourceCount": 1,
+        "clusterSize": 2,
+        "sourceCount": 2,
         "relatedSources": [
-          "中国新闻网"
+          "中国新闻网",
+          "中国新闻网财经"
         ],
         "relatedLinks": [
           {
@@ -14306,7 +14345,8 @@
           }
         ],
         "categories": [
-          "综合"
+          "综合",
+          "财经"
         ],
         "regions": [
           "中国"
@@ -14372,15 +14412,22 @@
         "isPriority": false,
         "eventId": "a8456a5677d901328348a9dff65182963074386f",
         "canonicalUrl": "https://chinanews.com.cn/gn/2026/12-28/10755963.shtml",
-        "clusterSize": 1,
-        "sourceCount": 1,
+        "clusterSize": 2,
+        "sourceCount": 2,
         "relatedSources": [
-          "中国新闻网"
+          "中国新闻网",
+          "央视网新闻"
         ],
         "relatedLinks": [
           {
             "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755963.shtml",
             "source": "中国新闻网",
+            "title": "拾光纪·2026年，习近平主席提出三道“必答题”",
+            "titleZh": ""
+          },
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTITQrUJrJIoPO0gJI3AfLV261228.shtml",
+            "source": "央视网新闻",
             "title": "拾光纪·2026年，习近平主席提出三道“必答题”",
             "titleZh": ""
           }
@@ -14596,10 +14643,11 @@
         "isPriority": false,
         "eventId": "9c13d7ad862150dd5f9b5acdffbedaa7b13643d3",
         "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10755973.shtml",
-        "clusterSize": 1,
-        "sourceCount": 1,
+        "clusterSize": 2,
+        "sourceCount": 2,
         "relatedSources": [
-          "中国新闻网"
+          "中国新闻网",
+          "中国新闻网财经"
         ],
         "relatedLinks": [
           {
@@ -14610,7 +14658,8 @@
           }
         ],
         "categories": [
-          "综合"
+          "综合",
+          "财经"
         ],
         "regions": [
           "中国"
@@ -14765,10 +14814,11 @@
         "isPriority": false,
         "eventId": "f76282e550295d81cc10e8688480cf72851352ce",
         "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10755965.shtml",
-        "clusterSize": 1,
-        "sourceCount": 1,
+        "clusterSize": 2,
+        "sourceCount": 2,
         "relatedSources": [
-          "中国新闻网"
+          "中国新闻网",
+          "中国新闻网财经"
         ],
         "relatedLinks": [
           {
@@ -14779,7 +14829,8 @@
           }
         ],
         "categories": [
-          "综合"
+          "综合",
+          "财经"
         ],
         "regions": [
           "中国"
@@ -14805,7 +14856,7 @@
         "isPriority": false,
         "eventId": "a9047efad1ab8b45232bfeb3fb53fdc43d574181",
         "canonicalUrl": "https://chinanews.com.cn/gn/2026/12-28/10755949.shtml",
-        "clusterSize": 1,
+        "clusterSize": 2,
         "sourceCount": 1,
         "relatedSources": [
           "中国新闻网"
@@ -14813,6 +14864,12 @@
         "relatedLinks": [
           {
             "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755949.shtml",
+            "source": "中国新闻网",
+            "title": "李强出席澜沧江－湄公河合作第五次领导人会议",
+            "titleZh": ""
+          },
+          {
+            "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215094.shtml",
             "source": "中国新闻网",
             "title": "李强出席澜沧江－湄公河合作第五次领导人会议",
             "titleZh": ""
@@ -14845,10 +14902,11 @@
         "isPriority": false,
         "eventId": "1d1c1844cbcb057a5cec44c7d6e705572828a7e1",
         "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10755970.shtml",
-        "clusterSize": 1,
-        "sourceCount": 1,
+        "clusterSize": 2,
+        "sourceCount": 2,
         "relatedSources": [
-          "中国新闻网"
+          "中国新闻网",
+          "中国新闻网财经"
         ],
         "relatedLinks": [
           {
@@ -14859,7 +14917,8 @@
           }
         ],
         "categories": [
-          "综合"
+          "综合",
+          "财经"
         ],
         "regions": [
           "中国"
@@ -15189,7 +15248,7 @@
         "isPriority": false,
         "eventId": "b319f535c9b0adef2c1ba569f583ea5f9e208fcd",
         "canonicalUrl": "https://chinanews.com.cn/tp/2026/12-28/10755961.shtml",
-        "clusterSize": 1,
+        "clusterSize": 2,
         "sourceCount": 1,
         "relatedSources": [
           "中国新闻网"
@@ -15197,6 +15256,12 @@
         "relatedLinks": [
           {
             "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755961.shtml",
+            "source": "中国新闻网",
+            "title": "银川至巴彦浩特铁路通车 两地50分钟可达",
+            "titleZh": ""
+          },
+          {
+            "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756015.shtml",
             "source": "中国新闻网",
             "title": "银川至巴彦浩特铁路通车 两地50分钟可达",
             "titleZh": ""
@@ -19888,10 +19953,11 @@
         "isPriority": true,
         "eventId": "ac31f33b6236bc6d7b27eaa1bde61050cb5c6f2f",
         "canonicalUrl": "https://edge0.ai/blog/who-owns-ai",
-        "clusterSize": 1,
-        "sourceCount": 1,
+        "clusterSize": 2,
+        "sourceCount": 2,
         "relatedSources": [
-          "Hacker News Newest"
+          "Hacker News Newest",
+          "Hacker News Algolia AI Search"
         ],
         "relatedLinks": [
           {
@@ -20007,10 +20073,11 @@
         "isPriority": false,
         "eventId": "5363c2f495dcee782c00350b978f2b410a2205e3",
         "canonicalUrl": "https://news.ycombinator.com/item?id=51083345",
-        "clusterSize": 1,
-        "sourceCount": 1,
+        "clusterSize": 2,
+        "sourceCount": 2,
         "relatedSources": [
-          "Hacker News Newest"
+          "Hacker News Newest",
+          "Hacker News Frontpage"
         ],
         "relatedLinks": [
           {
@@ -20102,53 +20169,6 @@
           "en"
         ],
         "titleZh": "Show HN：一款新的浏览器引擎？Apricus Engine"
-      },
-      {
-        "title": "Trump says US has launched 'precision strike' against Cuba",
-        "url": "https://www.bbc.co.uk/news/live/c3y0xv8jlpgwt",
-        "source": "Hacker News Newest",
-        "fetchedAt": "2026-12-28T07:49:01.080Z",
-        "pubDate": "Mon, 28 Dec 2026 07:23:41 +0000",
-        "language": "en",
-        "id": "3d38b838d31e21d0f8fb7e6a05c4769985b0fdf4",
-        "matchedTopics": [
-          "global-affairs"
-        ],
-        "matchedTopicNames": [
-          "国际局势"
-        ],
-        "matchedPushTopics": [
-          "国际局势"
-        ],
-        "matchedKeywords": [
-          "特朗普",
-          "美国",
-          "Trump"
-        ],
-        "isPriority": true,
-        "eventId": "cb6c3d519564ff44d22c9aefb2af13c95df8fdad",
-        "canonicalUrl": "https://bbc.co.uk/news/live/c3y0xv8jlpgwt",
-        "clusterSize": 1,
-        "sourceCount": 1,
-        "relatedSources": [
-          "Hacker News Newest"
-        ],
-        "relatedLinks": [
-          {
-            "url": "https://www.bbc.co.uk/news/live/c3y0xv8jlpgwt",
-            "source": "Hacker News Newest",
-            "title": "Trump says US has launched 'precision strike' against Cuba",
-            "titleZh": "特朗普称美国对古巴发动“精确打击”"
-          }
-        ],
-        "category": "",
-        "categories": [],
-        "region": "",
-        "regions": [],
-        "languages": [
-          "en"
-        ],
-        "titleZh": "特朗普称美国对古巴发动“精确打击”"
       },
       {
         "title": "Don't Lock Down the Textbooks",
@@ -20397,10 +20417,11 @@
         "isPriority": false,
         "eventId": "724397faac3098948630eb7dc60e078d3e85c3d6",
         "canonicalUrl": "https://landonnotes.com/AI/remastering-a-retro-video-game-with-astra-6-3",
-        "clusterSize": 1,
-        "sourceCount": 1,
+        "clusterSize": 2,
+        "sourceCount": 2,
         "relatedSources": [
-          "Hacker News Newest"
+          "Hacker News Newest",
+          "Hacker News Algolia AI Search"
         ],
         "relatedLinks": [
           {
@@ -20443,10 +20464,11 @@
         "isPriority": true,
         "eventId": "61f101fd1c1ab94dd377919f72ebaec17368841e",
         "canonicalUrl": "https://github.com/QFiSouthaven/starter-kit",
-        "clusterSize": 1,
-        "sourceCount": 1,
+        "clusterSize": 2,
+        "sourceCount": 2,
         "relatedSources": [
-          "Hacker News Newest"
+          "Hacker News Newest",
+          "Hacker News Algolia AI Search"
         ],
         "relatedLinks": [
           {
@@ -20958,8 +20980,4276 @@
           "en"
         ],
         "titleZh": "AirPod 3 吃掉 iPhone 存储空间"
+      },
+      {
+        "id": "55174704809a89b2118d0db306904e83e4018240",
+        "title": "粉雪节+冬捕季 冰雪活动带热冬日文旅消费",
+        "url": "https://news.cctv.com/2026/12/28/ARTIfkr0aoygFDLS404KGJU3261228.shtml",
+        "source": "央视网新闻",
+        "fetchedAt": "2026-12-28T09:42:01.769Z",
+        "pubDate": "2026-12-28T17:33:44+08:00",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "f0d981a1880dcb6c79cd2f0f150d311805bb5649",
+        "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTIfkr0aoygFDLS404KGJU3261228.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "央视网新闻"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTIfkr0aoygFDLS404KGJU3261228.shtml",
+            "source": "央视网新闻",
+            "title": "粉雪节+冬捕季 冰雪活动带热冬日文旅消费",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "id": "d5ea487ff475c33ef241202eec0bcebf11480b56",
+        "title": "楼梯间岂能变储物间！多地消防部门集中整治楼道堆物",
+        "url": "https://news.cctv.com/2026/12/28/ARTIoSOYk8PUrNVnyj6hU2V3261228.shtml",
+        "source": "央视网新闻",
+        "fetchedAt": "2026-12-28T09:42:01.769Z",
+        "pubDate": "2026-12-28T17:05:35+08:00",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "7da612a06f01bf693567e97cba3441b5cbbe0857",
+        "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTIoSOYk8PUrNVnyj6hU2V3261228.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "央视网新闻"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTIoSOYk8PUrNVnyj6hU2V3261228.shtml",
+            "source": "央视网新闻",
+            "title": "楼梯间岂能变储物间！多地消防部门集中整治楼道堆物",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "id": "a10dc93b5587f41bdc57575f1c90873e7f8d1940",
+        "title": "11月全国查处违反中央八项规定精神问题43332起",
+        "url": "https://news.cctv.com/2026/12/28/ARTIXW67YOjCGdrZe6WOaf1d261228.shtml",
+        "source": "央视网新闻",
+        "fetchedAt": "2026-12-28T09:42:01.769Z",
+        "pubDate": "2026-12-28T17:03:35+08:00",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "cf7f36c39dc89323dff6fc6553300ee3f1af1258",
+        "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTIXW67YOjCGdrZe6WOaf1d261228.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "央视网新闻"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTIXW67YOjCGdrZe6WOaf1d261228.shtml",
+            "source": "央视网新闻",
+            "title": "11月全国查处违反中央八项规定精神问题43332起",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "id": "72a5992f02f7f1bc8467f57075bfd8556b46a8d8",
+        "title": "在高原如何“捕风追光”？解锁雅砻江流域风光发电密码",
+        "url": "https://news.cctv.com/2026/12/28/ARTIeoLv7842yZFfVdZ31AgA261228.shtml",
+        "source": "央视网新闻",
+        "fetchedAt": "2026-12-28T09:42:01.769Z",
+        "pubDate": "2026-12-28T17:02:06+08:00",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "efdbebcf13a98aa3e6aeca5b412d268ddbdad083",
+        "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTIeoLv7842yZFfVdZ31AgA261228.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "央视网新闻"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTIeoLv7842yZFfVdZ31AgA261228.shtml",
+            "source": "央视网新闻",
+            "title": "在高原如何“捕风追光”？解锁雅砻江流域风光发电密码",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "id": "d1e0f1013d5c7a5f4451fc0bc12e9137bba7ac7b",
+        "title": "深圳高铁动卧扩容至36列 周中也能“睡一觉到目的地”",
+        "url": "https://news.cctv.com/2026/12/28/ARTIVLi28591Aj43lTxwxGWL261228.shtml",
+        "source": "央视网新闻",
+        "fetchedAt": "2026-12-28T09:42:01.769Z",
+        "pubDate": "2026-12-28T17:01:34+08:00",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "869a555a01df8845a2c7c628cac671eacf710e1e",
+        "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTIVLi28591Aj43lTxwxGWL261228.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "央视网新闻"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTIVLi28591Aj43lTxwxGWL261228.shtml",
+            "source": "央视网新闻",
+            "title": "深圳高铁动卧扩容至36列 周中也能“睡一觉到目的地”",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "id": "1b9b7c07656f633e0e9376c6c0f4254424eb80f4",
+        "title": "险资加速布局养老社区 “保险＋养老”服务持续扩容",
+        "url": "https://news.cctv.com/2026/12/28/ARTIHLlK9V6RkmjhchmwOpSH261228.shtml",
+        "source": "央视网新闻",
+        "fetchedAt": "2026-12-28T09:42:01.769Z",
+        "pubDate": "2026-12-28T16:43:18+08:00",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "82e911596f8e5b0501051dd9f1f272bc0c090392",
+        "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTIHLlK9V6RkmjhchmwOpSH261228.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "央视网新闻"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTIHLlK9V6RkmjhchmwOpSH261228.shtml",
+            "source": "央视网新闻",
+            "title": "险资加速布局养老社区 “保险＋养老”服务持续扩容",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "id": "cc6caf5ed7dd7e4c6bb27b56f7dba170a61edc12",
+        "title": "国务院关税税则委员会关于发布《中华人民共和国进出口税则（2027）》的公告",
+        "url": "https://news.cctv.com/2026/12/28/ARTIWZNhEYjV9DYWigKxUVNv261228.shtml",
+        "source": "央视网新闻",
+        "fetchedAt": "2026-12-28T09:42:01.769Z",
+        "pubDate": "2026-12-28T16:42:10+08:00",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "matchedTopics": [
+          "global-affairs",
+          "china-policy",
+          "international-economy"
+        ],
+        "matchedTopicNames": [
+          "国际局势",
+          "国家政策与民生",
+          "国际经济"
+        ],
+        "matchedPushTopics": [
+          "国际局势",
+          "国家政策与民生"
+        ],
+        "matchedKeywords": [
+          "关税",
+          "国务院"
+        ],
+        "isPriority": true,
+        "eventId": "a494e2af69fafb6b0d58d22c8a2d384c4fd00d45",
+        "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTIWZNhEYjV9DYWigKxUVNv261228.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "央视网新闻"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTIWZNhEYjV9DYWigKxUVNv261228.shtml",
+            "source": "央视网新闻",
+            "title": "国务院关税税则委员会关于发布《中华人民共和国进出口税则（2027）》的公告",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "id": "7cc54be1a173fd55473f05eea298d9d77cad49db",
+        "title": "检察机关依法分别对徐景颜、彭显华、吴道明、杜海民提起公诉",
+        "url": "https://news.cctv.com/2026/12/28/ARTILOG5sKdkUz0S1Ea4qJZt261228.shtml",
+        "source": "央视网新闻",
+        "fetchedAt": "2026-12-28T09:42:01.769Z",
+        "pubDate": "2026-12-28T16:14:30+08:00",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "558c81aaed558d84629f8963bd8c5b3d4dfbe439",
+        "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTILOG5sKdkUz0S1Ea4qJZt261228.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "央视网新闻"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTILOG5sKdkUz0S1Ea4qJZt261228.shtml",
+            "source": "央视网新闻",
+            "title": "检察机关依法分别对徐景颜、彭显华、吴道明、杜海民提起公诉",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "id": "8f07bab935fa40406d2c22ec14ec6644c1c5998c",
+        "title": "市场监管总局部署开展元旦、春节期间食品安全“你点我检”活动",
+        "url": "https://news.cctv.com/2026/12/28/ARTI8cTg7wQQ7PFL1YwOMiQx261228.shtml",
+        "source": "央视网新闻",
+        "fetchedAt": "2026-12-28T09:42:01.769Z",
+        "pubDate": "2026-12-28T16:11:49+08:00",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "matchedTopics": [
+          "china-policy"
+        ],
+        "matchedTopicNames": [
+          "国家政策与民生"
+        ],
+        "matchedPushTopics": [
+          "国家政策与民生"
+        ],
+        "matchedKeywords": [
+          "食品安全"
+        ],
+        "isPriority": true,
+        "eventId": "db991b8c8afc37b988b231ffab6b0c00efe1a308",
+        "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTI8cTg7wQQ7PFL1YwOMiQx261228.shtml",
+        "clusterSize": 2,
+        "sourceCount": 2,
+        "relatedSources": [
+          "央视网新闻",
+          "中国新闻网财经"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTI8cTg7wQQ7PFL1YwOMiQx261228.shtml",
+            "source": "央视网新闻",
+            "title": "市场监管总局部署开展元旦、春节期间食品安全“你点我检”活动",
+            "titleZh": ""
+          },
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756030.shtml",
+            "source": "中国新闻网财经",
+            "title": "市场监管总局部署开展元旦、春节期间食品安全“你点我检”活动",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合",
+          "财经"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "id": "f9601e02a5ea3f9dc068678ce76336ebee431e48",
+        "title": "湖南省应急管理厅原党委书记、厅长李大剑被“双开”",
+        "url": "https://news.cctv.com/2026/12/28/ARTIm02c9h4XFlL24AR01q1u261228.shtml",
+        "source": "央视网新闻",
+        "fetchedAt": "2026-12-28T09:42:01.769Z",
+        "pubDate": "2026-12-28T16:07:16+08:00",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "892cb9cfb0c84ce4115af2bd89faca54355cf7b4",
+        "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTIm02c9h4XFlL24AR01q1u261228.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "央视网新闻"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTIm02c9h4XFlL24AR01q1u261228.shtml",
+            "source": "央视网新闻",
+            "title": "湖南省应急管理厅原党委书记、厅长李大剑被“双开”",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "id": "7331aea11e16b7c60d5dab676f7eee0e796d388a",
+        "title": "杭州一白色轿车冲撞斑马线行人 警方通报：两人伤势较重",
+        "url": "https://news.cctv.com/2026/12/28/ARTIzhKBgyoYQIs0zE76miZt261228.shtml",
+        "source": "央视网新闻",
+        "fetchedAt": "2026-12-28T09:42:01.769Z",
+        "pubDate": "2026-12-28T16:07:07+08:00",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "1a17e4c63d4ac5f7d5546afc87054006ba3c4cd2",
+        "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTIzhKBgyoYQIs0zE76miZt261228.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "央视网新闻"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTIzhKBgyoYQIs0zE76miZt261228.shtml",
+            "source": "央视网新闻",
+            "title": "杭州一白色轿车冲撞斑马线行人 警方通报：两人伤势较重",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "id": "4a6ebdbca9756eea05b7903917bc927f955cd8d0",
+        "title": "美称打击古巴“规模有限” 无进一步行动计划",
+        "url": "https://news.cctv.com/2026/12/28/ARTI47DtH2i02JTJvznXu9mU261228.shtml",
+        "source": "央视网新闻",
+        "fetchedAt": "2026-12-28T09:42:01.769Z",
+        "pubDate": "2026-12-28T15:47:43+08:00",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "3b6dd164af9eec1e220f1254538fcaff77a07b0e",
+        "canonicalUrl": "https://news.cctv.com/2026/12/28/ARTI47DtH2i02JTJvznXu9mU261228.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "央视网新闻"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.cctv.com/2026/12/28/ARTI47DtH2i02JTJvznXu9mU261228.shtml",
+            "source": "央视网新闻",
+            "title": "美称打击古巴“规模有限” 无进一步行动计划",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "四川雅砻江流域两座大型风光电站同步投产",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756093.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:33:37 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "f3309feb2951994e1db669bf41320c56eb31c812",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "5818980e2f1aea725369ebe41e3f151241a32e18",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756093.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756093.shtml",
+            "source": "中国新闻网",
+            "title": "四川雅砻江流域两座大型风光电站同步投产",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "勾勒海洋图景与历史记忆 “潮声——徐义绘画作品展”启幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756071.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:32:45 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "1e6a9c38a2c04df7f65b9d292a29317fe9b7faf8",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "ff5ea454d69d2dadf3d8b33c89cfeb23d9b50ede",
+        "canonicalUrl": "https://chinanews.com.cn/cul/2026/12-28/10756071.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756071.shtml",
+            "source": "中国新闻网",
+            "title": "勾勒海洋图景与历史记忆 “潮声——徐义绘画作品展”启幕",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "以大师之声，答青年之问 李政道图书馆宣传片《追问》发布",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756092.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:32:35 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "1bc4f32d7ce7830d7effac0a00d75f05093193aa",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "72fdba924125acf28460740e153ddae743e98372",
+        "canonicalUrl": "https://chinanews.com.cn/sh/2026/12-28/10756092.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756092.shtml",
+            "source": "中国新闻网",
+            "title": "以大师之声，答青年之问 李政道图书馆宣传片《追问》发布",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "宁夏打通儿童福利机构收留抚养儿童成年安置 “最后一公里”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756091.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:31:51 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "c95593c47b1c9c01876f47104679894ec61fb14e",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "6c33efd1029007a4108cbd166136d66617e2c8ff",
+        "canonicalUrl": "https://chinanews.com.cn/sh/2026/12-28/10756091.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756091.shtml",
+            "source": "中国新闻网",
+            "title": "宁夏打通儿童福利机构收留抚养儿童成年安置 “最后一公里”",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "程维明：三尺讲台到参政一线，他的答卷写满初心与实干",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10756089.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:31:49 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "967b71a28de68a8a14b1309661a2a6c41a2af478",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "0dac8775e5350a657dc7ea1cc1337fb77f336756",
+        "canonicalUrl": "https://chinanews.com.cn/txy/2026/12-28/10756089.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/txy/2026/12-28/10756089.shtml",
+            "source": "中国新闻网",
+            "title": "程维明：三尺讲台到参政一线，他的答卷写满初心与实干",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "杭州延安路发生交通事故多人受伤 肇事车辆司机已被控制",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756070.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:30:53 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "6ab460390fca6ed8b903124bf116bc44500ededc",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "591dd40d67299c45581b17a783bd8ec8f974a8a3",
+        "canonicalUrl": "https://chinanews.com.cn/sh/2026/12-28/10756070.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756070.shtml",
+            "source": "中国新闻网",
+            "title": "杭州延安路发生交通事故多人受伤 肇事车辆司机已被控制",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "特朗普：鲁比奥正与古巴官员对话 行动不涉地面部队",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756106.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:30:25 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "f6e23e3cb4f94590724944783934edb9fd576d68",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "特朗普"
+        ],
+        "isPriority": true,
+        "eventId": "6ba2fcf311ba11cb1e60e2ecbedaea7e84ceb9cd",
+        "canonicalUrl": "https://chinanews.com.cn/gj/2026/12-28/10756106.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756106.shtml",
+            "source": "中国新闻网",
+            "title": "特朗普：鲁比奥正与古巴官员对话 行动不涉地面部队",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "一颗“天堂果” 两岸融合路",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10756068.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:30:25 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "972a815d9c6a1836f1522b3833131397577c1cb9",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "30d146868db0ef30902f323c9a9382482d5c5f59",
+        "canonicalUrl": "https://chinanews.com.cn/txy/2026/12-28/10756068.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/txy/2026/12-28/10756068.shtml",
+            "source": "中国新闻网",
+            "title": "一颗“天堂果” 两岸融合路",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "报告：2027年我国太空计算产业将持续扩容",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756088.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:26:35 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "37d2abbe6ac4d4a7254a0b6424c737b652602046",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "59659f5c478cb9bca69a4183f61d4d51a14faef9",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756088.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756088.shtml",
+            "source": "中国新闻网",
+            "title": "报告：2027年我国太空计算产业将持续扩容",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "桂西北山区小县试解“关键金属”的“关键命题”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756087.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:26:29 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "cc9e5e0798303489a1a57c552c424c2ef3405b2e",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "2594078527051bc6c11f139b4387e2f556cf7012",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756087.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756087.shtml",
+            "source": "中国新闻网",
+            "title": "桂西北山区小县试解“关键金属”的“关键命题”",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "阿联酋驻华使馆举办“文化发现之旅” 望为阿中合作开辟更广阔空间",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756064.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:25:57 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "7a81eafddf74810f43930f13a1f524a13999d6a3",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "84efd97327bb706960ab9406c8fd35d473fac0a9",
+        "canonicalUrl": "https://chinanews.com.cn/sh/2026/12-28/10756064.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756064.shtml",
+            "source": "中国新闻网",
+            "title": "阿联酋驻华使馆举办“文化发现之旅” 望为阿中合作开辟更广阔空间",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "中央音乐学院新年音乐会在国家大剧院举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756082.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:24:58 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "f9987e192c466cca71bb042f018f68ad395dba29",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "c6f46dde5c75585cc05e7b7908f7b516b4db61a9",
+        "canonicalUrl": "https://chinanews.com.cn/gn/2026/12-28/10756082.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756082.shtml",
+            "source": "中国新闻网",
+            "title": "中央音乐学院新年音乐会在国家大剧院举行",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "武汉天河机场口岸今年出入境人员突破150万人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756062.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:23:28 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "3e35a0f6e708cf71445784855b172a2ffe0de843",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "a93d18dc545f56c28f3f4c753eb5cf3a04ada00f",
+        "canonicalUrl": "https://chinanews.com.cn/sh/2026/12-28/10756062.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756062.shtml",
+            "source": "中国新闻网",
+            "title": "武汉天河机场口岸今年出入境人员突破150万人次",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "中美经贸“停战”再延期的战略逻辑",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756056.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:22:56 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "b58536206a74c6b2873d9fbde7b75eb6b1bde347",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "de1c5f138c6f3e8be7d7ca57296b4fa54c35da46",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756056.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756056.shtml",
+            "source": "中国新闻网",
+            "title": "中美经贸“停战”再延期的战略逻辑",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "揭开利用“科技概念”实施“精神控制”有害培训犯罪真面目",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-28/10756103.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:17:58 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "131043cc248d36f346eebad528bdc90e282797c9",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "d7d95cdadb14f4b8821e67df63a90503b40fb84b",
+        "canonicalUrl": "https://chinanews.com.cn/fz/2026/12-28/10756103.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/fz/2026/12-28/10756103.shtml",
+            "source": "中国新闻网",
+            "title": "揭开利用“科技概念”实施“精神控制”有害培训犯罪真面目",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "今年，浙江“爷爷奶奶”为什么频频出圈？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756049.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:17:34 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "ed1dd434b87f487d408d24a261857d5a61b917ff",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "ba3f8532a326eead48897a57bb21523207a6a0a5",
+        "canonicalUrl": "https://chinanews.com.cn/sh/2026/12-28/10756049.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756049.shtml",
+            "source": "中国新闻网",
+            "title": "今年，浙江“爷爷奶奶”为什么频频出圈？",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "外媒观察 | 年终特稿：2026年，全球视野下的中国观察",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756094.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:17:30 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "078648dbf835375a6f6449980c23d616e365f093",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "252d2fb268914903b537188feb71e53912ad1d06",
+        "canonicalUrl": "https://chinanews.com.cn/gn/2026/12-28/10756094.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756094.shtml",
+            "source": "中国新闻网",
+            "title": "外媒观察 | 年终特稿：2026年，全球视野下的中国观察",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "特朗普称已准备好与古巴谈判",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756102.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:17:10 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "5f582eed96065ab1898e098aed390d3e1cab1c71",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "特朗普"
+        ],
+        "isPriority": true,
+        "eventId": "2b2381acf6968aaf049bef1e1ad7b8bbcd03b215",
+        "canonicalUrl": "https://chinanews.com.cn/gj/2026/12-28/10756102.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756102.shtml",
+            "source": "中国新闻网",
+            "title": "特朗普称已准备好与古巴谈判",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "特朗普发布疑似哈瓦那港的照片",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215096.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:16:24 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "22677adb00b17152adc20e2818fd795b471d3e86",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "特朗普"
+        ],
+        "isPriority": true,
+        "eventId": "66622dd38957e4fe29f371028c1119f8e716df71",
+        "canonicalUrl": "https://chinanews.com.cnhttps/www.chinanews.com.cn/tp/hd2011/2026/12-28/1215096.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215096.shtml",
+            "source": "中国新闻网",
+            "title": "特朗普发布疑似哈瓦那港的照片",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "把创新答卷写在科研攻关一线（大国小家这一年）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756096.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:15:30 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "57ac917d7f82ae38ba11e1d368a1b69e6463f4f4",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "48a2f858895393c61469a80515e01e5d03a52e55",
+        "canonicalUrl": "https://chinanews.com.cn/gn/2026/12-28/10756096.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756096.shtml",
+            "source": "中国新闻网",
+            "title": "把创新答卷写在科研攻关一线（大国小家这一年）",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "古巴谴责美国发动侵略",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756099.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:14:54 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "7663b1c5f60425ecbd25d1b80cd9a165d979a657",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "美国"
+        ],
+        "isPriority": true,
+        "eventId": "8100d6f885a3a4af0ed318bcaeb5844714707b20",
+        "canonicalUrl": "https://chinanews.com.cn/gj/2026/12-28/10756099.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756099.shtml",
+            "source": "中国新闻网",
+            "title": "古巴谴责美国发动侵略",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "【2026打卡中国】外卖从天而降！巴基斯坦网红博主点赞深圳“黑科技”便民服务",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756080.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:13:56 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "8fdf5da5841f4a57f403b5162f47b6de7dccb155",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "6bfeff9f15dd8c832acb41190c8567655bfe0618",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756080.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756080.shtml",
+            "source": "中国新闻网",
+            "title": "【2026打卡中国】外卖从天而降！巴基斯坦网红博主点赞深圳“黑科技”便民服务",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "夜间门诊，让群众就医更方便",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756097.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:13:16 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "856f3ca1fcf9b8ec8b1ad571f18a7368d65de529",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "9bb0d8e26f63a70370902081976c9da36669a952",
+        "canonicalUrl": "https://chinanews.com.cn/sh/2026/12-28/10756097.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756097.shtml",
+            "source": "中国新闻网",
+            "title": "夜间门诊，让群众就医更方便",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "百草味四大品类年货礼盒亮相，国际认证筑牢品质底座",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756017.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:12:40 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "ce78ece37d11be64cf6aec888efed0835c402a01",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "b9d4c8be0c6f22f9b53d7368a6d27aefd8847ecb",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756017.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756017.shtml",
+            "source": "中国新闻网",
+            "title": "百草味四大品类年货礼盒亮相，国际认证筑牢品质底座",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "接住“China Haul”入境消费流量（览胜观潮）",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756090.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:11:30 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "175a434806b0120e18d587207a1002837a2ae885",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "3f7dfd26a15d1a4e8fd81342372656e0906eda66",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756090.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756090.shtml",
+            "source": "中国新闻网",
+            "title": "接住“China Haul”入境消费流量（览胜观潮）",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "新财年预算再创新高 日本财政可持续性遭质疑",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756084.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:10:38 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "fd2ddfa289a4e5fbfcc50553ffd6f2b9d6fb7c21",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "4b7795f04f13789f12db07b40afc9d04cd164631",
+        "canonicalUrl": "https://chinanews.com.cn/gj/2026/12-28/10756084.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756084.shtml",
+            "source": "中国新闻网",
+            "title": "新财年预算再创新高 日本财政可持续性遭质疑",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "以“证券知识培训”为名荐股非法经营数额超5亿元，廖某强获刑8年",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756014.shtml",
+        "source": "中国新闻网",
+        "fetchedAt": "2026-12-28T09:42:02.409Z",
+        "pubDate": "Mon, 28 Dec 2026 17:06:37 +0800",
+        "category": "综合",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "985d8ab981e1df8a4011d7875aab98261431821f",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "a105b19807afd0547165ed40ecc63417f3deaed7",
+        "canonicalUrl": "https://chinanews.com.cn/sh/2026/12-28/10756014.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756014.shtml",
+            "source": "中国新闻网",
+            "title": "以“证券知识培训”为名荐股非法经营数额超5亿元，廖某强获刑8年",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "综合"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "“赣企通”平台正式上线 江西涉企服务实现“一入口、一站办”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755996.shtml",
+        "source": "中国新闻网财经",
+        "fetchedAt": "2026-12-28T09:42:02.399Z",
+        "pubDate": "Mon, 28 Dec 2026 17:02:49 +0800",
+        "category": "财经",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "cf5c66feacc0805016eff8d8c44fc57c1cf627d2",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "feed2b4402ef1187e96c19361d2861c9ffe9af53",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10755996.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网财经"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755996.shtml",
+            "source": "中国新闻网财经",
+            "title": "“赣企通”平台正式上线 江西涉企服务实现“一入口、一站办”",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "财经"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "财政部、税务总局明确契税有关事项",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756061.shtml",
+        "source": "中国新闻网财经",
+        "fetchedAt": "2026-12-28T09:42:02.399Z",
+        "pubDate": "Mon, 28 Dec 2026 16:59:31 +0800",
+        "category": "财经",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "deaf5b0a98413f3786e1747f6e3a74e553252727",
+        "matchedTopics": [
+          "china-policy"
+        ],
+        "matchedTopicNames": [
+          "国家政策与民生"
+        ],
+        "matchedPushTopics": [
+          "国家政策与民生"
+        ],
+        "matchedKeywords": [
+          "财政部"
+        ],
+        "isPriority": true,
+        "eventId": "53247c05768fe556b08e6d300b969241495d8e3f",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756061.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网财经"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756061.shtml",
+            "source": "中国新闻网财经",
+            "title": "财政部、税务总局明确契税有关事项",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "财经"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "明年起我国将调整部分商品关税税率税目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756053.shtml",
+        "source": "中国新闻网财经",
+        "fetchedAt": "2026-12-28T09:42:02.399Z",
+        "pubDate": "Mon, 28 Dec 2026 16:59:21 +0800",
+        "category": "财经",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "f94027cbb9492b09454ac9d52fd4b7b5ebd93bf2",
+        "matchedTopics": [
+          "global-affairs",
+          "international-economy"
+        ],
+        "matchedTopicNames": [
+          "国际局势",
+          "国际经济"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "关税"
+        ],
+        "isPriority": true,
+        "eventId": "a0ba310c04dcb9097beebe146c4837a6450eaf9a",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756053.shtml",
+        "clusterSize": 2,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网财经"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756053.shtml",
+            "source": "中国新闻网财经",
+            "title": "明年起我国将调整部分商品关税税率税目",
+            "titleZh": ""
+          },
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756048.shtml",
+            "source": "中国新闻网财经",
+            "title": "明年起我国将调整部分商品关税税率税目",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "财经"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "每一个平凡的日子，都值得书写",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756029.shtml",
+        "source": "中国新闻网财经",
+        "fetchedAt": "2026-12-28T09:42:02.399Z",
+        "pubDate": "Mon, 28 Dec 2026 16:57:33 +0800",
+        "category": "财经",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "bc5f6c95885f6d7074a187f146fe4544a7fb4acf",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "6bb1ab1985fa1e8ac62bb7edb7db62d9674886ac",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756029.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网财经"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756029.shtml",
+            "source": "中国新闻网财经",
+            "title": "每一个平凡的日子，都值得书写",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "财经"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "进一步明确土地出让环节契税有关规定 两部门发布公告",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756034.shtml",
+        "source": "中国新闻网财经",
+        "fetchedAt": "2026-12-28T09:42:02.399Z",
+        "pubDate": "Mon, 28 Dec 2026 16:27:17 +0800",
+        "category": "财经",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "9bb1a87b00dbedff25816786c34994a7e190ec07",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "45d39972d83f3db3e93fb00100c343d49ef002fa",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756034.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网财经"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756034.shtml",
+            "source": "中国新闻网财经",
+            "title": "进一步明确土地出让环节契税有关规定 两部门发布公告",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "财经"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "“羊了个羊”开发公司成被执行人",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756009.shtml",
+        "source": "中国新闻网财经",
+        "fetchedAt": "2026-12-28T09:42:02.399Z",
+        "pubDate": "Mon, 28 Dec 2026 16:14:16 +0800",
+        "category": "财经",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "ac3ef05e004330de736301a5a09c6bea2d03c781",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "0b13679968abf512b95388a6ebc6ed7441daca27",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756009.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网财经"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756009.shtml",
+            "source": "中国新闻网财经",
+            "title": "“羊了个羊”开发公司成被执行人",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "财经"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "（年终特稿）从“卖全球”到“立全球” 中国消费品牌出海迎关键进阶",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756008.shtml",
+        "source": "中国新闻网财经",
+        "fetchedAt": "2026-12-28T09:42:02.399Z",
+        "pubDate": "Mon, 28 Dec 2026 16:10:46 +0800",
+        "category": "财经",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "df608de84dfbbd40405cf78d7d96293e500e8153",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "177adb544e0c09580feed7db4c1bc48561573b0e",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756008.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网财经"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756008.shtml",
+            "source": "中国新闻网财经",
+            "title": "（年终特稿）从“卖全球”到“立全球” 中国消费品牌出海迎关键进阶",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "财经"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "120名企业家成同学，聚合力共谋发展新篇",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756002.shtml",
+        "source": "中国新闻网财经",
+        "fetchedAt": "2026-12-28T09:42:02.399Z",
+        "pubDate": "Mon, 28 Dec 2026 16:02:35 +0800",
+        "category": "财经",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "0eb7ee9c36887eefad14bb03bcd080c366c2fc4a",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "1d2fe2bdac550767b883985c305c3843f38901e3",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10756002.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网财经"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756002.shtml",
+            "source": "中国新闻网财经",
+            "title": "120名企业家成同学，聚合力共谋发展新篇",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "财经"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "岷江张坎航电枢纽启动 千吨级船舶2030年有望直航长江",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755986.shtml",
+        "source": "中国新闻网财经",
+        "fetchedAt": "2026-12-28T09:42:02.399Z",
+        "pubDate": "Mon, 28 Dec 2026 15:53:13 +0800",
+        "category": "财经",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "cdb7aa72c30a24ab06ef34b71ed67f0238ad6c2c",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "24ca4da9c891f46b0cd4d9942eecadfb84d1dd02",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10755986.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网财经"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755986.shtml",
+            "source": "中国新闻网财经",
+            "title": "岷江张坎航电枢纽启动 千吨级船舶2030年有望直航长江",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "财经"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "浙江经济新刻度一线扫描：以开放之姿拓全球新局",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755983.shtml",
+        "source": "中国新闻网财经",
+        "fetchedAt": "2026-12-28T09:42:02.399Z",
+        "pubDate": "Mon, 28 Dec 2026 15:52:21 +0800",
+        "category": "财经",
+        "region": "中国",
+        "language": "zh-CN",
+        "id": "9b3b2762c3fea6916fff81d4a7244d4b7916e8f4",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "01789493de1aa53a2027c2870e19ac737afb45f1",
+        "canonicalUrl": "https://chinanews.com.cn/cj/2026/12-28/10755983.shtml",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "中国新闻网财经"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755983.shtml",
+            "source": "中国新闻网财经",
+            "title": "浙江经济新刻度一线扫描：以开放之姿拓全球新局",
+            "titleZh": ""
+          }
+        ],
+        "categories": [
+          "财经"
+        ],
+        "regions": [
+          "中国"
+        ],
+        "languages": [
+          "zh-CN"
+        ]
+      },
+      {
+        "title": "What to know about rising tensions between the US and Cuba - AP News",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c?oc=5",
+        "source": "AP News via Google News",
+        "fetchedAt": "2026-12-28T09:42:02.774Z",
+        "pubDate": "Sun, 27 Dec 2026 22:59:00 GMT",
+        "language": "en",
+        "id": "5604def4b0deec080d81a69087faf818ce751a95",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "美国"
+        ],
+        "isPriority": true,
+        "eventId": "d68c4845fdc1d3dcd8956430bc0b2ac3fe9f4cd0",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "AP News via Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c?oc=5",
+            "source": "AP News via Google News",
+            "title": "What to know about rising tensions between the US and Cuba - AP News",
+            "titleZh": "关于美国与古巴之间紧张局势升级，您需要了解什么 - 美联社新闻"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "关于美国与古巴之间紧张局势升级，您需要了解什么 - 美联社新闻"
+      },
+      {
+        "title": "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing - AP News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
+        "source": "AP News via Google News",
+        "fetchedAt": "2026-12-28T09:42:02.774Z",
+        "pubDate": "Sun, 27 Dec 2026 16:29:10 GMT",
+        "language": "en",
+        "id": "d81dec24a54aea29ca318f7630028752b471a237",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "3a0ef3b758d86c4ec00e90b59e28a2790aac6e9c",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "AP News via Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
+            "source": "AP News via Google News",
+            "title": "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing - AP News",
+            "titleZh": "被赶下台的孟加拉国总理谢赫·哈西娜表示，她在过境时被拒绝 - 美联社新闻"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "被赶下台的孟加拉国总理谢赫·哈西娜表示，她在过境时被拒绝 - 美联社新闻"
+      },
+      {
+        "title": "Trump says US has launched strikes on Cuba’s drone and missile program - AP News",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+        "source": "AP News via Google News",
+        "fetchedAt": "2026-12-28T09:42:02.774Z",
+        "pubDate": "Mon, 28 Dec 2026 07:55:00 GMT",
+        "language": "en",
+        "id": "4bb4ffebbe26ebc58106f6087403d3b287a0de39",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "特朗普",
+          "美国",
+          "Trump"
+        ],
+        "isPriority": true,
+        "eventId": "7c4dbd135680f5b7783c64b65f94b8099d217113",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "AP News via Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+            "source": "AP News via Google News",
+            "title": "Trump says US has launched strikes on Cuba’s drone and missile program - AP News",
+            "titleZh": "特朗普称美国已对古巴无人机和导弹计划发动袭击 - 美联社新闻"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "特朗普称美国已对古巴无人机和导弹计划发动袭击 - 美联社新闻"
+      },
+      {
+        "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble - AP News",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRnBxMlF2OVg5bm44ZWIwYjlLSzVkM0RqUE1taFJNbVRpMFRrbzZ3NVgxNnpubnZhOURZT1JLZS01SEVtbzhsR1ppRUs2dldhakt4MXlwdjRpYlNLbFo2ZFVfVW0xTHRlZXhleGJ3ZlFuNXY3TnM3eUhZM0VCM210YW9TaEh3Vll6M0E?oc=5",
+        "source": "AP News via Google News",
+        "fetchedAt": "2026-12-28T09:42:02.774Z",
+        "pubDate": "Mon, 28 Dec 2026 05:26:00 GMT",
+        "language": "en",
+        "id": "fc07d695170b8f0b9400ee06864c3bf47dbee0c0",
+        "matchedTopics": [
+          "global-affairs",
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "国际局势",
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "国际局势",
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "美国",
+          "AI",
+          "人工智能"
+        ],
+        "isPriority": true,
+        "eventId": "f8325bf8a5630c61b41bf45189da60b2e24c2d94",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRnBxMlF2OVg5bm44ZWIwYjlLSzVkM0RqUE1taFJNbVRpMFRrbzZ3NVgxNnpubnZhOURZT1JLZS01SEVtbzhsR1ppRUs2dldhakt4MXlwdjRpYlNLbFo2ZFVfVW0xTHRlZXhleGJ3ZlFuNXY3TnM3eUhZM0VCM210YW9TaEh3Vll6M0E",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "AP News via Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRnBxMlF2OVg5bm44ZWIwYjlLSzVkM0RqUE1taFJNbVRpMFRrbzZ3NVgxNnpubnZhOURZT1JLZS01SEVtbzhsR1ppRUs2dldhakt4MXlwdjRpYlNLbFo2ZFVfVW0xTHRlZXhleGJ3ZlFuNXY3TnM3eUhZM0VCM210YW9TaEh3Vll6M0E?oc=5",
+            "source": "AP News via Google News",
+            "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble - AP News",
+            "titleZh": "美国的限制措施和股市暴跌挤压了亚洲人工智能泡沫，投资者准备迎接狂野的 2027 年 - 美联社"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "美国的限制措施和股市暴跌挤压了亚洲人工智能泡沫，投资者准备迎接狂野的 2027 年 - 美联社"
+      },
+      {
+        "title": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTNpbWpWZVdOQkUxTEtrRjNvR3d5VkN5bHBXempLUGozYkZMYUJhM1FScHJFeDEyNGxHaWxhZTVLVHI0Z1FtWWRyWWlsb1dpSGl0TURsZ20xSXhNS0V3V2NJbXdZeWQ1TEpycTNvM1J6Vnp0Q3pOZ1AzVTlhNFlfWTl6TjE4d1hDa0JpeFJ0RWVsbnhOU05Bd2syUnh6T2V2RlpCNk01djlRckNodm82WjdNX2l5WnIxZTNOeWVwbkFrRG82TFJB?oc=5",
+        "source": "Reuters World via Google News",
+        "fetchedAt": "2026-12-28T09:42:02.742Z",
+        "pubDate": "Mon, 28 Dec 2026 09:12:31 GMT",
+        "language": "en",
+        "id": "5abb7399bcf73acc625b3c7279fa8f3438a3fe39",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "270e6f16e29cc9fd6d3ff27039cd9e82be1be149",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTNpbWpWZVdOQkUxTEtrRjNvR3d5VkN5bHBXempLUGozYkZMYUJhM1FScHJFeDEyNGxHaWxhZTVLVHI0Z1FtWWRyWWlsb1dpSGl0TURsZ20xSXhNS0V3V2NJbXdZeWQ1TEpycTNvM1J6Vnp0Q3pOZ1AzVTlhNFlfWTl6TjE4d1hDa0JpeFJ0RWVsbnhOU05Bd2syUnh6T2V2RlpCNk01djlRckNodm82WjdNX2l5WnIxZTNOeWVwbkFrRG82TFJB",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Reuters World via Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTNpbWpWZVdOQkUxTEtrRjNvR3d5VkN5bHBXempLUGozYkZMYUJhM1FScHJFeDEyNGxHaWxhZTVLVHI0Z1FtWWRyWWlsb1dpSGl0TURsZ20xSXhNS0V3V2NJbXdZeWQ1TEpycTNvM1J6Vnp0Q3pOZ1AzVTlhNFlfWTl6TjE4d1hDa0JpeFJ0RWVsbnhOU05Bd2syUnh6T2V2RlpCNk01djlRckNodm82WjdNX2l5WnIxZTNOeWVwbkFrRG82TFJB?oc=5",
+            "source": "Reuters World via Google News",
+            "title": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says - Reuters",
+            "titleZh": "独家报道：谢赫·哈西娜的儿子表示，在政府发生变化之前，他不太可能再次返回孟加拉国 - 路透中文网"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "独家报道：谢赫·哈西娜的儿子表示，在政府发生变化之前，他不太可能再次返回孟加拉国 - 路透中文网"
+      },
+      {
+        "title": "Block of flats collapses in Germany, 11 missing - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5",
+        "source": "Reuters World via Google News",
+        "fetchedAt": "2026-12-28T09:42:02.742Z",
+        "pubDate": "Mon, 28 Dec 2026 07:29:37 GMT",
+        "language": "en",
+        "id": "280078bdfed1269a53b945d2a3438a921aab6974",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "12c93d3d2393ebe8d3d82476cd996cc8da306615",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Reuters World via Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5",
+            "source": "Reuters World via Google News",
+            "title": "Block of flats collapses in Germany, 11 missing - Reuters",
+            "titleZh": "德国公寓楼倒塌 11人失踪 - 路透中文网"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "德国公寓楼倒塌 11人失踪 - 路透中文网"
+      },
+      {
+        "title": "Multiple people injured in traffic accident in Hangzhou, China, police say - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelUzUmlzbWFMWkY1eF91R1R5TlVFQXlQOFFyM3JpdlhnMjhUM1A3N3BzZU9zM2F4ZEl0SnlaaGdMQ2ZqUDZqVjg0VkdqMUNmOWVxWEI2aVJpc3FTeUt3X19paWZEOHVNNG1rM25rMngtVHdUZGJMalJlWnFCT05PN2NoLW1hZUhOYWN3REhMNjJ6VFpaYzBYbzF5OTdxWHFlc0NlcXpRRmxIV2c0?oc=5",
+        "source": "Reuters World via Google News",
+        "fetchedAt": "2026-12-28T09:42:02.742Z",
+        "pubDate": "Mon, 28 Dec 2026 08:11:48 GMT",
+        "language": "en",
+        "id": "74bf8c0a91e899df20bb0cbc4bb9f4e21d6add53",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "9bed470345543830328284b8c909e89fa138b344",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelUzUmlzbWFMWkY1eF91R1R5TlVFQXlQOFFyM3JpdlhnMjhUM1A3N3BzZU9zM2F4ZEl0SnlaaGdMQ2ZqUDZqVjg0VkdqMUNmOWVxWEI2aVJpc3FTeUt3X19paWZEOHVNNG1rM25rMngtVHdUZGJMalJlWnFCT05PN2NoLW1hZUhOYWN3REhMNjJ6VFpaYzBYbzF5OTdxWHFlc0NlcXpRRmxIV2c0",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Reuters World via Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelUzUmlzbWFMWkY1eF91R1R5TlVFQXlQOFFyM3JpdlhnMjhUM1A3N3BzZU9zM2F4ZEl0SnlaaGdMQ2ZqUDZqVjg0VkdqMUNmOWVxWEI2aVJpc3FTeUt3X19paWZEOHVNNG1rM25rMngtVHdUZGJMalJlWnFCT05PN2NoLW1hZUhOYWN3REhMNjJ6VFpaYzBYbzF5OTdxWHFlc0NlcXpRRmxIV2c0?oc=5",
+            "source": "Reuters World via Google News",
+            "title": "Multiple people injured in traffic accident in Hangzhou, China, police say - Reuters",
+            "titleZh": "警方称中国杭州发生交通事故多人受伤 - 路透中文网"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "警方称中国杭州发生交通事故多人受伤 - 路透中文网"
+      },
+      {
+        "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
+        "source": "Reuters World via Google News",
+        "fetchedAt": "2026-12-28T09:42:02.742Z",
+        "pubDate": "Mon, 28 Dec 2026 09:03:04 GMT",
+        "language": "en",
+        "id": "4c2395aa8e647283174e418420d58051572a1547",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "AI",
+          "人工智能"
+        ],
+        "isPriority": true,
+        "eventId": "1258801d9c7280e65014ce620380346bda8f851d",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Reuters World via Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
+            "source": "Reuters World via Google News",
+            "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say - Reuters",
+            "titleZh": "独家：消息人士称，随着人工智能黑客担忧加剧，中国银行将在 2027 年增加网络安全支出 - 路透中文网"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "独家：消息人士称，随着人工智能黑客担忧加剧，中国银行将在 2027 年增加网络安全支出 - 路透中文网"
+      },
+      {
+        "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+        "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+        "source": "Guardian World",
+        "fetchedAt": "2026-12-28T09:42:02.483Z",
+        "pubDate": "Mon, 28 Dec 2026 08:24:07 GMT",
+        "language": "en",
+        "id": "ec9e70689ddb9565d385cd05f358ec26e6d70a60",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "e9860b3e926405ee2c1de399f46356815c615da2",
+        "canonicalUrl": "https://theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Guardian World"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+            "source": "Guardian World",
+            "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+            "titleZh": "被罢免的总理谢赫·哈西娜被拒绝入境孟加拉国"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "被罢免的总理谢赫·哈西娜被拒绝入境孟加拉国"
+      },
+      {
+        "title": "Sikh temple shooting in northern California injures at least six",
+        "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+        "source": "Guardian World",
+        "fetchedAt": "2026-12-28T09:42:02.483Z",
+        "pubDate": "Mon, 28 Dec 2026 08:24:49 GMT",
+        "language": "en",
+        "id": "5ec5d9e8f5a9d6b16599a2e4d3eb3a7a9812952c",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "7589e702f7488fe428d9cb4f02bced43887869a3",
+        "canonicalUrl": "https://theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Guardian World"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+            "source": "Guardian World",
+            "title": "Sikh temple shooting in northern California injures at least six",
+            "titleZh": "加州北部锡克教寺庙发生枪击事件 至少六人受伤"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "加州北部锡克教寺庙发生枪击事件 至少六人受伤"
+      },
+      {
+        "title": "Japan executes man who stabbed 19 people in a care home",
+        "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News World",
+        "fetchedAt": "2026-12-28T09:42:02.498Z",
+        "pubDate": "Mon, 28 Dec 2026 07:15:27 GMT",
+        "category": "国际",
+        "language": "en",
+        "id": "82b704c62d5acc47a348ee067b10be75b86b7b12",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "10936fa54202e970ffd27ea9132eea440c12e731",
+        "canonicalUrl": "https://bbc.co.uk/news/articles/cv5yyewknr3go?at_campaign=rss&at_medium=RSS",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "BBC News World"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News World",
+            "title": "Japan executes man who stabbed 19 people in a care home",
+            "titleZh": "日本处决一名在疗养院刺伤19人的男子"
+          }
+        ],
+        "categories": [
+          "国际"
+        ],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "日本处决一名在疗养院刺伤19人的男子"
+      },
+      {
+        "title": "Why has the US struck Cuba and what do we know so far?",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News World",
+        "fetchedAt": "2026-12-28T09:42:02.498Z",
+        "pubDate": "Mon, 28 Dec 2026 09:26:40 GMT",
+        "category": "国际",
+        "language": "en",
+        "id": "d103c677f204c038e9c81cfd5285cab9617e2df2",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "美国"
+        ],
+        "isPriority": true,
+        "eventId": "f7526c249d7202fa95b0a46f4d69b986c6a89958",
+        "canonicalUrl": "https://bbc.co.uk/news/articles/ckz66p2x3lzeo?at_campaign=rss&at_medium=RSS",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "BBC News World"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News World",
+            "title": "Why has the US struck Cuba and what do we know so far?",
+            "titleZh": "美国为何袭击古巴？到目前为止我们知道什么？"
+          }
+        ],
+        "categories": [
+          "国际"
+        ],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "美国为何袭击古巴？到目前为止我们知道什么？"
+      },
+      {
+        "title": "Yemen's besieged city of Taiz teeters on the brink of health system collapse: 'Within 10 days, operating rooms will have to close for lack of anesthesia'",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/28/yemen-s-besieged-city-of-taiz-teeters-on-the-brink-of-health-system-collapse-within-10-days-operating-rooms-will-have-to-close-for-lack-of-anesthesia_6814514_4.html",
+        "source": "Le Monde International",
+        "fetchedAt": "2026-12-28T09:42:02.628Z",
+        "pubDate": "Mon, 28 Dec 2026 10:37:10 +0100",
+        "category": "国际",
+        "language": "en",
+        "id": "ee6dce2c6fa2173c77f1a0b567bd6e22dfdd0087",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "98aa81f930927e9832bc70e9c657a1591a9a97f9",
+        "canonicalUrl": "https://lemonde.fr/en/international/article/2026/12/28/yemen-s-besieged-city-of-taiz-teeters-on-the-brink-of-health-system-collapse-within-10-days-operating-rooms-will-have-to-close-for-lack-of-anesthesia_6814514_4.html",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Le Monde International"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.lemonde.fr/en/international/article/2026/12/28/yemen-s-besieged-city-of-taiz-teeters-on-the-brink-of-health-system-collapse-within-10-days-operating-rooms-will-have-to-close-for-lack-of-anesthesia_6814514_4.html",
+            "source": "Le Monde International",
+            "title": "Yemen's besieged city of Taiz teeters on the brink of health system collapse: 'Within 10 days, operating rooms will have to close for lack of anesthesia'",
+            "titleZh": "也门被围困的塔伊兹市濒临卫生系统崩溃的边缘：“10天内，手术室将因缺乏麻醉而不得不关闭”"
+          }
+        ],
+        "categories": [
+          "国际"
+        ],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "也门被围困的塔伊兹市濒临卫生系统崩溃的边缘：“10天内，手术室将因缺乏麻醉而不得不关闭”"
+      },
+      {
+        "title": "EU to ban Russian LNG, representing major challenges for both Europe and Russia",
+        "url": "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html",
+        "source": "Le Monde International",
+        "fetchedAt": "2026-12-28T09:42:02.628Z",
+        "pubDate": "Mon, 28 Dec 2026 10:28:48 +0100",
+        "category": "国际",
+        "language": "en",
+        "id": "556b6bc6a0506c915791ce96cd39635dec1dc905",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "俄罗斯",
+          "欧盟",
+          "Russia"
+        ],
+        "isPriority": true,
+        "eventId": "e147e8349c61f9b29b3d897558a25848486fbc02",
+        "canonicalUrl": "https://lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Le Monde International"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.lemonde.fr/en/economy/article/2026/12/28/eu-to-ban-russian-lng-representing-major-challenges-for-both-europe-and-russia_6814513_19.html",
+            "source": "Le Monde International",
+            "title": "EU to ban Russian LNG, representing major challenges for both Europe and Russia",
+            "titleZh": "欧盟禁止俄罗斯液化天然气，这对欧洲和俄罗斯都构成重大挑战"
+          }
+        ],
+        "categories": [
+          "国际"
+        ],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "欧盟禁止俄罗斯液化天然气，这对欧洲和俄罗斯都构成重大挑战"
+      },
+      {
+        "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+        "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+        "source": "Al Jazeera English",
+        "fetchedAt": "2026-12-28T09:42:02.599Z",
+        "pubDate": "Mon, 28 Dec 2026 09:06:26 +0000",
+        "category": "国际",
+        "language": "en",
+        "id": "fea4f5694150e1a8535c3a675bebc828a7ece936",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "特朗普",
+          "Trump"
+        ],
+        "isPriority": true,
+        "eventId": "def497e0977940575cb183ea3c6f15e3b9958b3f",
+        "canonicalUrl": "https://aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Al Jazeera English"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+            "source": "Al Jazeera English",
+            "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+            "titleZh": "特朗普称台湾是中国的一部分后，台湾否认“错误言论”"
+          }
+        ],
+        "categories": [
+          "国际"
+        ],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "特朗普称台湾是中国的一部分后，台湾否认“错误言论”"
+      },
+      {
+        "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+        "source": "Al Jazeera English",
+        "fetchedAt": "2026-12-28T09:42:02.599Z",
+        "pubDate": "Mon, 28 Dec 2026 08:55:21 +0000",
+        "category": "国际",
+        "language": "en",
+        "id": "971eb0c939493010d016fee7b1fe16f79b2f8f39",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "a919d50b69e050f5bba937c4138ee7588587e66a",
+        "canonicalUrl": "https://aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Al Jazeera English"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+            "source": "Al Jazeera English",
+            "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+            "titleZh": "随着边境紧张局势升级，苏丹召回驻埃塞俄比亚大使"
+          }
+        ],
+        "categories": [
+          "国际"
+        ],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "随着边境紧张局势升级，苏丹召回驻埃塞俄比亚大使"
+      },
+      {
+        "title": "Smoke rises and explosions heard above Cuba after US strikes",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+        "source": "Al Jazeera English",
+        "fetchedAt": "2026-12-28T09:42:02.599Z",
+        "pubDate": "Mon, 28 Dec 2026 08:35:44 +0000",
+        "category": "国际",
+        "language": "en",
+        "id": "ddcf611e874e644fc85b74ee8a04bd41e4a521fa",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "美国"
+        ],
+        "isPriority": true,
+        "eventId": "227b35bec9895af584e4e18f800928aa4e6f6a65",
+        "canonicalUrl": "https://aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Al Jazeera English"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+            "source": "Al Jazeera English",
+            "title": "Smoke rises and explosions heard above Cuba after US strikes",
+            "titleZh": "美国空袭后古巴上空浓烟滚滚，爆炸声不断"
+          }
+        ],
+        "categories": [
+          "国际"
+        ],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "美国空袭后古巴上空浓烟滚滚，爆炸声不断"
+      },
+      {
+        "title": "Political earthquake: Serbia elects student-backed professor as president",
+        "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+        "source": "Al Jazeera English",
+        "fetchedAt": "2026-12-28T09:42:02.599Z",
+        "pubDate": "Mon, 28 Dec 2026 07:51:47 +0000",
+        "category": "国际",
+        "language": "en",
+        "id": "2282117648811692b113d9614b819a02f07c0af8",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "886d27b68f1038b7eb17e2527fef676b01a423a1",
+        "canonicalUrl": "https://aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Al Jazeera English"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+            "source": "Al Jazeera English",
+            "title": "Political earthquake: Serbia elects student-backed professor as president",
+            "titleZh": "政治地震：塞尔维亚选举学生支持的教授担任总统"
+          }
+        ],
+        "categories": [
+          "国际"
+        ],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "政治地震：塞尔维亚选举学生支持的教授担任总统"
+      },
+      {
+        "title": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z?oc=5",
+        "source": "Google News",
+        "fetchedAt": "2026-12-28T09:42:02.681Z",
+        "pubDate": "Mon, 28 Dec 2026 08:54:45 GMT",
+        "language": "en",
+        "id": "71960be7a45c867353d5299f0c183a5b2db0be50",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "47bab8387a74e186ee2110bf28aa8cb15067bdaf",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z?oc=5",
+            "source": "Google News",
+            "title": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates - CNBC",
+            "titleZh": "由于交易员权衡古巴罢工，股票期货在 2026 年最后一个交易周开始下跌：实时更新 - CNBC"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "由于交易员权衡古巴罢工，股票期货在 2026 年最后一个交易周开始下跌：实时更新 - CNBC"
+      },
+      {
+        "title": "Powerful nor'easter poised to strike 14-state region to start year's final week - PBS",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3hwS2U5V29MUkdwZi1qdWx6cmtGamRsQWlkUTAwclZpc0lJMjJobDZDS2xGM3F4YzVYYy1HR1hMNWt3OFd6ZEtKeEQ4b2pKaWRmZkZTdHBsQkRQclFqbE40VUtfaEstSTF4WnpWZkIxdS14RmpHb3IwZjRITjlHRmZDT2J0QzBBRVE2RWpnakltTDB2RkI1M1kwQ2tyeXZPQUFveF9oWWlZRmxnRHdTRU9JUQ?oc=5",
+        "source": "Google News",
+        "fetchedAt": "2026-12-28T09:42:02.681Z",
+        "pubDate": "Sun, 27 Dec 2026 18:20:57 GMT",
+        "language": "en",
+        "id": "ba6b090fb13046dc8a172ed91f7b048d233d88e5",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "f4c88a34af2ec7a55bc4c0f9a041cdcc57d0ae46",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3hwS2U5V29MUkdwZi1qdWx6cmtGamRsQWlkUTAwclZpc0lJMjJobDZDS2xGM3F4YzVYYy1HR1hMNWt3OFd6ZEtKeEQ4b2pKaWRmZkZTdHBsQkRQclFqbE40VUtfaEstSTF4WnpWZkIxdS14RmpHb3IwZjRITjlHRmZDT2J0QzBBRVE2RWpnakltTDB2RkI1M1kwQ2tyeXZPQUFveF9oWWlZRmxnRHdTRU9JUQ",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3hwS2U5V29MUkdwZi1qdWx6cmtGamRsQWlkUTAwclZpc0lJMjJobDZDS2xGM3F4YzVYYy1HR1hMNWt3OFd6ZEtKeEQ4b2pKaWRmZkZTdHBsQkRQclFqbE40VUtfaEstSTF4WnpWZkIxdS14RmpHb3IwZjRITjlHRmZDT2J0QzBBRVE2RWpnakltTDB2RkI1M1kwQ2tyeXZPQUFveF9oWWlZRmxnRHdTRU9JUQ?oc=5",
+            "source": "Google News",
+            "title": "Powerful nor'easter poised to strike 14-state region to start year's final week - PBS",
+            "titleZh": "强大的东北风暴将在今年最后一周开始袭击 14 个州地区 - PBS"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "强大的东北风暴将在今年最后一周开始袭击 14 个州地区 - PBS"
+      },
+      {
+        "title": "New warning issued over US-Cuba tensions amid military moves - Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObjVkNnAzWDVGeGJqbVlyNEVJSW5uQTlVS2toZkNVbVd5b2ZDRE9zWElfM1VrU29SN0hPOUVBOUxEVm1BRWVDLXZCc3k5YnhSTnJ4RTBtZjRORmNCUzhqYTdmUUhESC1mNlA3ZUxhMHlFTjlvNDhLakFncndiVlF4MkRSZzVIUXFlYVFB?oc=5",
+        "source": "Google News",
+        "fetchedAt": "2026-12-28T09:42:02.681Z",
+        "pubDate": "Sun, 27 Dec 2026 17:28:00 GMT",
+        "language": "en",
+        "id": "d35213f8e4fcd1d343aebc18fee8ee8015fc6987",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "美国"
+        ],
+        "isPriority": true,
+        "eventId": "cf17a775d71d5a1e51c100ed3f71c35741cb0246",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObjVkNnAzWDVGeGJqbVlyNEVJSW5uQTlVS2toZkNVbVd5b2ZDRE9zWElfM1VrU29SN0hPOUVBOUxEVm1BRWVDLXZCc3k5YnhSTnJ4RTBtZjRORmNCUzhqYTdmUUhESC1mNlA3ZUxhMHlFTjlvNDhLakFncndiVlF4MkRSZzVIUXFlYVFB",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObjVkNnAzWDVGeGJqbVlyNEVJSW5uQTlVS2toZkNVbVd5b2ZDRE9zWElfM1VrU29SN0hPOUVBOUxEVm1BRWVDLXZCc3k5YnhSTnJ4RTBtZjRORmNCUzhqYTdmUUhESC1mNlA3ZUxhMHlFTjlvNDhLakFncndiVlF4MkRSZzVIUXFlYVFB?oc=5",
+            "source": "Google News",
+            "title": "New warning issued over US-Cuba tensions amid military moves - Newsweek",
+            "titleZh": "军事行动期间美国与古巴的紧张局势发布新警告 - 新闻周刊"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "军事行动期间美国与古巴的紧张局势发布新警告 - 新闻周刊"
+      },
+      {
+        "title": "DHS Agents Have Fired on at Least 51 People Over Two Years. See Our Database. - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FUk9Ub2JDNk15bkdtaklhY3ozZXdpQ2VZMGJlN0p3UUxIUGFhb2ladmNQR2VwYVhMV0JwQzZBbEZ5bC11dE9VdGx1RWUwZXhuNy1sYmE0Z2g5VEpXTC11SW5wSUFQWmRvTGlQXzdzUVp3ZTBFdWc?oc=5",
+        "source": "Google News",
+        "fetchedAt": "2026-12-28T09:42:02.681Z",
+        "pubDate": "Mon, 28 Dec 2026 01:45:00 GMT",
+        "language": "en",
+        "id": "82b51279e2a64ea53bbed92b99b5e45ab198b4bc",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "a90b69558565728ca8934c96bf5099842daaa654",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FUk9Ub2JDNk15bkdtaklhY3ozZXdpQ2VZMGJlN0p3UUxIUGFhb2ladmNQR2VwYVhMV0JwQzZBbEZ5bC11dE9VdGx1RWUwZXhuNy1sYmE0Z2g5VEpXTC11SW5wSUFQWmRvTGlQXzdzUVp3ZTBFdWc",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FUk9Ub2JDNk15bkdtaklhY3ozZXdpQ2VZMGJlN0p3UUxIUGFhb2ladmNQR2VwYVhMV0JwQzZBbEZ5bC11dE9VdGx1RWUwZXhuNy1sYmE0Z2g5VEpXTC11SW5wSUFQWmRvTGlQXzdzUVp3ZTBFdWc?oc=5",
+            "source": "Google News",
+            "title": "DHS Agents Have Fired on at Least 51 People Over Two Years. See Our Database. - WSJ",
+            "titleZh": "两年来，国土安全部特工已向至少 51 人开枪。请参阅我们的数据库。 - 华尔街日报"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "两年来，国土安全部特工已向至少 51 人开枪。请参阅我们的数据库。 - 华尔街日报"
+      },
+      {
+        "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA?oc=5",
+        "source": "Google News",
+        "fetchedAt": "2026-12-28T09:42:02.681Z",
+        "pubDate": "Mon, 28 Dec 2026 02:15:00 GMT",
+        "language": "en",
+        "id": "239f8a90cc75ed2aeb29c0699f89f8256551a8b2",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "war",
+          "战争",
+          "俄罗斯",
+          "乌克兰",
+          "Russia",
+          "Ukraine"
+        ],
+        "isPriority": true,
+        "eventId": "84bb5c81c07c4de3854276556f6a807c0964166f",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA?oc=5",
+            "source": "Google News",
+            "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles - The Guardian",
+            "titleZh": "乌克兰战争简报：泽连斯基赞扬仅使用乌克兰制造的导弹对俄罗斯发动袭击 - 英国卫报"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "乌克兰战争简报：泽连斯基赞扬仅使用乌克兰制造的导弹对俄罗斯发动袭击 - 英国卫报"
+      },
+      {
+        "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera - MacRumors",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3hWcEFNTWZoQWJSZlhYLXZZMXJWeGQyYzYwLWUxSzNjUjNoVkx5MS12c2ZfSkw0dE9wZFFXSjZDZmNfQVhoNFhLMFdMY3RJTXUtMXNzanVOMGNJUGMwSkdkOGlsaURCY0hQdnpocmJVd1RuanZVbjZwNkJyT2Z4NDllOFE1ekROTE1Yc2Y1cw?oc=5",
+        "source": "Google News",
+        "fetchedAt": "2026-12-28T09:42:02.681Z",
+        "pubDate": "Sun, 27 Dec 2026 22:40:00 GMT",
+        "language": "en",
+        "id": "d8e4a33221704a6ad2372613ce81a82fd46dd60b",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "1b9e8cfed6197ff73705153702b76950cff9007c",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3hWcEFNTWZoQWJSZlhYLXZZMXJWeGQyYzYwLWUxSzNjUjNoVkx5MS12c2ZfSkw0dE9wZFFXSjZDZmNfQVhoNFhLMFdMY3RJTXUtMXNzanVOMGNJUGMwSkdkOGlsaURCY0hQdnpocmJVd1RuanZVbjZwNkJyT2Z4NDllOFE1ekROTE1Yc2Y1cw",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3hWcEFNTWZoQWJSZlhYLXZZMXJWeGQyYzYwLWUxSzNjUjNoVkx5MS12c2ZfSkw0dE9wZFFXSjZDZmNfQVhoNFhLMFdMY3RJTXUtMXNzanVOMGNJUGMwSkdkOGlsaURCY0hQdnpocmJVd1RuanZVbjZwNkJyT2Z4NDllOFE1ekROTE1Yc2Y1cw?oc=5",
+            "source": "Google News",
+            "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera - MacRumors",
+            "titleZh": "爆料者“笃定” iPhone Duo 2 将搭载 iPhone 18 Pro 风格的摄像头 - MacRumors"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "爆料者“笃定” iPhone Duo 2 将搭载 iPhone 18 Pro 风格的摄像头 - MacRumors"
+      },
+      {
+        "title": "Emma Watson earns Masters from Oxford as new Harry Potter launches - The Independent",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ3k4TDluU2JoTWJEcE9xUzNSd3VKbVVMazZCa1c3cHpxN3dyZlQ1aW41TTYzTU9aTWZJUkNoTGd4Q3pvUVlVcWQ5N1dwRkZUVGQ0TU1CaGQzWGU2c1dhSlFGZjR2dGxYNTZlX1M4dzlJUWNtY2k1M25ib2kxc25BS1NTaXFQejJPbUxXNnhqcVRoeEdMbXFsbkZyMUJmMTFMcXVQdlRLMFZvNHpHbnBvYWt5NUt5WWc?oc=5",
+        "source": "Google News",
+        "fetchedAt": "2026-12-28T09:42:02.681Z",
+        "pubDate": "Mon, 28 Dec 2026 08:24:00 GMT",
+        "language": "en",
+        "id": "4683ea0f80db2856bfddc8f0d96adb102f9d216b",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "589f5d685fb356f80451ce42a9ad14496cdf05c6",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ3k4TDluU2JoTWJEcE9xUzNSd3VKbVVMazZCa1c3cHpxN3dyZlQ1aW41TTYzTU9aTWZJUkNoTGd4Q3pvUVlVcWQ5N1dwRkZUVGQ0TU1CaGQzWGU2c1dhSlFGZjR2dGxYNTZlX1M4dzlJUWNtY2k1M25ib2kxc25BS1NTaXFQejJPbUxXNnhqcVRoeEdMbXFsbkZyMUJmMTFMcXVQdlRLMFZvNHpHbnBvYWt5NUt5WWc",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ3k4TDluU2JoTWJEcE9xUzNSd3VKbVVMazZCa1c3cHpxN3dyZlQ1aW41TTYzTU9aTWZJUkNoTGd4Q3pvUVlVcWQ5N1dwRkZUVGQ0TU1CaGQzWGU2c1dhSlFGZjR2dGxYNTZlX1M4dzlJUWNtY2k1M25ib2kxc25BS1NTaXFQejJPbUxXNnhqcVRoeEdMbXFsbkZyMUJmMTFMcXVQdlRLMFZvNHpHbnBvYWt5NUt5WWc?oc=5",
+            "source": "Google News",
+            "title": "Emma Watson earns Masters from Oxford as new Harry Potter launches - The Independent",
+            "titleZh": "随着新哈利波特的推出，艾玛·沃特森获得牛津大学硕士学位 - 独立报"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "随着新哈利波特的推出，艾玛·沃特森获得牛津大学硕士学位 - 独立报"
+      },
+      {
+        "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick - CBS Sports",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVc4ZUw5MTZYMEFnS3FHUnh6WVdoOUgweGx3eGxKdmRHcFdVSjdzdllITWp4eEhPcGFTY0V2YWt1QTJXTDNXRnpiZm5LeTlaMG5USG1yZkZ2QlpHek9RalBabVUzLVJwRGhRRm8zOXlPVlI0NXhHVFJ0Mk5uc0FaQm1iV2IzbUNfX3NjbG5vaTJGMTdodDBVZDdQRzk?oc=5",
+        "source": "Google News",
+        "fetchedAt": "2026-12-28T09:42:02.681Z",
+        "pubDate": "Mon, 28 Dec 2026 00:29:00 GMT",
+        "language": "en",
+        "id": "31b1e5d1e5b641874ab31334cf596b1177bb407a",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "6fd81f5e14b77a59490f744e104ade36a367f411",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVc4ZUw5MTZYMEFnS3FHUnh6WVdoOUgweGx3eGxKdmRHcFdVSjdzdllITWp4eEhPcGFTY0V2YWt1QTJXTDNXRnpiZm5LeTlaMG5USG1yZkZ2QlpHek9RalBabVUzLVJwRGhRRm8zOXlPVlI0NXhHVFJ0Mk5uc0FaQm1iV2IzbUNfX3NjbG5vaTJGMTdodDBVZDdQRzk",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVc4ZUw5MTZYMEFnS3FHUnh6WVdoOUgweGx3eGxKdmRHcFdVSjdzdllITWp4eEhPcGFTY0V2YWt1QTJXTDNXRnpiZm5LeTlaMG5USG1yZkZ2QlpHek9RalBabVUzLVJwRGhRRm8zOXlPVlI0NXhHVFJ0Mk5uc0FaQm1iV2IzbUNfX3NjbG5vaTJGMTdodDBVZDdQRzk?oc=5",
+            "source": "Google News",
+            "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick - CBS Sports",
+            "titleZh": "2027 年 NFL 选秀顺序第 16 周后：海豚队的失利几乎确保了他们获得状元签 - CBS Sports"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "2027 年 NFL 选秀顺序第 16 周后：海豚队的失利几乎确保了他们获得状元签 - CBS Sports"
+      },
+      {
+        "title": "Steelers To Start Rookie QB Drew Allar In Week 17 - ProFootballRumors.com",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcXY4RFRUOWhROEpTekJUMGJsYm1Ld0xxQTBtQ3N6RVJDd25rUHNIb2k5MERZSV9hUC1odWlKYjQ3aUxTeHA4UUItVTFxNHdzUEJtS3Y3aVJmZ3JrWDNqdU44bTJNNlZRSUhWcGREeEZOaWREcWxkUExNclZZc1l0QTlvTWxHMmFEMXhSQVFGWE1vTTFYQnc?oc=5",
+        "source": "Google News",
+        "fetchedAt": "2026-12-28T09:42:02.681Z",
+        "pubDate": "Mon, 28 Dec 2026 00:35:18 GMT",
+        "language": "en",
+        "id": "8621b2fadfe6f6f3615eb39aaf6ac5282688c6b6",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "bc601a0009b42579cccb42930085d6cb41d64269",
+        "canonicalUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcXY4RFRUOWhROEpTekJUMGJsYm1Ld0xxQTBtQ3N6RVJDd25rUHNIb2k5MERZSV9hUC1odWlKYjQ3aUxTeHA4UUItVTFxNHdzUEJtS3Y3aVJmZ3JrWDNqdU44bTJNNlZRSUhWcGREeEZOaWREcWxkUExNclZZc1l0QTlvTWxHMmFEMXhSQVFGWE1vTTFYQnc",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Google News"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcXY4RFRUOWhROEpTekJUMGJsYm1Ld0xxQTBtQ3N6RVJDd25rUHNIb2k5MERZSV9hUC1odWlKYjQ3aUxTeHA4UUItVTFxNHdzUEJtS3Y3aVJmZ3JrWDNqdU44bTJNNlZRSUhWcGREeEZOaWREcWxkUExNclZZc1l0QTlvTWxHMmFEMXhSQVFGWE1vTTFYQnc?oc=5",
+            "source": "Google News",
+            "title": "Steelers To Start Rookie QB Drew Allar In Week 17 - ProFootballRumors.com",
+            "titleZh": "钢人队将在第 17 周首发新秀四分卫德鲁·阿拉尔 - ProFootballRumors.com"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "钢人队将在第 17 周首发新秀四分卫德鲁·阿拉尔 - ProFootballRumors.com"
+      },
+      {
+        "title": "Joining Thinking Machines",
+        "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+        "source": "Hacker News Frontpage",
+        "fetchedAt": "2026-12-28T09:42:02.825Z",
+        "pubDate": "Mon, 28 Dec 2026 08:42:48 +0000",
+        "language": "en",
+        "id": "daf53afc0b5a0ca180429318b13665a8255019b6",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "9545cb0f108ae581b5d8c47f1e92f4d0458ab6e2",
+        "canonicalUrl": "https://andyrdt.com/posts/joining-thinking-machines",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Frontpage"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+            "source": "Hacker News Frontpage",
+            "title": "Joining Thinking Machines",
+            "titleZh": "加入思维机器"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "加入思维机器"
+      },
+      {
+        "title": "Playing Chess with Astra and Fable",
+        "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+        "source": "Hacker News Frontpage",
+        "fetchedAt": "2026-12-28T09:42:02.825Z",
+        "pubDate": "Mon, 28 Dec 2026 08:31:20 +0000",
+        "language": "en",
+        "id": "6fedfb9e9c4833f504637be9577a62601721afab",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "1893e999efd1b24e6fc1c90d73cd5e17593ee56a",
+        "canonicalUrl": "https://alexandershov.github.io/playing-chess-with-astra-and-fable",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Frontpage"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+            "source": "Hacker News Frontpage",
+            "title": "Playing Chess with Astra and Fable",
+            "titleZh": "与《阿斯特拉》和《寓言》下棋"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "与《阿斯特拉》和《寓言》下棋"
+      },
+      {
+        "title": "Hugo SSG now has inbuilt search",
+        "url": "https://gohugo.io/configuration/search/",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:30:44 +0000",
+        "language": "en",
+        "id": "297364e75d2e5367addc689885aae54c84e17d83",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "de09ef93ce577b47a3f91264a003862e04a2cba2",
+        "canonicalUrl": "https://gohugo.io/configuration/search",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://gohugo.io/configuration/search/",
+            "source": "Hacker News Newest",
+            "title": "Hugo SSG now has inbuilt search",
+            "titleZh": "Hugo SSG 现在有内置搜索"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "Hugo SSG 现在有内置搜索"
+      },
+      {
+        "title": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted",
+        "url": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:28:07 +0000",
+        "language": "en",
+        "id": "45e08a1be193e6b47222ea02ae07e05fe4aabd0f",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "4a95a42ef8d753063bddb4bac862d65850371221",
+        "canonicalUrl": "https://wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8",
+            "source": "Hacker News Newest",
+            "title": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted",
+            "titleZh": "多亏了多任务处理，我们现在的一天只有 32 小时。我们的大脑已经疲惫不堪"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "多亏了多任务处理，我们现在的一天只有 32 小时。我们的大脑已经疲惫不堪"
+      },
+      {
+        "title": "U.S. military launches strikes against Cuba",
+        "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:25:17 +0000",
+        "language": "en",
+        "id": "effc2463d7285be004127a178ba52e3af0468ba4",
+        "matchedTopics": [
+          "global-affairs"
+        ],
+        "matchedTopicNames": [
+          "国际局势"
+        ],
+        "matchedPushTopics": [
+          "国际局势"
+        ],
+        "matchedKeywords": [
+          "美国"
+        ],
+        "isPriority": true,
+        "eventId": "7e2de3b27f5445e3198d3ce50e5e6832380c9639",
+        "canonicalUrl": "https://cbsnews.com/news/cuba-us-military-strikes",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+            "source": "Hacker News Newest",
+            "title": "U.S. military launches strikes against Cuba",
+            "titleZh": "美国军方对古巴发动袭击"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "美国军方对古巴发动袭击"
+      },
+      {
+        "title": "Openweights.club – Build your own AI at home",
+        "url": "https://openweights.club/",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:22:21 +0000",
+        "language": "en",
+        "id": "781b485d810c58bf5bc510f01ab1b3c2d3581872",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "AI",
+          "人工智能"
+        ],
+        "isPriority": true,
+        "eventId": "044c39e37ef74e573b5268c768991f0d2d8198fd",
+        "canonicalUrl": "https://openweights.club/",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://openweights.club/",
+            "source": "Hacker News Newest",
+            "title": "Openweights.club – Build your own AI at home",
+            "titleZh": "Openweights.club – 在家构建您自己的人工智能"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "Openweights.club – 在家构建您自己的人工智能"
+      },
+      {
+        "title": "NetHack 5.0.1",
+        "url": "https://www.nethack.org/common/index.html",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:21:31 +0000",
+        "language": "en",
+        "id": "7460558487b3bc78bb753bd8cb52549b037c6364",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "870d66359e276ef189d520a28b58e465c0a3cc63",
+        "canonicalUrl": "https://nethack.org/common/index.html",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.nethack.org/common/index.html",
+            "source": "Hacker News Newest",
+            "title": "NetHack 5.0.1",
+            "titleZh": "网络黑客5.0.1"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "网络黑客5.0.1"
+      },
+      {
+        "title": "AI Adoption and Inequality (2025)",
+        "url": "https://www.imf.org/en/publications/wp/issues/2025/04/04/ai-adoption-and-inequality-565729",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:20:29 +0000",
+        "language": "en",
+        "id": "f09803694910fb11c5507f2737f1f6c986ad252e",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "AI",
+          "人工智能"
+        ],
+        "isPriority": true,
+        "eventId": "a10f06b14fe054bb475c489891c9470c427204d5",
+        "canonicalUrl": "https://imf.org/en/publications/wp/issues/2025/04/04/ai-adoption-and-inequality-565729",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.imf.org/en/publications/wp/issues/2025/04/04/ai-adoption-and-inequality-565729",
+            "source": "Hacker News Newest",
+            "title": "AI Adoption and Inequality (2025)",
+            "titleZh": "人工智能的采用和不平等（2025）"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "人工智能的采用和不平等（2025）"
+      },
+      {
+        "title": "Abolish AI – There are many who reject the logic of the machine. You are not alone",
+        "url": "https://abolish-ai.net/",
+        "source": "Lobsters RSS",
+        "fetchedAt": "2026-12-28T09:42:02.928Z",
+        "pubDate": "Mon, 28 Dec 2026 03:13:31 -0600",
+        "language": "en",
+        "id": "a602502b845d6e1b4e48eb77f80ba8ccb5db5694",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "AI",
+          "人工智能"
+        ],
+        "isPriority": true,
+        "eventId": "cb70c3f9d24593ca0dba819112b0d3b3cdff8af8",
+        "canonicalUrl": "https://abolish-ai.net/",
+        "clusterSize": 2,
+        "sourceCount": 2,
+        "relatedSources": [
+          "Lobsters RSS",
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://abolish-ai.net/",
+            "source": "Lobsters RSS",
+            "title": "Abolish AI – There are many who reject the logic of the machine. You are not alone",
+            "titleZh": "废除人工智能——很多人拒绝机器的逻辑。你并不孤单"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "废除人工智能——很多人拒绝机器的逻辑。你并不孤单"
+      },
+      {
+        "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+        "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:17:49 +0000",
+        "language": "en",
+        "id": "abe3d196f1ba52caf1e7222630082f340cb0961a",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "AI",
+          "LLM"
+        ],
+        "isPriority": true,
+        "eventId": "7ab5af6525360c47de468af80fbe6512ccb45a45",
+        "canonicalUrl": "https://theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+            "source": "Hacker News Newest",
+            "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+            "titleZh": "LLM们的心中潜藏着什么邪恶？ AI 取证正在处理案件"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "LLM们的心中潜藏着什么邪恶？ AI 取证正在处理案件"
+      },
+      {
+        "title": "LLVM and Dune",
+        "url": "https://maskray.me/blog/llvm-and-dune",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:17:26 +0000",
+        "language": "en",
+        "id": "5d29f35f966720595376179336d15dad195555a4",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "59e14ea90fac5189001797a72405ec3756429ec0",
+        "canonicalUrl": "https://maskray.me/blog/llvm-and-dune",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://maskray.me/blog/llvm-and-dune",
+            "source": "Hacker News Newest",
+            "title": "LLVM and Dune",
+            "titleZh": "LLVM 和沙丘"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "LLVM 和沙丘"
+      },
+      {
+        "title": "Ask HN: Are you having the same problem with ChatGPT?",
+        "url": "https://news.ycombinator.com/item?id=51084412",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:16:39 +0000",
+        "language": "en",
+        "id": "017abb0ed7c160b89ba227150f1215f1c748afc9",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "ChatGPT"
+        ],
+        "isPriority": true,
+        "eventId": "e56d4ad6727e56ab5c1efddf39f3480bb39412f3",
+        "canonicalUrl": "https://news.ycombinator.com/item?id=51084412",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.ycombinator.com/item?id=51084412",
+            "source": "Hacker News Newest",
+            "title": "Ask HN: Are you having the same problem with ChatGPT?",
+            "titleZh": "问 HN：您在使用 ChatGPT 时是否也遇到同样的问题？"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "问 HN：您在使用 ChatGPT 时是否也遇到同样的问题？"
+      },
+      {
+        "title": "Toxic Dialogue Culture – Or: Misinterpreted Interruptions",
+        "url": "https://engelschall.com/article/toxic-dialogue-culture#en",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:16:21 +0000",
+        "language": "en",
+        "id": "e49de7dd42f7f56a57de60a8c627b7789f974bf2",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "56be234a155d76e978a033ee606f0dd2c5b7dfae",
+        "canonicalUrl": "https://engelschall.com/article/toxic-dialogue-culture",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://engelschall.com/article/toxic-dialogue-culture#en",
+            "source": "Hacker News Newest",
+            "title": "Toxic Dialogue Culture – Or: Misinterpreted Interruptions",
+            "titleZh": "有毒的对话文化——或者：被误解的中断"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "有毒的对话文化——或者：被误解的中断"
+      },
+      {
+        "title": "Ask HN: How are you keeping your own apps up to date?",
+        "url": "https://news.ycombinator.com/item?id=51084403",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:15:40 +0000",
+        "language": "en",
+        "id": "f0be8cc125c5fb7653487bb6c7a55f195751e326",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "1710c46e18c60b27e7bc06bb3185b308f835dedd",
+        "canonicalUrl": "https://news.ycombinator.com/item?id=51084403",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://news.ycombinator.com/item?id=51084403",
+            "source": "Hacker News Newest",
+            "title": "Ask HN: How are you keeping your own apps up to date?",
+            "titleZh": "询问 HN：您如何使自己的应用程序保持最新状态？"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "询问 HN：您如何使自己的应用程序保持最新状态？"
+      },
+      {
+        "title": "Show HN: Machopo – A WebAssembly Browser from the Future",
+        "url": "https://github.com/machopo/machopo",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:15:40 +0000",
+        "language": "en",
+        "id": "d6f743a7364bd8e3054af28f63c0688a26e575d3",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "ac651981d74405a4fc1f3c2a0039da2c0925abe4",
+        "canonicalUrl": "https://github.com/machopo/machopo",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://github.com/machopo/machopo",
+            "source": "Hacker News Newest",
+            "title": "Show HN: Machopo – A WebAssembly Browser from the Future",
+            "titleZh": "Show HN：Machopo – 未来的 WebAssembly 浏览器"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "Show HN：Machopo – 未来的 WebAssembly 浏览器"
+      },
+      {
+        "title": "Sysco Closes $29B Acquisition of Restaurant Depot",
+        "url": "https://econicpartners.com/newsroom/cases/sysco-closes-29-billion-acquisition-of-restaurant-depot/",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:13:52 +0000",
+        "language": "en",
+        "id": "9f70a23faa737b1ea45378d7b2a6462946c230ad",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "1e8a0170280fa7153f65ac2fc16af3015de97cf3",
+        "canonicalUrl": "https://econicpartners.com/newsroom/cases/sysco-closes-29-billion-acquisition-of-restaurant-depot",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://econicpartners.com/newsroom/cases/sysco-closes-29-billion-acquisition-of-restaurant-depot/",
+            "source": "Hacker News Newest",
+            "title": "Sysco Closes $29B Acquisition of Restaurant Depot",
+            "titleZh": "Sysco 完成 $29B 收购 Restaurant Depot"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "Sysco 完成 $29B 收购 Restaurant Depot"
+      },
+      {
+        "title": "Milk and Cookies: An Abstract Algebra",
+        "url": "https://xorvoid.com/milk_and_cookies.html",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:13:51 +0000",
+        "language": "en",
+        "id": "dedf20195b6d14515286bd61383720d186b91029",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "afad2ec804a60af3f66687bb9fe670993679d524",
+        "canonicalUrl": "https://xorvoid.com/milk_and_cookies.html",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://xorvoid.com/milk_and_cookies.html",
+            "source": "Hacker News Newest",
+            "title": "Milk and Cookies: An Abstract Algebra",
+            "titleZh": "牛奶和饼干：抽象代数"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "牛奶和饼干：抽象代数"
+      },
+      {
+        "title": "Crashes on a Louisiana road grown by 3k% since Meta data center construction",
+        "url": "https://www.wwno.org/local-regional-news/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:12:32 +0000",
+        "language": "en",
+        "id": "55285af4ad5c2ee3e9632331206108b9bde20bb7",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "8d691c8c90c3e43acf57dab0a7866856405057cc",
+        "canonicalUrl": "https://wwno.org/local-regional-news/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.wwno.org/local-regional-news/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
+            "source": "Hacker News Newest",
+            "title": "Crashes on a Louisiana road grown by 3k% since Meta data center construction",
+            "titleZh": "自 Meta 数据中心建设以来，路易斯安那州道路上的车祸数量增加了 3000%"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "自 Meta 数据中心建设以来，路易斯安那州道路上的车祸数量增加了 3000%"
+      },
+      {
+        "title": "Open source a Chrome-extension Vite-plugin to make manifest less",
+        "url": "https://github.com/wenqi42/vite-react-chrome-extension-template-plugin",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:12:06 +0000",
+        "language": "en",
+        "id": "436841cc0386152fb764c93e0c8db56cd4548556",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "c750c9ca851adcc589a47e2bd7ef00daebc119d0",
+        "canonicalUrl": "https://github.com/wenqi42/vite-react-chrome-extension-template-plugin",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://github.com/wenqi42/vite-react-chrome-extension-template-plugin",
+            "source": "Hacker News Newest",
+            "title": "Open source a Chrome-extension Vite-plugin to make manifest less",
+            "titleZh": "开源 Chrome 扩展 Vite 插件以减少清单"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "开源 Chrome 扩展 Vite 插件以减少清单"
+      },
+      {
+        "title": "Microsoft Windows 10 or 11 on the desktop? What a shitshow",
+        "url": "https://unixdigest.com/articles/microsoft-windows-10-or-11-on-the-desktop-what-a-shitshow.html",
+        "source": "Hacker News Newest",
+        "fetchedAt": "2026-12-28T09:42:04.136Z",
+        "pubDate": "Mon, 28 Dec 2026 09:11:57 +0000",
+        "language": "en",
+        "id": "69903e20a247f47e34519cf6c3bd44955a453404",
+        "matchedTopics": [],
+        "matchedTopicNames": [],
+        "matchedPushTopics": [],
+        "matchedKeywords": [],
+        "isPriority": false,
+        "eventId": "39be74ec1448c126e2f6f87037d387a04c19f1b5",
+        "canonicalUrl": "https://unixdigest.com/articles/microsoft-windows-10-or-11-on-the-desktop-what-a-shitshow.html",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Newest"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://unixdigest.com/articles/microsoft-windows-10-or-11-on-the-desktop-what-a-shitshow.html",
+            "source": "Hacker News Newest",
+            "title": "Microsoft Windows 10 or 11 on the desktop? What a shitshow",
+            "titleZh": "桌面版 Microsoft Windows 10 或 11？真是一场狗屎秀"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "桌面版 Microsoft Windows 10 或 11？真是一场狗屎秀"
+      },
+      {
+        "id": "fdc7dc8899573c5847ce5ab6b83c80921a8a7205",
+        "title": "Explore the Next Steps in AI Design with Nano Banana 3",
+        "url": "https://cloud.tencent.com/developer/article/2823677",
+        "source": "Hacker News Algolia AI Search",
+        "fetchedAt": "2026-12-28T09:42:02.992Z",
+        "pubDate": "2026-12-28T09:38:59Z",
+        "language": "en",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "AI"
+        ],
+        "isPriority": true,
+        "eventId": "58af43224998284e940dfc7a8cd1004ca00d6642",
+        "canonicalUrl": "https://cloud.tencent.com/developer/article/2823677",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Algolia AI Search"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://cloud.tencent.com/developer/article/2823677",
+            "source": "Hacker News Algolia AI Search",
+            "title": "Explore the Next Steps in AI Design with Nano Banana 3",
+            "titleZh": "使用 Nano Banana 3 探索 AI 设计的下一步"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "使用 Nano Banana 3 探索 AI 设计的下一步"
+      },
+      {
+        "id": "252d7b6471136b9f42b18d89ecbab825e784b229",
+        "title": "Show HN: Fabr AI Memory 98% Aggregated Accuracy on LongMemEval-S",
+        "url": "https://team-fabr.github.io/fabr/",
+        "source": "Hacker News Algolia AI Search",
+        "fetchedAt": "2026-12-28T09:42:02.992Z",
+        "pubDate": "2026-12-28T09:33:45Z",
+        "language": "en",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "AI"
+        ],
+        "isPriority": true,
+        "eventId": "df7b40b4fff06fb3ca28e6ed421e784f9de071ef",
+        "canonicalUrl": "https://team-fabr.github.io/fabr",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Algolia AI Search"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://team-fabr.github.io/fabr/",
+            "source": "Hacker News Algolia AI Search",
+            "title": "Show HN: Fabr AI Memory 98% Aggregated Accuracy on LongMemEval-S",
+            "titleZh": "Show HN：LongMemEval-S 上的 Fabr AI 内存聚合精度为 98%"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "Show HN：LongMemEval-S 上的 Fabr AI 内存聚合精度为 98%"
+      },
+      {
+        "id": "84935c5ba1df563fde7bc52e4d4eb86504b35c1e",
+        "title": "Don't Strangle Your AI",
+        "url": "https://mutto.fyi/posts/2026/12/dont-strangle-your-ai/",
+        "source": "Hacker News Algolia AI Search",
+        "fetchedAt": "2026-12-28T09:42:02.992Z",
+        "pubDate": "2026-12-28T09:10:52Z",
+        "language": "en",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "AI",
+          "人工智能"
+        ],
+        "isPriority": true,
+        "eventId": "d1bb9676bd8f23fa1d7b63f7ca153c4c65d17760",
+        "canonicalUrl": "https://mutto.fyi/posts/2026/12/dont-strangle-your-ai",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Algolia AI Search"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://mutto.fyi/posts/2026/12/dont-strangle-your-ai/",
+            "source": "Hacker News Algolia AI Search",
+            "title": "Don't Strangle Your AI",
+            "titleZh": "不要扼杀你的人工智能"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "不要扼杀你的人工智能"
+      },
+      {
+        "id": "9157619884ec76fa366abdf6d38a62322746cca7",
+        "title": "An AI tutor that *works",
+        "url": "https://notclass.com/",
+        "source": "Hacker News Algolia AI Search",
+        "fetchedAt": "2026-12-28T09:42:02.992Z",
+        "pubDate": "2026-12-28T08:37:47Z",
+        "language": "en",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "AI",
+          "人工智能"
+        ],
+        "isPriority": true,
+        "eventId": "86eaf665212fb902859d338a3caccc1eff40310a",
+        "canonicalUrl": "https://notclass.com/",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Algolia AI Search"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://notclass.com/",
+            "source": "Hacker News Algolia AI Search",
+            "title": "An AI tutor that *works",
+            "titleZh": "一个*有效的人工智能导师"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "一个*有效的人工智能导师"
+      },
+      {
+        "id": "5d9d26f895da91951b7347d5c4b402288f648357",
+        "title": "AI Supply Chain Firms Crowd Hong Kong's Year-End IPO Rush",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+        "source": "Hacker News Algolia AI Search",
+        "fetchedAt": "2026-12-28T09:42:02.992Z",
+        "pubDate": "2026-12-28T08:28:38Z",
+        "language": "en",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "AI",
+          "人工智能"
+        ],
+        "isPriority": true,
+        "eventId": "150457ad81c52871a58d01d28e4008a09288b20b",
+        "canonicalUrl": "https://bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Algolia AI Search"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+            "source": "Hacker News Algolia AI Search",
+            "title": "AI Supply Chain Firms Crowd Hong Kong's Year-End IPO Rush",
+            "titleZh": "人工智能供应链企业涌入香港年末IPO热潮"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "人工智能供应链企业涌入香港年末IPO热潮"
+      },
+      {
+        "id": "c9effa0228b04ef5058fb311b2dca919b7e933ce",
+        "title": "YouTube's AI Rabbit Hole [Video]",
+        "url": "https://www.youtube.com/watch?v=JN38JoH5Vec",
+        "source": "Hacker News Algolia AI Search",
+        "fetchedAt": "2026-12-28T09:42:02.992Z",
+        "pubDate": "2026-12-28T08:05:58Z",
+        "language": "en",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "AI"
+        ],
+        "isPriority": true,
+        "eventId": "8a568f8cd1828713f3450556ca84c1ec45baf2b4",
+        "canonicalUrl": "https://youtube.com/watch?v=JN38JoH5Vec",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Algolia AI Search"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://www.youtube.com/watch?v=JN38JoH5Vec",
+            "source": "Hacker News Algolia AI Search",
+            "title": "YouTube's AI Rabbit Hole [Video]",
+            "titleZh": "YouTube 的 AI 兔子洞 [视频]"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "YouTube 的 AI 兔子洞 [视频]"
+      },
+      {
+        "id": "7d22e91fab147ff15137fa902f1951dd24d979cf",
+        "title": "Show HN: AntiAIFilter – Browser-local anti-AI pixel filter and EXIF scrubber",
+        "url": "https://antiaifilter.app/",
+        "source": "Hacker News Algolia AI Search",
+        "fetchedAt": "2026-12-28T09:42:02.992Z",
+        "pubDate": "2026-12-28T08:03:02Z",
+        "language": "en",
+        "matchedTopics": [
+          "ai-agents"
+        ],
+        "matchedTopicNames": [
+          "AI 与 Agent"
+        ],
+        "matchedPushTopics": [
+          "AI 与 Agent"
+        ],
+        "matchedKeywords": [
+          "AI"
+        ],
+        "isPriority": true,
+        "eventId": "5917d35b5c107121515261cbbd5bb8a8043bd265",
+        "canonicalUrl": "https://antiaifilter.app/",
+        "clusterSize": 1,
+        "sourceCount": 1,
+        "relatedSources": [
+          "Hacker News Algolia AI Search"
+        ],
+        "relatedLinks": [
+          {
+            "url": "https://antiaifilter.app/",
+            "source": "Hacker News Algolia AI Search",
+            "title": "Show HN: AntiAIFilter – Browser-local anti-AI pixel filter and EXIF scrubber",
+            "titleZh": "Show HN：AntiAIFilter – 浏览器本地抗 AI 像素过滤器和 EXIF 清理器"
+          }
+        ],
+        "category": "",
+        "categories": [],
+        "region": "",
+        "regions": [],
+        "languages": [
+          "en"
+        ],
+        "titleZh": "Show HN：AntiAIFilter – 浏览器本地抗 AI 像素过滤器和 EXIF 清理器"
       }
     ]
   },
-  "lastFetchAt": "2026-12-28T07:48:59.904Z"
+  "lastFetchAt": "2026-12-28T09:42:01.436Z"
 }
